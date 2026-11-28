@@ -84,6 +84,9 @@ def main() -> int:
             print(f"Themen übersprungen: {exc}")
             failed = True
         else:
+            for scope in (topics.ALL_MEDIA, topics.NEW_MEDIA):
+                for name in topics.dissolve_catch_all(args.data_dir, now, scope):
+                    print(f"Sammelthema aufgelöst ({scope.file}): {name}")
             result = topics.assign_new(args.data_dir, model, now)
             print(f"Themen: {result['zugeordnet']} von {result['offen']} Schlagzeilen zugeordnet.")
             for line in result["fehler"]:

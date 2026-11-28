@@ -175,8 +175,8 @@ CONSOLIDATE_SCHEMA = {
 # Names of catch-all topics the model must not create (see ASSIGN_SYSTEM); headlines it
 # puts there stay without topic and are assigned again in the next run.
 CATCH_ALL = re.compile(
-    r"einzelmeldung|vermischt|sonstige|diverse|verschiedene|übrige|weitere (meldung|nachricht)"
-    r"|allgemein",
+    r"einzel(meldung|nachricht|thema|themen)|vermischt|sonstige|diverse|verschiedene|übrige"
+    r"|weitere \w*\s?(meldung|nachricht|thema|themen)|allgemein",
     re.IGNORECASE,
 )
 
@@ -377,28 +377,41 @@ def assign_new(
     return {"offen": len(rows), "zugeordnet": len(assigned), "fehler": errors}
 
 
-def dissolve(data_dir: Path, topic_id: str, now: datetime | None = None) -> int:
+def dissolve(
+    data_dir: Path, topic_id: str, now: datetime | None = None, scope: Scope = ALL_MEDIA
+) -> int:
     """Dissolve a topic (e.g. a catch-all): its headlines of the last days lose their
     topic and are assigned again in the next run. Returns the number of headlines."""
     now = now or datetime.now(UTC)
-    topics = TopicList.load(data_dir)
+    topics = TopicList.load(data_dir, scope)
     if topic_id not in topics.themen:
         raise KeyError(f"Thema {topic_id} unbekannt")
     targets = {tid for tid in topics.themen if topics.resolve(tid) == topic_id}
     topics.themen[topic_id]["aufgeloest"] = _iso(now)
     topics.themen[topic_id]["anzahl"] = 0
-    topics.save(data_dir)
+    topics.save(data_dir, scope)
     cleared = 0
     for offset in range(LOOKBACK_DAYS):
         day = now.date() - timedelta(days=offset)
         rows = store.read_day(data_dir, day)
-        hits = [row for row in rows if row.get("thema_id") in targets]
+        hits = [row for row in rows if row.get(scope.field) in targets]
         for row in hits:
-            row["thema_id"] = None
+            row[scope.field] = None
         if hits:
             store.write_day(data_dir, day, rows)
             cleared += len(hits)
     return cleared
+
+
+def dissolve_catch_all(data_dir: Path, now: datetime, scope: Scope = ALL_MEDIA) -> list[str]:
+    """Dissolve active topics whose name is a catch-all ("Weitere Einzelnachrichten"),
+    e.g. after a merge gave one such a name. Returns their names."""
+    topics = TopicList.load(data_dir, scope)
+    found = [tid for tid in topics.active(now) if CATCH_ALL.search(topics.themen[tid]["name"])]
+    names = [topics.themen[tid]["name"] for tid in found]
+    for topic_id in found:
+        dissolve(data_dir, topic_id, now, scope)
+    return names
 
 
 def classify_missing(topics: TopicList, labeler: Labeler, now: datetime, hours: int = 72) -> dict:

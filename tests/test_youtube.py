@@ -268,7 +268,7 @@ def test_render_escapes_titles_and_groups(tmp_path):
     channels = youtube_render.render_channels_html(payload)
     assert "&lt;b&gt;Mitte&lt;/b&gt;" in channels and "<b>Mitte</b>" not in channels
     assert channels.count('class="ansicht"') == 3  # Deutsch, Englisch, Deutsch & Englisch
-    assert "Staatliche und private Medienhäuser (<span class=\"anzahl\">1</span>)" in channels
+    assert 'Staatliche und private Medienhäuser (<span class="anzahl">1</span>)' in channels
     assert "öffentlich-rechtlich" in channels
     youtube_render.write_html(payload, tmp_path)
     assert {p.name for p in tmp_path.iterdir()} == {"youtube.html", "kanaele.html"}

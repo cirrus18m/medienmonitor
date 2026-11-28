@@ -222,3 +222,27 @@ def test_new_media_are_clustered_on_their_own(tmp_path):
     assert topics.TopicList.load(tmp_path, topics.NEW_MEDIA).themen.keys() == {"T1"}
     payload = publish.build_payload(tmp_path, NOW, only_new=True, categories=False)
     assert payload["artikel_zugeordnet"] == 3
+
+
+def test_catch_all_names():
+    for name in ("Weitere Einzelnachrichten", "Einzelmeldungen", "Sonstiges", "Weitere Themen"):
+        assert topics.CATCH_ALL.search(name), name
+    for name in ("Bundeshaushalt 2027", "Migration und Abschiebungen", "Weidel"):
+        assert not topics.CATCH_ALL.search(name), name
+
+
+def test_dissolve_catch_all_in_new_media_list(tmp_path):
+    items = [headline(i, f"Meldung {i}", "Neu", "alternativ") for i in range(2)]
+    store.append_new(tmp_path, items, NOW)
+    topic_list = topics.TopicList()
+    catch_all = topic_list.add("Weitere Einzelnachrichten", "x", NOW)
+    topic_list.save(tmp_path, topics.NEW_MEDIA)
+    store.set_topics(
+        tmp_path, NOW.date(), 1, {"h0": catch_all, "h1": catch_all}, topics.NEW_MEDIA.field
+    )
+    assert topics.dissolve_catch_all(tmp_path, NOW, topics.NEW_MEDIA) == [
+        "Weitere Einzelnachrichten"
+    ]
+    rows = store.read_day(tmp_path, NOW.date())
+    assert not any(r.get("thema_neu_id") for r in rows)
+    assert topics.dissolve_catch_all(tmp_path, NOW, topics.NEW_MEDIA) == []
