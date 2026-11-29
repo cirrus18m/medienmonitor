@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 70,
+ "naechste_nr": 93,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -24,8 +24,8 @@
    "name": "AfD-Verbotsverfahren und Weidel",
    "beschreibung": "Weidel erwartet 2027 ein AfD-Verbotsverfahren.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -69,8 +69,8 @@
    "name": "Le Pen und französischer Wahlkampf",
    "beschreibung": "Wahlkampf in Frankreich zwischen Le Pen und Mélenchon.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 21,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 26,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -123,8 +123,8 @@
    "name": "Gaza und Israel",
    "beschreibung": "Berichte und Debatten zum Gazakrieg und zu Israel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -132,8 +132,8 @@
    "name": "Migration und Abschiebungen",
    "beschreibung": "Abschiebungen, Asylunterkünfte und Kriminalität im Migrationskontext.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -141,8 +141,8 @@
    "name": "Konjunktur und Arbeitsmarkt",
    "beschreibung": "Wirtschaftsdaten und Lage der deutschen und europäischen Wirtschaft.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -159,8 +159,8 @@
    "name": "EU-Haushalt und Kommission",
    "beschreibung": "EU-Haushaltsgipfel, Erweiterung und Machtfragen in der Kommission.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -168,8 +168,8 @@
    "name": "EU-Russland-Sanktionen und Beziehungen",
    "beschreibung": "Sanktionen, Schröders Mandat und deutsch-russische Kontakte.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -204,8 +204,8 @@
    "name": "BSW-Streit um AfD-Kurs",
    "beschreibung": "BSW-Beschwerde und interner Streit.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -222,8 +222,8 @@
    "name": "Impfstoffe und Impfpolitik",
    "beschreibung": "Kritik an Impfgesetz und Impfstoffforschung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -249,8 +249,8 @@
    "name": "Tarifkonflikt und Arbeitszeit",
    "beschreibung": "Tarifkampf und Arbeitszeitfragen.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -384,8 +384,8 @@
    "name": "Reformschwäche und Radikalismus",
    "beschreibung": "Essay über die politische Mitte und Reformstau.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -411,8 +411,8 @@
    "name": "Energie- und Spritpreise",
    "beschreibung": "Steigende Spritpreise und Preiserhöhungen von Versorgern.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -474,8 +474,8 @@
    "name": "Nahles und Auswanderer-Rückholung",
    "beschreibung": "Nahles will ausgewanderte Fachkräfte zurückholen.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -510,8 +510,8 @@
    "name": "Kirche und Bundesverfassungsgericht",
    "beschreibung": "Debatte über das Verhältnis der Kirche zum Verfassungsgericht und kirchliche Missstände.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -519,8 +519,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -622,6 +622,213 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
+  },
+  "T70": {
+   "name": "MDR-Staatsvertrag Sachsen-Anhalt",
+   "beschreibung": "AfD und BSW lehnen in Sachsen-Anhalt den Medienstaatsvertrag ab und drängen auf MDR-Ausstieg.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T71": {
+   "name": "IEA-Berichte zu Energieverbrauch",
+   "beschreibung": "Die IEA prognostiziert steigenden Strombedarf durch Klimaanlagen und Rechenzentren.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T72": {
+   "name": "Nvidia, China und Spionagevorwürfe",
+   "beschreibung": "Nvidia gerät wegen Chinageschäft und Kontakten zu Spionen unter Druck.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T73": {
+   "name": "SpaceX Starshield und Musk",
+   "beschreibung": "Ein US-Senator will Starshield-Gelder für Musk sperren.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T74": {
+   "name": "KI-Nutzung und ihre Folgen",
+   "beschreibung": "Studien und Berichte zu KI in Bankwesen, Schule und Alltag.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 4,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T75": {
+   "name": "Ebola-Ausbruch im Kongo",
+   "beschreibung": "Ebola breitet sich in der DR Kongo im Krieg aus.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T76": {
+   "name": "Gesundheitsforschung Schlaf und Altern",
+   "beschreibung": "Studien zu Gehirn im Schlaf und Nahrungsergänzung.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T77": {
+   "name": "Raum-Zeit-Unschärfe Regensburg",
+   "beschreibung": "Regensburger Forscher weisen erstmals Raum-Zeit-Unschärfe nach.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T78": {
+   "name": "Angriff auf die Krimbrücke",
+   "beschreibung": "Einsturz der Straße der Krimbrücke und Putins Äußerungen dazu.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T79": {
+   "name": "Drohnenangriff auf Schiff Ostsee",
+   "beschreibung": "Brennendes Schiff Sparta II nach Drohnenangriff in der Ostsee.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T80": {
+   "name": "US-Rüstung und China-Konflikt",
+   "beschreibung": "Fehlende Raketen und Hyperschall-Wettrüsten der USA.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T81": {
+   "name": "Grundsicherung und Armut",
+   "beschreibung": "Berechnungsmethode der Grundsicherung und Armut in Deutschland.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T82": {
+   "name": "Erbschaftsteuer und Großvermögen",
+   "beschreibung": "Steuergestaltung beim Vererben großer Vermögen.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T83": {
+   "name": "Berliner Mietwohnungen und Bund",
+   "beschreibung": "Streit über Mietwohnungen in Berlin und Zuständigkeit des Bundes.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T84": {
+   "name": "Betriebsrentengesetz",
+   "beschreibung": "Neues Gesetz zur Betriebsrente im Mittelstand.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T85": {
+   "name": "Kontosperrung bei DiEM25",
+   "beschreibung": "Bank sperrt Konto der Bewegung DiEM25.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T86": {
+   "name": "Medikamentenversorgung Wirtschaftlichkeit",
+   "beschreibung": "Warnung vor unwirtschaftlicher Medikamentenversorgung.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T87": {
+   "name": "Unterhaltsvorschuss und Einkommen",
+   "beschreibung": "Gehaltserhöhung kann Unterhaltsvorschuss mindern.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T88": {
+   "name": "Strategy aus MSCI World",
+   "beschreibung": "Bitcoin-Firma Strategy fliegt aus dem MSCI World.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T89": {
+   "name": "Transafrikanische Eisenbahn",
+   "beschreibung": "Planung einer Bahn vom Atlantik zum Indischen Ozean.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T90": {
+   "name": "Geheimdienstreform Trennungsgebot",
+   "beschreibung": "Trennung von Polizei und Nachrichtendiensten wird aufgeweicht.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T91": {
+   "name": "Slowakei Briefwahl Auslandsslowaken",
+   "beschreibung": "Slowakei schafft Briefwahl für Auslandsslowaken ab.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T92": {
+   "name": "Grünen-Chef im Bürgergespräch",
+   "beschreibung": "Grünen-Chef sucht Gespräch mit Bürgern und stößt auf Gegenwind.",
+   "erstellt": "2026-11-29T02:14:56+00:00",
+   "zuletzt": "2026-11-29T02:14:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
