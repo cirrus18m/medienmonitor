@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 93,
+ "naechste_nr": 100,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -33,8 +33,8 @@
    "name": "Druckerei stoppt NIUS-Zeitung",
    "beschreibung": "Druckerei kündigt Vertrag für die NIUS-Zeitung nach SPD-Kampagne.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -51,8 +51,8 @@
    "name": "Landtagswahl Sachsen-Anhalt Siegmund",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 13,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -132,8 +132,8 @@
    "name": "Migration und Abschiebungen",
    "beschreibung": "Abschiebungen, Asylunterkünfte und Kriminalität im Migrationskontext.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 13,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 13,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -168,8 +168,8 @@
    "name": "EU-Russland-Sanktionen und Beziehungen",
    "beschreibung": "Sanktionen, Schröders Mandat und deutsch-russische Kontakte.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -177,8 +177,8 @@
    "name": "Debatte über Sprachverbote",
    "beschreibung": "Meinungsfreiheit und Sprachregeln, Fall Steinhöfel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -213,8 +213,8 @@
    "name": "EU-Klima- und Verkehrspolitik",
    "beschreibung": "Klimabilanz, Euro 7 und Maut-Debatte.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -303,8 +303,8 @@
    "name": "Schroeder-Poschardt-Streit",
    "beschreibung": "Kabarettist Florian Schroeder wirft Ulf Poschardt ein rechtsradikales Narrativ vor.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -384,8 +384,8 @@
    "name": "Reformschwäche und Radikalismus",
    "beschreibung": "Essay über die politische Mitte und Reformstau.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -393,8 +393,8 @@
    "name": "Taliban und Frauenrechte",
    "beschreibung": "Taliban nehmen afghanischen Frauen ihre Namen.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -438,8 +438,8 @@
    "name": "Sicherheit auf Weihnachtsmärkten",
    "beschreibung": "Festnahme mit Beilen und verstärkte Sicherheitsmaßnahmen auf Weihnachtsmärkten.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-28T11:58:56+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -519,8 +519,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -564,8 +564,8 @@
    "name": "Kritik an staatlicher Bevormundung",
    "beschreibung": "Kommentar zu staatlichen Eingriffen gegenüber Bürgern.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -663,8 +663,8 @@
    "name": "KI-Nutzung und ihre Folgen",
    "beschreibung": "Studien und Berichte zu KI in Bankwesen, Schule und Alltag.",
    "erstellt": "2026-11-29T02:14:56+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -829,6 +829,69 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T93": {
+   "name": "Versuchte Vergewaltigung durch Syrer",
+   "beschreibung": "Ein Syrer wollte eine 22-Jährige vergewaltigen und kam in die Psychiatrie.",
+   "erstellt": "2026-11-29T10:40:30+00:00",
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T94": {
+   "name": "Anschlagspläne auf Kölner Synagoge",
+   "beschreibung": "Ein ausreisepflichtiger mutmaßlicher Terrorist plante einen Anschlag auf eine Kölner Synagoge.",
+   "erstellt": "2026-11-29T10:40:30+00:00",
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T95": {
+   "name": "Gasspeicher und Energiewende-Kritik",
+   "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
+   "erstellt": "2026-11-29T10:40:30+00:00",
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T96": {
+   "name": "Lebensmittelkontrolle Meldepflicht Labore",
+   "beschreibung": "Der Bund will die Meldepflicht für Labore bei der Lebensmittelkontrolle streichen.",
+   "erstellt": "2026-11-29T10:40:30+00:00",
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T97": {
+   "name": "Roms Bürgermeisterwahl Kandidatin",
+   "beschreibung": "Eine Frau, die sich Bin Laden anbot, will Bürgermeisterin von Rom werden.",
+   "erstellt": "2026-11-29T10:40:30+00:00",
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T98": {
+   "name": "Angriff auf Fußballfans Dresden",
+   "beschreibung": "Politisch motivierter Angriff auf Fußballfans in Dresden.",
+   "erstellt": "2026-11-29T10:40:30+00:00",
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T99": {
+   "name": "Debatte um Houellebecq",
+   "beschreibung": "Kulturdebatte um den Autor Michel Houellebecq.",
+   "erstellt": "2026-11-29T10:40:30+00:00",
+   "zuletzt": "2026-11-29T10:40:30+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
   }
  }
 }
