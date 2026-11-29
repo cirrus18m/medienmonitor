@@ -13,9 +13,13 @@
 #             und neue Medien“
 #   lager     wie in feeds.yaml: links | mitte | rechts | alternativ
 #   spektrum  links | mitte-links | mitte | mitte-rechts | rechts | unklar
-#   themen    Liste aus Technik, Politik, Gesellschaft, Finanzen, Natur (mehrere möglich);
-#             Filter der YouTube-Seiten. Am 28.11.2026 nach Kanalbeschreibung und den
-#             letzten Videotiteln eingeordnet (Vorschlag, bitte bei Bedarf anpassen)
+#   themen    Liste aus Technik, Innenpolitik, Geopolitik, Gesellschaft, Finanzen, Natur
+#             (mehrere möglich); Filter der YouTube-Seiten. Am 28.11.2026 nach
+#             Kanalbeschreibung und den letzten Videotiteln eingeordnet (Vorschlag, bitte
+#             bei Bedarf anpassen). Innenpolitik = Parteien, Wahlen, Regierung, Haushalt
+#             eines Landes (gleich welches); Geopolitik = Kriege, Bündnisse,
+#             Großmächte. Beide Labels, wenn unter den letzten 15 Videos jeweils etwa drei
+#             oder mehr dazu passen (Stand 28.11.2026)
 #   aktiv     false = wird nicht abgerufen (Grund als Kommentar)
 #
 #   ausschliessen  reguläre Ausdrücke auf den Titel (Groß-/Kleinschreibung egal) für
@@ -36,7 +40,7 @@ kanaele:
     art: oeffentlich
     lager: mitte
     spektrum: mitte
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
     ausschliessen:
       - '^[^|]+ / [^|]+ / '
 
@@ -48,7 +52,7 @@ kanaele:
     art: oeffentlich
     lager: mitte
     spektrum: mitte
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: phoenix
     kanal_id: UCwyiPnNlT8UABRmGmU0T9jg
@@ -58,7 +62,7 @@ kanaele:
     art: oeffentlich
     lager: mitte
     spektrum: mitte
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: DER SPIEGEL
     kanal_id: UC1w6pNGiiLdZgyNpXUnA4Zw
@@ -68,7 +72,7 @@ kanaele:
     art: privat
     lager: links
     spektrum: mitte-links
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: WELT Nachrichtensender
     kanal_id: UCZMsvbAhhRblVGXmEXW8TSA
@@ -78,7 +82,7 @@ kanaele:
     art: privat
     lager: rechts
     spektrum: mitte-rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: BILD
     kanal_id: UC4zcMHyrT_xyWlgy5WGpFFQ
@@ -88,7 +92,7 @@ kanaele:
     art: privat
     lager: rechts
     spektrum: mitte-rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: Ronzheimer
     kanal_id: UC4QT_F-kQYGcxccNzU2jUMw
@@ -98,7 +102,7 @@ kanaele:
     art: privat   # Podcast von Paul Ronzheimer (BILD)
     lager: rechts
     spektrum: mitte-rechts
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: Markus Lanz
     kanal_id: ""
@@ -129,7 +133,7 @@ kanaele:
     art: oeffentlich   # funk (öffentlich-rechtlich finanziert)
     lager: mitte
     spektrum: mitte
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: Die Da Oben!
     kanal_id: UCfb7LAYCeJJiT3gyquv7V5Q
@@ -139,7 +143,7 @@ kanaele:
     art: oeffentlich   # funk (öffentlich-rechtlich finanziert)
     lager: links
     spektrum: mitte-links
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   - name: Simplicissimus
     kanal_id: UCKGMHVipEvuZudhHD05FOYA
@@ -170,7 +174,7 @@ kanaele:
     art: unabhaengig
     lager: links
     spektrum: links
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   - name: Wohlstand für Alle
     kanal_id: UCRprqV4FxwrWQJbZ0VLFS_g
@@ -180,7 +184,7 @@ kanaele:
     art: unabhaengig
     lager: links
     spektrum: links
-    themen: [Finanzen, Politik]
+    themen: [Finanzen, Innenpolitik]
 
   - name: '{ungeskriptet} by Ben'
     kanal_id: UCjkSqbf8E4MybdYmfhlW10A
@@ -190,7 +194,7 @@ kanaele:
     art: unabhaengig   # Interview-Podcast von Ben Berndt; Gäste aus allen Lagern
     lager: mitte
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   # ---------- neue Medien: links ----------
   - name: NachDenkSeiten
@@ -201,7 +205,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: acTVism Munich
     kanal_id: UCe5hl70Es-VQ4OWvxssFH4A
@@ -211,7 +215,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Politik]
+    themen: [Geopolitik]
 
   # ---------- neue Medien: rechts ----------
   - name: NIUS
@@ -222,7 +226,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: Tichys Einblick
     kanal_id: UCB37CFICVTUlewYdbMSChIA
@@ -232,7 +236,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik, Finanzen]
+    themen: [Innenpolitik, Finanzen]
     ausschliessen:
       - 'TE Wecker'
 
@@ -244,7 +248,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: Boris Reitschuster
     kanal_id: UCkSEq4JuI5VxqWIrRY2-pew
@@ -254,7 +258,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: Punkt.PRERADOVIC
     kanal_id: UC-q8URCNmX5Wg4R9kXtW4tg
@@ -264,7 +268,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: Hallo Meinung
     kanal_id: UCbanHTRuGv2Fi7flpO735yw
@@ -274,7 +278,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   - name: Clownswelt
     kanal_id: UCB0H51gtgcpgYGI7LgflNJw
@@ -284,7 +288,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: Die Weltwoche
     kanal_id: UCq-b0dwW97YRZWgSCikWQRA
@@ -294,7 +298,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
     ausschliessen:
       - 'Weltwoche Daily'
 
@@ -306,7 +310,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Finanzen, Politik]
+    themen: [Finanzen, Innenpolitik, Geopolitik]
 
   - name: AUF1
     kanal_id: UChkELlk5GBaUCVx8-94IK_Q
@@ -316,7 +320,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   - name: COMPACT-TV
     kanal_id: UCgvFsn6bRKqND1cW3HpzDrA
@@ -326,7 +330,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   # ---------- Grenzfälle (Wirtschaft/Finanzen mit viel Politik) ----------
   - name: Kettner Edelmetalle
@@ -358,7 +362,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: apolut
     kanal_id: UCDEgEWPYLGJjFleQCsm7M_A
@@ -368,7 +372,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   # ---------- ergänzt am 24.11.2026 (Einordnung: VORSCHLAG, bitte prüfen) ----------
 
@@ -380,7 +384,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Jasmin Kosubek'
     kanal_id: UCuXKxMi1MAxPVZVT0bc976Q
@@ -390,7 +394,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: 'Syriana Analysis'
     kanal_id: UClvD6c1VI75QZWJjA_yiWhg
@@ -400,7 +404,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Prof. Dr. Christian Rieck'
     kanal_id: UCSExr_QUT6h-4sGW5hGjrCA
@@ -410,7 +414,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'Vermietertagebuch (Alexander Raue)'
     kanal_id: UCiTJladOHCMkKndVBsn23VQ
@@ -420,7 +424,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Politik, Finanzen]
+    themen: [Innenpolitik, Geopolitik, Finanzen]
 
   - name: 'Salim Samatou'
     kanal_id: UCs05VH8MBAaX_cNXlrYIZkA
@@ -430,7 +434,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'Hania'
     kanal_id: UC0tDu72Mbzs7t3kAeSC-PLA
@@ -440,7 +444,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Gesellschaft, Politik]
+    themen: [Gesellschaft, Geopolitik]
 
   - name: 'John Mearsheimer'
     kanal_id: UCEaoODAZJF5w20lzcX1v03w
@@ -450,7 +454,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'India Global Review'
     kanal_id: UC83iGbaOhZR8AWNYYNzSNjg
@@ -460,7 +464,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Geopolitik, Gesellschaft]
 
   - name: 'The Peacemonger (Ian Proud)'
     kanal_id: UCItXrWfhxRmaQuOunGfm-7w
@@ -470,7 +474,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'The Diary Of A CEO'
     kanal_id: UCGq-a57w-aPwyi3pW7XLiHw
@@ -500,7 +504,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Moove (auto motor und sport)'
     kanal_id: UC3sFnml7fpaVkaVp1G6aOlg
@@ -520,7 +524,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   - name: 'nextmove'
     kanal_id: UCgmB8S3f8-9dR8alVUZuZxQ
@@ -540,7 +544,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'Neutrality Studies'
     kanal_id: UCHdLVKdAeG6zAeZMGZh91bg
@@ -550,7 +554,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Neutrality Studies Deutsch'
     kanal_id: UCgvmynBTfETXqInYcss5qcQ
@@ -560,7 +564,7 @@ kanaele:
     art: unabhaengig   # deutsche Fassung (synchronisiert)
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Agitator live'
     kanal_id: UCvzYj53DsZxNSJhCqd2Yr3g
@@ -570,7 +574,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   - name: 'Ulrike Guérot'
     kanal_id: UCZXCfY_O6gj2trJ3EQuzlmA
@@ -580,7 +584,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'AKTUALITUM'
     kanal_id: UC0ju8JqCWCs9hO77SnUCmeA
@@ -590,7 +594,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'mym by Simo'
     kanal_id: UCxOGWb_OYoaz2V3QclJT3YA
@@ -630,7 +634,7 @@ kanaele:
     art: unabhaengig   # Ralf Schuler, NIUS
     lager: alternativ
     spektrum: rechts
-    themen: [Politik]
+    themen: [Innenpolitik]
 
   - name: 'Principles by Ray Dalio'
     kanal_id: UCqvaXJ1K3HheTPNjH-KpwXQ
@@ -650,7 +654,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Glenn Diesen Deutsch'
     kanal_id: UC4k3xTKOrVWGJ4kakK6dLuA
@@ -660,7 +664,7 @@ kanaele:
     art: unabhaengig   # deutsche Fassung (synchronisiert)
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'ServusTV On'
     kanal_id: UC-7qscJH_SncZvCm9Ty014Q
@@ -670,7 +674,7 @@ kanaele:
     art: privat
     lager: rechts
     spektrum: mitte-rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: 'Geladen – Batteriepodcast'
     kanal_id: UCjlQUYxw7yjLuq5wTcJE-yA
@@ -700,7 +704,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: 'Asian Boss'
     kanal_id: UC2-_WWPT_124iN6jiym4fOw
@@ -720,7 +724,7 @@ kanaele:
     art: unabhaengig   # wie in feeds.yaml
     lager: alternativ
     spektrum: links
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'The Ezra Klein Show'
     kanal_id: UCnxuOd8obvLLtf5_-YKFbiQ
@@ -730,7 +734,7 @@ kanaele:
     art: privat   # New York Times
     lager: links
     spektrum: mitte-links
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'Prof. Stefan Homburg'
     kanal_id: UCDG7fluFPCLOmFz_Rhc3cXw
@@ -740,7 +744,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Finanzen, Politik]
+    themen: [Finanzen, Innenpolitik]
 
   - name: 'Patrik Baab'
     kanal_id: UCHy1O_b9DSGDrlTSg5ZnSaw
@@ -750,7 +754,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: 'Predictive History'
     kanal_id: UC11aHtNnc5bEPLI4jf6mnYg
@@ -760,7 +764,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Geopolitik, Gesellschaft]
 
   - name: 'Kissler Kompakt'
     kanal_id: UC6RYT0kcxYh_u8OJoAaF1Pg
@@ -770,7 +774,7 @@ kanaele:
     art: unabhaengig
     lager: rechts
     spektrum: mitte-rechts
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'Cyrus Janssen'
     kanal_id: UCxEQsjgRRfGWiJJu_PDygxw
@@ -780,7 +784,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik, Finanzen]
+    themen: [Geopolitik, Finanzen]
 
   - name: 'GZT'
     kanal_id: UClWewRX7n_IY3mBbxmttR5Q
@@ -790,7 +794,7 @@ kanaele:
     art: privat
     lager: mitte
     spektrum: unklar
-    themen: [Politik, Gesellschaft]
+    themen: [Innenpolitik, Gesellschaft]
     aktiv: false   # 24.11.2026: türkisch, passt in keine Sprachauswahl
 
   - name: 'Anti-Spiegel (Thomas Röper)'
@@ -801,7 +805,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Reason2Resist (Dimitri Lascaris)'
     kanal_id: UCcLnmCiZ691HyvB6UvZq69A
@@ -811,7 +815,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Apolut Mirror'
     kanal_id: UCZx1PN9lK5-8wWGfL3PsGCQ
@@ -821,7 +825,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
     aktiv: false   # 24.11.2026: Spiegel von apolut, doppelte Videos
 
   - name: 'TEDx Talks'
@@ -872,7 +876,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Geld für die Welt (Maurice Höfgen)'
     kanal_id: UCqLv2nTsMB_FXtQRFNXjWhA
@@ -882,7 +886,7 @@ kanaele:
     art: unabhaengig
     lager: links
     spektrum: links
-    themen: [Finanzen, Politik]
+    themen: [Finanzen, Innenpolitik]
 
   - name: 'The Grayzone Deutsch'
     kanal_id: UCO5rJweBuv70ZFmnGDb8_OA
@@ -892,7 +896,7 @@ kanaele:
     art: unabhaengig   # deutsche Fassung (synchronisiert)
     lager: alternativ
     spektrum: links
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: 'Wall Street Truthbombs'
     kanal_id: UCTK_cv-y88CScoudcXnS1Ew
@@ -912,7 +916,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Politik, Finanzen]
+    themen: [Innenpolitik, Geopolitik, Finanzen]
 
   - name: 'Ärzte ohne Grenzen'
     kanal_id: UCATiQARrE7ft2iI0wMafVjw
@@ -932,7 +936,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: 'The Cradle'
     kanal_id: UC2liaNc5y50YBVjgXiQxdHQ
@@ -942,7 +946,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'Double Down News'
     kanal_id: UCeRYN0tYBQVrC2cKsxJjdow
@@ -952,7 +956,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Politik]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: 'Asianometry'
     kanal_id: UC1LpsuAUaKoMzzJSEt5WImw
@@ -992,7 +996,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'RethinkX'
     kanal_id: UCBQAC69i3HBvraOMvJEj58g
@@ -1012,7 +1016,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Politik]
+    themen: [Geopolitik]
 
   - name: 'media.ccc.de (Chaos Computer Club)'
     kanal_id: UC2TXq_t06Hjdr2g_KdKpHQg

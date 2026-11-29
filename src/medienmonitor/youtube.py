@@ -33,7 +33,7 @@ MAX_PER_CHANNEL = 3  # per list, so that a few busy channels do not fill it
 MIN_DURATION_S = 8 * 60  # interviews, talks and documentaries, no news clips or Shorts
 SCHEMA = 4
 # Topic labels of the channels (field "themen" in youtube.yaml, several possible).
-THEMES = ("Technik", "Politik", "Gesellschaft", "Finanzen", "Natur")
+THEMES = ("Technik", "Innenpolitik", "Geopolitik", "Gesellschaft", "Finanzen", "Natur")
 ALL_THEMES = "alle"
 LANGUAGES = ("de", "en")  # choices of the chart; "alle" = both
 LISTS = ("de", "en", "alle")
