@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "naechste_nr": 106,
+ "naechste_nr": 113,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
    "beschreibung": "Bundestag beschließt den Haushalt mit hoher Neuverschuldung, Kritik auch aus der CDU.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -33,8 +33,8 @@
    "name": "Druckerei stoppt NIUS-Zeitung",
    "beschreibung": "Druckerei kündigt Vertrag für die NIUS-Zeitung nach SPD-Kampagne.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -42,8 +42,8 @@
    "name": "Genderverbot im Auswärtigen Amt",
    "beschreibung": "Außenminister Wadephul verbietet Gendersprache, Grüne kritisieren das.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -51,8 +51,8 @@
    "name": "Landtagswahl Sachsen-Anhalt Siegmund",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T13:26:27+00:00",
-   "anzahl": 17,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 26,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 28,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T13:26:27+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -132,8 +132,8 @@
    "name": "Migration und Abschiebungen",
    "beschreibung": "Abschiebungen, Asylunterkünfte und Kriminalität im Migrationskontext.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -141,8 +141,8 @@
    "name": "Konjunktur und Arbeitsmarkt",
    "beschreibung": "Wirtschaftsdaten und Lage der deutschen und europäischen Wirtschaft.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T13:26:27+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T13:26:27+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -177,8 +177,8 @@
    "name": "Debatte über Sprachverbote",
    "beschreibung": "Meinungsfreiheit und Sprachregeln, Fall Steinhöfel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -304,8 +304,8 @@
    "name": "Schroeder-Poschardt-Streit",
    "beschreibung": "Kabarettist Florian Schroeder wirft Ulf Poschardt ein rechtsradikales Narrativ vor.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -331,8 +331,8 @@
    "name": "Wahlen in Spanien und Schweden",
    "beschreibung": "Rechte Parteien gewinnen bei Wahlen in Spanien und Schweden an Einfluss.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T13:26:27+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -358,8 +358,8 @@
    "name": "Jusos und SPD-Linkskurs",
    "beschreibung": "Juso-Chef Türmer fordert einen Linkskurs der SPD, der Generalsekretär wirbt bei den Jusos für Vergesellschaftung.",
    "erstellt": "2026-11-28T02:46:57+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -439,8 +439,8 @@
    "name": "Sicherheit auf Weihnachtsmärkten",
    "beschreibung": "Festnahme mit Beilen und verstärkte Sicherheitsmaßnahmen auf Weihnachtsmärkten.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-29T13:26:27+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -547,8 +547,8 @@
    "name": "BSW-Parteitag Magdeburger Weg",
    "beschreibung": "BSW beschließt Kurs zur Zusammenarbeit mit der AfD in Sachsen-Anhalt, Austritte folgen.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -853,8 +853,8 @@
    "name": "Gasspeicher und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-11-29T13:26:27+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -947,6 +947,69 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T106": {
+   "name": "Palantir-Chef Karp zu Deutschland",
+   "beschreibung": "Palantir-Chef Karp kritisiert Deutschlands Tech-Lage und verkauft KI an Polen.",
+   "erstellt": "2026-11-29T19:24:56+00:00",
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T107": {
+   "name": "Umgang mit der AfD",
+   "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
+   "erstellt": "2026-11-29T19:24:56+00:00",
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T108": {
+   "name": "Rumänische Präsidentschaftswahl 2024",
+   "beschreibung": "Streit um die Auszählung und Annullierung der rumänischen Wahl.",
+   "erstellt": "2026-11-29T19:24:56+00:00",
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T109": {
+   "name": "Razzia gegen Hawala-Netzwerk",
+   "beschreibung": "Großrazzia gegen mutmaßliches Hawala-Netzwerk mit 120 Millionen Euro.",
+   "erstellt": "2026-11-29T19:24:56+00:00",
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T110": {
+   "name": "Überparteilicher Kandidat Linke Grüne",
+   "beschreibung": "Grüne kritisieren Linken-Chef wegen Absage an einen überparteilichen Kandidaten.",
+   "erstellt": "2026-11-29T19:24:56+00:00",
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T111": {
+   "name": "EU-Corona-Schulden Rückzahlung",
+   "beschreibung": "Mögliche Verschiebung der Rückzahlungsfristen für EU-Corona-Schulden.",
+   "erstellt": "2026-11-29T19:24:56+00:00",
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T112": {
+   "name": "Kernkraft-Debatte im Ausland",
+   "beschreibung": "Taiwan und Spanien diskutieren Rückkehr zur oder Bedarf an Atomkraft.",
+   "erstellt": "2026-11-29T19:24:56+00:00",
+   "zuletzt": "2026-11-29T19:24:56+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
   }
  }
 }
