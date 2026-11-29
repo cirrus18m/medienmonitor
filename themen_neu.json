@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 100,
+ "naechste_nr": 106,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -51,8 +51,8 @@
    "name": "Landtagswahl Sachsen-Anhalt Siegmund",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 13,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -141,8 +141,8 @@
    "name": "Konjunktur und Arbeitsmarkt",
    "beschreibung": "Wirtschaftsdaten und Lage der deutschen und europäischen Wirtschaft.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -286,9 +286,10 @@
    "beschreibung": "Diverse Einzelthemen.",
    "erstellt": "2026-11-28T01:20:54+00:00",
    "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 16,
+   "anzahl": 0,
    "zusammengelegt_in": null,
-   "ressort": "panorama"
+   "ressort": "panorama",
+   "aufgeloest": "2026-11-29T13:26:27+00:00"
   },
   "T33": {
    "name": "Klöckner und Linke-Sitzblockade",
@@ -330,8 +331,8 @@
    "name": "Wahlen in Spanien und Schweden",
    "beschreibung": "Rechte Parteien gewinnen bei Wahlen in Spanien und Schweden an Einfluss.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-11-28T01:20:54+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -438,8 +439,8 @@
    "name": "Sicherheit auf Weihnachtsmärkten",
    "beschreibung": "Festnahme mit Beilen und verstärkte Sicherheitsmaßnahmen auf Weihnachtsmärkten.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -519,8 +520,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -528,8 +529,8 @@
    "name": "COP31 Klimakonferenz",
    "beschreibung": "Scheitern der Klimakonferenz und Klagepläne armer Länder.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -582,8 +583,8 @@
    "name": "AfD-Machtkampf in NRW",
    "beschreibung": "Interner Streit der AfD in Nordrhein-Westfalen.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-11-28T20:18:40+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -654,8 +655,8 @@
    "name": "SpaceX Starshield und Musk",
    "beschreibung": "Ein US-Senator will Starshield-Gelder für Musk sperren.",
    "erstellt": "2026-11-29T02:14:56+00:00",
-   "zuletzt": "2026-11-29T02:14:56+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -663,8 +664,8 @@
    "name": "KI-Nutzung und ihre Folgen",
    "beschreibung": "Studien und Berichte zu KI in Bankwesen, Schule und Alltag.",
    "erstellt": "2026-11-29T02:14:56+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -852,8 +853,8 @@
    "name": "Gasspeicher und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-11-29T10:40:30+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -892,6 +893,60 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "kultur"
+  },
+  "T100": {
+   "name": "Schweizer Abstimmung zu Waffenexporten",
+   "beschreibung": "Die Schweiz stimmt für eine Lockerung der Waffenexportregeln.",
+   "erstellt": "2026-11-29T13:26:27+00:00",
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T101": {
+   "name": "USAID-Akten Veröffentlichung",
+   "beschreibung": "Veröffentlichte USAID-Akten zu Entwicklungshilfe, Zensur und Revolutionen.",
+   "erstellt": "2026-11-29T13:26:27+00:00",
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T102": {
+   "name": "Wohnungsbau in Syrien Steuergeld",
+   "beschreibung": "Deutschland finanziert Wohnungsbau in Syrien ohne Rückkehrgarantie.",
+   "erstellt": "2026-11-29T13:26:27+00:00",
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T103": {
+   "name": "Tod auf Wasserrutsche",
+   "beschreibung": "Ein 14-Jähriger stirbt auf einer Wasserrutsche in einem Freizeitbad.",
+   "erstellt": "2026-11-29T13:26:27+00:00",
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T104": {
+   "name": "Autoreduzierung in Städten",
+   "beschreibung": "Der Städtetagspräsident fordert deutlich weniger Autos in Städten.",
+   "erstellt": "2026-11-29T13:26:27+00:00",
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T105": {
+   "name": "Montagsspaziergänge Aufruf",
+   "beschreibung": "Aufruf zu Montags-Spaziergängen als Protestform.",
+   "erstellt": "2026-11-29T13:26:27+00:00",
+   "zuletzt": "2026-11-29T13:26:27+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
