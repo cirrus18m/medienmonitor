@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 241,
+ "naechste_nr": 261,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 25,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -33,8 +33,8 @@
    "name": "Druckerei stoppt NIUS-Zeitung",
    "beschreibung": "Druckerei kündigt Vertrag für die NIUS-Zeitung nach SPD-Kampagne.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 17,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -51,8 +51,8 @@
    "name": "Landtagswahl Sachsen-Anhalt Siegmund",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 79,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 80,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 68,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 71,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 38,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 42,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -123,8 +123,8 @@
    "name": "Gaza und Israel",
    "beschreibung": "Berichte und Debatten zum Gazakrieg und zu Israel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 20,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 21,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 39,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 40,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -159,8 +159,8 @@
    "name": "EU-Haushalt und Kommission",
    "beschreibung": "EU-Haushaltsgipfel, Erweiterung und Machtfragen in der Kommission.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 17,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -168,8 +168,8 @@
    "name": "EU-Russland-Sanktionen und Beziehungen",
    "beschreibung": "Sanktionen, Schröders Mandat und deutsch-russische Kontakte.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 37,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 39,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -646,8 +646,8 @@
    "name": "Nvidia, China und Spionagevorwürfe",
    "beschreibung": "Nvidia gerät wegen Chinageschäft und Kontakten zu Spionen unter Druck.",
    "erstellt": "2026-11-29T02:14:56+00:00",
-   "zuletzt": "2026-12-03T19:39:20+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -664,8 +664,8 @@
    "name": "KI-Nutzung und ihre Folgen",
    "beschreibung": "Studien und Berichte zu KI in Bankwesen, Schule und Alltag.",
    "erstellt": "2026-11-29T02:14:56+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 27,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -853,8 +853,8 @@
    "name": "Gasspeicher und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -1150,8 +1150,8 @@
    "name": "Frankreich Rechte und Gewalt",
    "beschreibung": "Französische Politik zwischen Le Pen, Mélenchon und Angriff auf Le-Pen-Jugend.",
    "erstellt": "2026-12-01T02:33:14+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1357,8 +1357,8 @@
    "name": "Isar Aerospace Schwerlastrakete",
    "beschreibung": "Isar Aerospace kündigt eine Schwerlastrakete an.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-03T19:39:20+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -1447,8 +1447,8 @@
    "name": "Betriebsrentengesetz im Mittelstand",
    "beschreibung": "Das neue Betriebsrentengesetz ändert laut Kritik wenig.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-03T19:39:20+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -1654,8 +1654,8 @@
    "name": "Krankenhaus verweigert AfD-Politikerin Behandlung",
    "beschreibung": "Vorwurf, einer AfD-Politikerin sei eine Krankenhausbehandlung verweigert worden.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-03T19:39:20+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -1834,8 +1834,8 @@
    "name": "Ukrainische Seedrohnen im Mittelmeer",
    "beschreibung": "Ukrainische Angriffe auf See und die Reaktionen in Europa.",
    "erstellt": "2026-12-04T10:20:16+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2104,8 +2104,8 @@
    "name": "Palantir und Militär-KI",
    "beschreibung": "Palantir gewinnt Einfluss auf Armeen durch Algorithmen.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2162,6 +2162,186 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T241": {
+   "name": "NATO-Arbeitsteilung und Struktur",
+   "beschreibung": "Neue militärpolitische Aufgabenverteilung innerhalb der NATO.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T242": {
+   "name": "Ausweisung eines junge-Welt-Redakteurs",
+   "beschreibung": "Drohende Ausweisung eines Redakteurs der Zeitung junge Welt.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T243": {
+   "name": "Debatte über linken Antisemitismus",
+   "beschreibung": "Kontroverse darüber, ob es linken Antisemitismus gibt.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T244": {
+   "name": "Schlesinger-Prozess und RBB-Boni",
+   "beschreibung": "Prozess gegen Schlesinger und Bonuszahlungen beim RBB.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T245": {
+   "name": "Erbe von Warren Buffett",
+   "beschreibung": "Verwendung des hinterlassenen Vermögens von Warren Buffett.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T246": {
+   "name": "Proteste in Albanien",
+   "beschreibung": "Polizeieinsatz gegen Proteste in Albanien.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T247": {
+   "name": "Pakistan-Saudi-Arabien Verteidigungspakt",
+   "beschreibung": "Rolle pakistanischer Truppen in Saudi-Arabien nach dem Pakt.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T248": {
+   "name": "Yuan-Aufwertung durch China",
+   "beschreibung": "Peking steuert die Aufwertung des Yuan.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T249": {
+   "name": "Meldepflicht für Lebensmittellabore",
+   "beschreibung": "Bund will Meldepflicht für Labore bei Lebensmittelkontrollen streichen.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T250": {
+   "name": "Schweizer Abstimmung über Waffenexporte",
+   "beschreibung": "Volksabstimmung über Waffenexporte und Folgen für Rheinmetall.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T251": {
+   "name": "Erbschaftsteuer und Großvermögen",
+   "beschreibung": "Steuervermeidung beim Vererben großer Vermögen.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T252": {
+   "name": "Ebola-Ausbruch im Kongo",
+   "beschreibung": "Ausbreitung von Ebola in der DR Kongo im Kriegskontext.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T253": {
+   "name": "EU-Plastikabgabe",
+   "beschreibung": "Kritik an der Plastikabgabe der Mitgliedstaaten an die EU.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T254": {
+   "name": "Russische Atomwaffe im All",
+   "beschreibung": "Berichte über Sputnik-S und angebliche russische Atomwaffe im Orbit.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T255": {
+   "name": "Berliner Mietwohnungen und Bund",
+   "beschreibung": "Debatte über Mietwohnungen in Berlin und Zuständigkeit des Bundes.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T256": {
+   "name": "Kommentar zu Kriegführung und Feindbild",
+   "beschreibung": "Meinungsbeitrag zu Kriegführung und Kenntnis des Gegners.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T257": {
+   "name": "85 Jahre Pearl Harbor",
+   "beschreibung": "Historischer Rückblick auf Pearl Harbor.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T258": {
+   "name": "EU-Corona-Schulden Rückzahlung",
+   "beschreibung": "Mögliche Verschiebung der Rückzahlungsfristen für EU-Corona-Schulden.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T259": {
+   "name": "Kommentar zu Systemkritik und Eliten",
+   "beschreibung": "Meinungsbeitrag zu Eliten und Systemkritik.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T260": {
+   "name": "Digitale Identität Zwang",
+   "beschreibung": "Warnungen vor einem Zwang zur digitalen Identität.",
+   "erstellt": "2026-12-05T02:31:44+00:00",
+   "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
