@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 271,
+ "naechste_nr": 284,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -51,8 +51,8 @@
    "name": "Landtagswahl Sachsen-Anhalt Siegmund",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 84,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 85,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 72,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 74,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 42,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 43,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 40,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 41,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -547,8 +547,8 @@
    "name": "BSW-Parteitag Magdeburger Weg",
    "beschreibung": "BSW beschließt Kurs zur Zusammenarbeit mit der AfD in Sachsen-Anhalt, Austritte folgen.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 18,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -565,8 +565,8 @@
    "name": "Kritik an staatlicher Bevormundung",
    "beschreibung": "Kommentar zu staatlichen Eingriffen gegenüber Bürgern.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 26,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 27,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1636,8 +1636,8 @@
    "name": "Spanien: Wahlen und Regierungsbildung",
    "beschreibung": "VOX fordert Massenabschiebungen als Bedingung für einen Regierungspakt in Spanien.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 45,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 47,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1942,8 +1942,8 @@
    "name": "Querdenker in Paraguay",
    "beschreibung": "Reportage über Querdenker in Paraguay.",
    "erstellt": "2026-12-04T10:20:16+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -2014,8 +2014,8 @@
    "name": "Kaulitz bei Wetten, dass",
    "beschreibung": "Auftritt von Bill Kaulitz bei „Wetten, dass ...?“ im ZDF und die Reaktionen darauf.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -2432,6 +2432,123 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T271": {
+   "name": "CDU-Landesvorsitz Sachsen-Anhalt Müller",
+   "beschreibung": "Sepp Müller wird knapp zum neuen CDU-Landesvorsitzenden in Sachsen-Anhalt gewählt.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 5,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T272": {
+   "name": "Grüner Parteitag und Wirtschaftskurs",
+   "beschreibung": "Kritik am Kurs der Grünen und an Äußerungen zu Schrumpfung der Wirtschaft.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T273": {
+   "name": "Migration über Mittelmeer und EU-Pakt",
+   "beschreibung": "Zahlen zu illegalen Einreisen, Schleppern und Ausnahmen im EU-Migrationspakt.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T274": {
+   "name": "Indien Frauenquote und Parlamentsumbau",
+   "beschreibung": "Modis Reform der Parlamente und Frauenquote in Indien.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T275": {
+   "name": "Polen Verfassungsstreit",
+   "beschreibung": "Vorwürfe, die polnische Verfassung werde ausgehebelt.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T276": {
+   "name": "Neuköllner Linke schließt Presse aus",
+   "beschreibung": "Die Linke in Neukölln schließt die Presse von der Vorstandswahl aus.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T277": {
+   "name": "Abschiebung wohnungsloser EU-Bürger",
+   "beschreibung": "Berlin lehnt erleichterte Abschiebung obdachloser EU-Bürger ab.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T278": {
+   "name": "Verurteilung IB-Bundessprecher",
+   "beschreibung": "Ein Sprecher der Identitären Bewegung wird wegen Missachtung eines Ausreiseverbots verurteilt.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T279": {
+   "name": "Klimaklage Umwelthilfe Baden-Württemberg",
+   "beschreibung": "Die Deutsche Umwelthilfe gewinnt eine Klimaklage gegen Baden-Württemberg.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T280": {
+   "name": "Nikolaus-Nutzung durch Partei",
+   "beschreibung": "Streit, ob eine Partei den Heiligen Nikolaus verwenden darf.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T281": {
+   "name": "Versprechen-Aussage Thomas Schulze",
+   "beschreibung": "Interview mit Thomas Schulze zu einem Versprechen.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T282": {
+   "name": "Kosten für Deutschland",
+   "beschreibung": "Kommentar zu wachsenden finanziellen Belastungen Deutschlands.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T283": {
+   "name": "Weihnachten in Moskau",
+   "beschreibung": "Bericht über Weihnachtsstimmung in Moskau während des Krieges.",
+   "erstellt": "2026-12-05T20:43:06+00:00",
+   "zuletzt": "2026-12-05T20:43:06+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
   }
  }
 }
