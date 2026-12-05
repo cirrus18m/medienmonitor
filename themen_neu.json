@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 261,
+ "naechste_nr": 271,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -51,8 +51,8 @@
    "name": "Landtagswahl Sachsen-Anhalt Siegmund",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 80,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 84,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 71,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 72,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 32,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 33,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -123,8 +123,8 @@
    "name": "Gaza und Israel",
    "beschreibung": "Berichte und Debatten zum Gazakrieg und zu Israel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 21,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 22,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 40,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 42,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 39,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 40,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -331,9 +331,9 @@
    "name": "Wahlen in Spanien und Schweden",
    "beschreibung": "Rechte Parteien gewinnen bei Wahlen in Spanien und Schweden an Einfluss.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 38,
-   "zusammengelegt_in": null,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 39,
+   "zusammengelegt_in": "T182",
    "ressort": "politik"
   },
   "T38": {
@@ -439,8 +439,8 @@
    "name": "Sicherheit auf Weihnachtsmärkten",
    "beschreibung": "Festnahme mit Beilen und verstärkte Sicherheitsmaßnahmen auf Weihnachtsmärkten.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-12-03T19:39:20+00:00",
-   "anzahl": 25,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 26,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -547,8 +547,8 @@
    "name": "BSW-Parteitag Magdeburger Weg",
    "beschreibung": "BSW beschließt Kurs zur Zusammenarbeit mit der AfD in Sachsen-Anhalt, Austritte folgen.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -853,8 +853,8 @@
    "name": "Gasspeicher und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -904,11 +904,11 @@
    "ressort": "politik"
   },
   "T101": {
-   "name": "USAID-Akten Veröffentlichung",
+   "name": "USAID-Medienfinanzierung",
    "beschreibung": "Veröffentlichte USAID-Akten zu Entwicklungshilfe, Zensur und Revolutionen.",
    "erstellt": "2026-11-29T13:26:27+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 26,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1204,8 +1204,8 @@
    "name": "SPD-Kurs gegen Musk und Kapitalismus",
    "beschreibung": "Die SPD fordert mehr Staatseigentum und attackiert Elon Musk.",
    "erstellt": "2026-12-01T21:31:11+00:00",
-   "zuletzt": "2026-12-03T19:39:20+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1465,8 +1465,8 @@
    "name": "Kontosperrung bei DiEM25",
    "beschreibung": "Eine Bank sperrt das Konto der politischen Bewegung DiEM25.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1584,7 +1584,7 @@
    "erstellt": "2026-12-02T17:34:33+00:00",
    "zuletzt": "2026-12-04T19:47:14+00:00",
    "anzahl": 4,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T101",
    "ressort": "politik"
   },
   "T177": {
@@ -1633,11 +1633,11 @@
    "ressort": "panorama"
   },
   "T182": {
-   "name": "Spanien Regierungspakt mit VOX",
+   "name": "Spanien: Wahlen und Regierungsbildung",
    "beschreibung": "VOX fordert Massenabschiebungen als Bedingung für einen Regierungspakt in Spanien.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 45,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1672,8 +1672,8 @@
    "name": "Rekord-Strompreis bei Dunkelflaute",
    "beschreibung": "Der Strompreis steigt bei Windflaute und Kälte auf den höchsten Stand seit Jahren.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 13,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -1753,8 +1753,8 @@
    "name": "Klimapolitik-Skepsis",
    "beschreibung": "Beiträge, die Klimaschutzpolitik und Klimawissen infrage stellen.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -1831,11 +1831,11 @@
    "ressort": "panorama"
   },
   "T204": {
-   "name": "Ukrainische Seedrohnen im Mittelmeer",
+   "name": "Ukrainische Drohnen und Europa",
    "beschreibung": "Ukrainische Angriffe auf See und die Reaktionen in Europa.",
    "erstellt": "2026-12-04T10:20:16+00:00",
    "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 4,
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1845,7 +1845,7 @@
    "erstellt": "2026-12-04T10:20:16+00:00",
    "zuletzt": "2026-12-04T10:20:16+00:00",
    "anzahl": 2,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T204",
    "ressort": "politik"
   },
   "T206": {
@@ -1989,7 +1989,7 @@
    "erstellt": "2026-12-04T10:20:16+00:00",
    "zuletzt": "2026-12-04T10:20:16+00:00",
    "anzahl": 1,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T230",
    "ressort": "wirtschaft"
   },
   "T222": {
@@ -2014,8 +2014,8 @@
    "name": "Kaulitz bei Wetten, dass",
    "beschreibung": "Auftritt von Bill Kaulitz bei „Wetten, dass ...?“ im ZDF und die Reaktionen darauf.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -2065,11 +2065,11 @@
    "ressort": "politik"
   },
   "T230": {
-   "name": "Bitcoin und Quantencomputer-Sicherheit",
+   "name": "Bitcoin: Kurssturz und Quantenrisiko",
    "beschreibung": "Sorgen vor einem Ende der Bitcoin-Sicherheit.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2077,8 +2077,8 @@
    "name": "SPD und Jusos Kurs",
    "beschreibung": "Debatte über Kurs der SPD und Kontakte der Jusos.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2284,8 +2284,8 @@
    "name": "Russische Atomwaffe im All",
    "beschreibung": "Berichte über Sputnik-S und angebliche russische Atomwaffe im Orbit.",
    "erstellt": "2026-12-05T02:31:44+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2339,6 +2339,96 @@
    "beschreibung": "Warnungen vor einem Zwang zur digitalen Identität.",
    "erstellt": "2026-12-05T02:31:44+00:00",
    "zuletzt": "2026-12-05T02:31:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T261": {
+   "name": "Versorgungswerk der Zahnärztekammer Berlin",
+   "beschreibung": "Bericht über den Skandal um das Versorgungswerk der Zahnärztekammer Berlin.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T262": {
+   "name": "Obrigkeitshörigkeit und Staatsmacht",
+   "beschreibung": "Interview über wachsende Servilität gegenüber Regierung und Militär.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T263": {
+   "name": "Terafab und KI im All",
+   "beschreibung": "Bericht über eine geplante Chipfabrik für KI im Weltraum.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T264": {
+   "name": "Justizskandal in Niedersachsen",
+   "beschreibung": "Bericht über einen Justizskandal und dessen politische Folgen in Niedersachsen.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T265": {
+   "name": "Initiative Choose Europe",
+   "beschreibung": "Kritischer Kommentar zur Initiative „Choose Europe“.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T266": {
+   "name": "Gescheiterte Elf-Milliarden-Übernahme",
+   "beschreibung": "Bericht über das Scheitern einer Unternehmensübernahme im Wert von elf Milliarden Euro.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T267": {
+   "name": "Fluglotsenmangel und Bewerberauswahl",
+   "beschreibung": "Vorwurf, Fluglotsen fehlten wegen Ablehnung weißer Bewerber.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T268": {
+   "name": "GIZ Diversitätstrainings",
+   "beschreibung": "Kritik an den Kosten verpflichtender Diversitätstrainings bei der GIZ.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T269": {
+   "name": "Spiegel-Berichterstattung über AfD-Politiker",
+   "beschreibung": "Kritik an der Darstellung eines Politikers im Spiegel.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T270": {
+   "name": "Urteil Vergewaltigung Syrer Bewährung",
+   "beschreibung": "Kritik an einem Bewährungsurteil gegen einen Syrer wegen Vergewaltigung.",
+   "erstellt": "2026-12-05T12:14:42+00:00",
+   "zuletzt": "2026-12-05T12:14:42+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
