@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 302,
+ "naechste_nr": 316,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 26,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 27,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -48,11 +48,11 @@
    "ressort": "politik"
   },
   "T6": {
-   "name": "Landtagswahl Sachsen-Anhalt Siegmund",
+   "name": "CDU Sachsen-Anhalt: Siegmund und Müller",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 87,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 98,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 44,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 45,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -123,8 +123,8 @@
    "name": "Gaza und Israel",
    "beschreibung": "Berichte und Debatten zum Gazakrieg und zu Israel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 22,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 23,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -520,8 +520,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 31,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 35,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -850,11 +850,11 @@
    "ressort": "gesellschaft"
   },
   "T95": {
-   "name": "Gasspeicher und Energiewende-Kritik",
+   "name": "Habeck, Gaspreis und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 20,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 27,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 31,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1201,11 +1201,11 @@
    "ressort": "panorama"
   },
   "T134": {
-   "name": "SPD-Kurs gegen Musk und Kapitalismus",
+   "name": "SPD-Kurs und 111 Thesen",
    "beschreibung": "Die SPD fordert mehr Staatseigentum und attackiert Elon Musk.",
    "erstellt": "2026-12-01T21:31:11+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1672,8 +1672,8 @@
    "name": "Rekord-Strompreis bei Dunkelflaute",
    "beschreibung": "Der Strompreis steigt bei Windflaute und Kälte auf den höchsten Stand seit Jahren.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2014,8 +2014,8 @@
    "name": "Kaulitz bei Wetten, dass",
    "beschreibung": "Auftritt von Bill Kaulitz bei „Wetten, dass ...?“ im ZDF und die Reaktionen darauf.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -2079,7 +2079,7 @@
    "erstellt": "2026-12-04T19:47:14+00:00",
    "zuletzt": "2026-12-05T12:14:42+00:00",
    "anzahl": 3,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T134",
    "ressort": "politik"
   },
   "T232": {
@@ -2286,7 +2286,7 @@
    "erstellt": "2026-12-05T02:31:44+00:00",
    "zuletzt": "2026-12-05T12:14:42+00:00",
    "anzahl": 2,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T287",
    "ressort": "politik"
   },
   "T255": {
@@ -2439,7 +2439,7 @@
    "erstellt": "2026-12-05T20:43:06+00:00",
    "zuletzt": "2026-12-05T20:43:06+00:00",
    "anzahl": 5,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T6",
    "ressort": "politik"
   },
   "T272": {
@@ -2554,8 +2554,8 @@
    "name": "Frederiksen zu Bevölkerungsaustausch",
    "beschreibung": "Dänemarks Regierungschefin äußert sich zur Debatte über Bevölkerungsaustausch.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2582,7 +2582,7 @@
    "beschreibung": "Waffentests, Rüstungsprojekte und Raumfahrt-Aktivitäten im Orbit und Pentagon-Pläne.",
    "erstellt": "2026-12-06T02:27:03+00:00",
    "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 5,
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -2708,6 +2708,132 @@
    "beschreibung": "Kritik an der EU-Abgasnorm Euro 7.",
    "erstellt": "2026-12-06T02:27:03+00:00",
    "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T302": {
+   "name": "Habeck und Atomstrom-Kosten",
+   "beschreibung": "Habeck räumt ein, dass Strom bei Weiterbetrieb der Atomkraftwerke günstiger wäre.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": "T95",
+   "ressort": "politik"
+  },
+  "T303": {
+   "name": "Anti-AfD-Proteste und Polizei",
+   "beschreibung": "Strafanzeigen nach Angriffen auf Polizisten bei Anti-AfD-Protesten und Streit um Drohung gegen Sachsen-Anhalt.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T304": {
+   "name": "Mercedes Arbeitszeiterhöhung",
+   "beschreibung": "Die Wochenarbeitszeit bei Mercedes steigt von 35 auf 37,5 Stunden.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T305": {
+   "name": "Drosten Mercator-Professur",
+   "beschreibung": "Christian Drosten erhält eine Mercator-Professur und wird dafür kritisiert.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T306": {
+   "name": "Deutsche Welle Hamas-Propaganda",
+   "beschreibung": "Die Deutsche Welle räumt Fehler bei Hamas-nahen Inhalten ein.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T307": {
+   "name": "Prinz Reuß Haft",
+   "beschreibung": "Bericht über die Haft von Prinz Reuß.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T308": {
+   "name": "Hinrichtung von Nidal Hasan",
+   "beschreibung": "Die USA richten den Fort-Hood-Attentäter Nidal Hasan hin.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T309": {
+   "name": "Indien Hyperschallwaffen",
+   "beschreibung": "Indien will Chinas Vorsprung bei Hyperschallwaffen verkürzen.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T310": {
+   "name": "MI6 Warnung vor KI",
+   "beschreibung": "Der britische Geheimdienst MI6 warnt vor Gefahren der KI.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T311": {
+   "name": "EU-Sanktionen gegen EU-Bürger",
+   "beschreibung": "Kritik an EU-Sanktionen gegen Bürger und Meinungsfreiheit.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T312": {
+   "name": "Krise der Schweinemäster",
+   "beschreibung": "Schweinemäster machen pro Tier hohe Verluste.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T313": {
+   "name": "Umfrage zu Impfskepsis Großbritannien",
+   "beschreibung": "Pfizer-finanzierte Umfrage zur Impfablehnung in Großbritannien.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T314": {
+   "name": "Grönland Sommertemperaturen früher",
+   "beschreibung": "Studie zu wärmeren Sommern in Grönland in der Vergangenheit.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T315": {
+   "name": "Vermögensstatistik Deutschland",
+   "beschreibung": "Debatte über Vermögensverteilung in Deutschland.",
+   "erstellt": "2026-12-06T12:12:11+00:00",
+   "zuletzt": "2026-12-06T12:12:11+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
