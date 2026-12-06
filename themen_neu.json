@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "naechste_nr": 284,
+ "naechste_nr": 302,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
    "beschreibung": "Bundestag beschließt den Haushalt mit hoher Neuverschuldung, Kritik auch aus der CDU.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 18,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 25,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 26,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -51,8 +51,8 @@
    "name": "Landtagswahl Sachsen-Anhalt Siegmund",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 85,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 87,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 74,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 78,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 33,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 34,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 42,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 44,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 43,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 46,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -159,8 +159,8 @@
    "name": "EU-Haushalt und Kommission",
    "beschreibung": "EU-Haushaltsgipfel, Erweiterung und Machtfragen in der Kommission.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 18,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -439,8 +439,8 @@
    "name": "Sicherheit auf Weihnachtsmärkten",
    "beschreibung": "Festnahme mit Beilen und verstärkte Sicherheitsmaßnahmen auf Weihnachtsmärkten.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 26,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 27,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -520,8 +520,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 29,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 31,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -565,8 +565,8 @@
    "name": "Kritik an staatlicher Bevormundung",
    "beschreibung": "Kommentar zu staatlichen Eingriffen gegenüber Bürgern.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -646,8 +646,8 @@
    "name": "Nvidia, China und Spionagevorwürfe",
    "beschreibung": "Nvidia gerät wegen Chinageschäft und Kontakten zu Spionen unter Druck.",
    "erstellt": "2026-11-29T02:14:56+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -853,8 +853,8 @@
    "name": "Gasspeicher und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 18,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 20,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -907,8 +907,8 @@
    "name": "USAID-Medienfinanzierung",
    "beschreibung": "Veröffentlichte USAID-Akten zu Entwicklungshilfe, Zensur und Revolutionen.",
    "erstellt": "2026-11-29T13:26:27+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1294,8 +1294,8 @@
    "name": "ARD-Warnhinweise bei Weihnachtsfilmen",
    "beschreibung": "Die ARD versieht Weihnachtsklassiker mit Warnhinweisen, was Kritik auslöst.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -1636,8 +1636,8 @@
    "name": "Spanien: Wahlen und Regierungsbildung",
    "beschreibung": "VOX fordert Massenabschiebungen als Bedingung für einen Regierungspakt in Spanien.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 47,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 48,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1654,8 +1654,8 @@
    "name": "Krankenhaus verweigert AfD-Politikerin Behandlung",
    "beschreibung": "Vorwurf, einer AfD-Politikerin sei eine Krankenhausbehandlung verweigert worden.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -1672,8 +1672,8 @@
    "name": "Rekord-Strompreis bei Dunkelflaute",
    "beschreibung": "Der Strompreis steigt bei Windflaute und Kälte auf den höchsten Stand seit Jahren.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -1699,8 +1699,8 @@
    "name": "Liebich bleibt im Männergefängnis",
    "beschreibung": "Ein Gericht entscheidet, dass Marla-Svenja Liebich in der Männerhaft bleibt.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-04T19:47:14+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -1717,8 +1717,8 @@
    "name": "BKA-Kriminalitätszahlen",
    "beschreibung": "Neue BKA-Zahlen zu Gewalt gegen Frauen, Klinikkriminalität und Mafia-Gruppen.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -1753,8 +1753,8 @@
    "name": "Klimapolitik-Skepsis",
    "beschreibung": "Beiträge, die Klimaschutzpolitik und Klimawissen infrage stellen.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -1807,8 +1807,8 @@
    "name": "Corona-Protokolle und Lars Hünich",
    "beschreibung": "Berichte über geheime Corona-Protokolle im Zusammenhang mit Lars Hünich.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -1906,8 +1906,8 @@
    "name": "Kiesewetter Unterlassungsverfahren",
    "beschreibung": "Kiesewetter scheitert vor Gericht mit einem Unterlassungsverlangen.",
    "erstellt": "2026-12-04T10:20:16+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1915,8 +1915,8 @@
    "name": "Bürokratieabbau Vorschläge",
    "beschreibung": "77 Vorschläge zur Vereinfachung staatlicher Verfahren.",
    "erstellt": "2026-12-04T10:20:16+00:00",
-   "zuletzt": "2026-12-04T10:20:16+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2068,8 +2068,8 @@
    "name": "Bitcoin: Kurssturz und Quantenrisiko",
    "beschreibung": "Sorgen vor einem Ende der Bitcoin-Sicherheit.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2549,6 +2549,168 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "panorama"
+  },
+  "T284": {
+   "name": "Frederiksen zu Bevölkerungsaustausch",
+   "beschreibung": "Dänemarks Regierungschefin äußert sich zur Debatte über Bevölkerungsaustausch.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T285": {
+   "name": "KI-Finanzierung und Datenschutz",
+   "beschreibung": "Finanzierung von KI-Firmen und Schicksal privater KI-Chats bei Insolvenz.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T286": {
+   "name": "Geheimdienstreform Grundrechte",
+   "beschreibung": "Kritik an der geplanten Reform der Geheimdienste.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T287": {
+   "name": "Militarisierung des Weltraums",
+   "beschreibung": "Waffentests, Rüstungsprojekte und Raumfahrt-Aktivitäten im Orbit und Pentagon-Pläne.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 5,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T288": {
+   "name": "Reform der Sexarbeit Altersgrenze",
+   "beschreibung": "Pläne für ein Mindestalter von 21 Jahren in der Sexarbeit.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T289": {
+   "name": "Polizeigewalt in Frankreich",
+   "beschreibung": "Debatte über Polizeischüsse und Polizeiprobleme in Frankreich und Deutschland.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T290": {
+   "name": "KI-Überwachung Kottbusser Tor",
+   "beschreibung": "KI-Kameras am Berliner Kottbusser Tor und Kritik daran.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T291": {
+   "name": "Stellenabbau in der Autoindustrie",
+   "beschreibung": "Analyse zum Jobverlust in der Autobranche.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T292": {
+   "name": "Ghetto-Gesetz Dänemark Urteil",
+   "beschreibung": "Gericht bestätigt Wohnungskündigungen nach dänischem Ghetto-Gesetz.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T293": {
+   "name": "EU-Verbot KI-Nacktbilder",
+   "beschreibung": "Die EU verbietet KI-generierte Nacktbilder.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T294": {
+   "name": "Masernschutz-Urteil Bundesgericht",
+   "beschreibung": "Gericht bestätigt Nachweispflicht für Masernschutz bei Schulkindern.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T295": {
+   "name": "Abzug von V-Leuten bei AfD",
+   "beschreibung": "Verfassungsschutz zieht V-Leute von der AfD in Sachsen-Anhalt ab.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T296": {
+   "name": "Ausländeranteil an Brandenburger Schulen",
+   "beschreibung": "Zahlen zum Ausländeranteil unter Schülern in Brandenburg.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T297": {
+   "name": "Umfrage Schleswig-Holstein",
+   "beschreibung": "CDU vorn, AfD legt zu in Schleswig-Holstein.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T298": {
+   "name": "Krampus-Verbrennung bei Umzug",
+   "beschreibung": "Ein Krampus wird durch eine Benzinflasche schwer verletzt.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T299": {
+   "name": "Pfiffe in Dresden Schreiber",
+   "beschreibung": "Max Schreiber äußert sich zu Pfiffen in Dresden.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T300": {
+   "name": "Gesundheitsfinanzierung Lauterbach",
+   "beschreibung": "Kritik an Lauterbachs 200-Milliarden-Plänen.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T301": {
+   "name": "Euro-7-Abgasnorm Kritik",
+   "beschreibung": "Kritik an der EU-Abgasnorm Euro 7.",
+   "erstellt": "2026-12-06T02:27:03+00:00",
+   "zuletzt": "2026-12-06T02:27:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
   }
  }
 }
