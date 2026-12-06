@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 316,
+ "naechste_nr": 332,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -51,8 +51,8 @@
    "name": "CDU Sachsen-Anhalt: Siegmund und Müller",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 98,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 107,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 78,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 79,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 34,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 36,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -123,8 +123,8 @@
    "name": "Gaza und Israel",
    "beschreibung": "Berichte und Debatten zum Gazakrieg und zu Israel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 23,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -439,8 +439,8 @@
    "name": "Sicherheit auf Weihnachtsmärkten",
    "beschreibung": "Festnahme mit Beilen und verstärkte Sicherheitsmaßnahmen auf Weihnachtsmärkten.",
    "erstellt": "2026-11-28T11:58:56+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 27,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 28,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -646,8 +646,8 @@
    "name": "Nvidia, China und Spionagevorwürfe",
    "beschreibung": "Nvidia gerät wegen Chinageschäft und Kontakten zu Spionen unter Druck.",
    "erstellt": "2026-11-29T02:14:56+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 31,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 35,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1150,8 +1150,8 @@
    "name": "Frankreich Rechte und Gewalt",
    "beschreibung": "Französische Politik zwischen Le Pen, Mélenchon und Angriff auf Le-Pen-Jugend.",
    "erstellt": "2026-12-01T02:33:14+00:00",
-   "zuletzt": "2026-12-05T02:31:44+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1672,8 +1672,8 @@
    "name": "Rekord-Strompreis bei Dunkelflaute",
    "beschreibung": "Der Strompreis steigt bei Windflaute und Kälte auf den höchsten Stand seit Jahren.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 17,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2581,8 +2581,8 @@
    "name": "Militarisierung des Weltraums",
    "beschreibung": "Waffentests, Rüstungsprojekte und Raumfahrt-Aktivitäten im Orbit und Pentagon-Pläne.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -2797,8 +2797,8 @@
    "name": "EU-Sanktionen gegen EU-Bürger",
    "beschreibung": "Kritik an EU-Sanktionen gegen Bürger und Meinungsfreiheit.",
    "erstellt": "2026-12-06T12:12:11+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2834,6 +2834,150 @@
    "beschreibung": "Debatte über Vermögensverteilung in Deutschland.",
    "erstellt": "2026-12-06T12:12:11+00:00",
    "zuletzt": "2026-12-06T12:12:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T316": {
+   "name": "Blutwäsche gegen Krebsmetastasen",
+   "beschreibung": "Tierversuch zur Blutwäsche als möglicher Ansatz gegen Metastasen.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T317": {
+   "name": "Widerstand gegen iranisches Regime",
+   "beschreibung": "Der Kampf der Opposition gegen das Regime im Iran.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T318": {
+   "name": "El Salvador Robodogs gegen Warlords",
+   "beschreibung": "Salvadorianisches Militär setzt Roboterhunde gegen Banden in Haiti ein.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T319": {
+   "name": "Rettungsplan der Chemiegewerkschaft",
+   "beschreibung": "Kritik an Subventionsforderungen der Chemiegewerkschaft.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T320": {
+   "name": "Steinmeiers Abschiedstournee",
+   "beschreibung": "Bundespräsident Steinmeier am Ende seiner Amtszeit.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T321": {
+   "name": "Kommerzialisierung genetischer Daten",
+   "beschreibung": "Bericht über den Handel mit genetischen Daten.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T322": {
+   "name": "Preise für Luft-Wärmepumpen",
+   "beschreibung": "Deutschland hat in Europa die teuersten Luft-Wärmepumpen.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T323": {
+   "name": "Silvester-Gewalt gegen Einsatzkräfte",
+   "beschreibung": "Debatte über Erklärungen für Angriffe auf Einsatzkräfte an Silvester.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T324": {
+   "name": "Angriffe auf Christen in Nigeria",
+   "beschreibung": "Milizenangriffe mit mindestens 80 Toten in Nigeria.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T325": {
+   "name": "Klimaprofessor Winterflug nach Süden",
+   "beschreibung": "Forderung eines Klimaprofessors nach Winteraufenthalt im Süden.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T326": {
+   "name": "Epstein-Zeugen Todesfälle",
+   "beschreibung": "Spekulationen über tote Zeugen im Fall Epstein.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T327": {
+   "name": "Messerangriff in Bayern",
+   "beschreibung": "Ein Marokkaner verletzt in Bayern jemanden lebensgefährlich.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T328": {
+   "name": "Spike-Färbung im Tumor",
+   "beschreibung": "Pathologe zeigt Spike-Färbung bei Krebsfall.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T329": {
+   "name": "CO2-Regeln und Autoindustrie China",
+   "beschreibung": "Kritik an EU-CO2-Regeln und Folgen für Chinas Autoindustrie.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T330": {
+   "name": "Initiative Gen Z regelt",
+   "beschreibung": "Kampagne junger Menschen zur Zukunftspolitik.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T331": {
+   "name": "Debatte über sinnlose Arbeit",
+   "beschreibung": "Kommentar zu Arbeitskultur in Deutschland.",
+   "erstellt": "2026-12-06T20:43:03+00:00",
+   "zuletzt": "2026-12-06T20:43:03+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
