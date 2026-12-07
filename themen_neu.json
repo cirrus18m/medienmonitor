@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 332,
+ "naechste_nr": 357,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 27,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 28,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -51,8 +51,8 @@
    "name": "CDU Sachsen-Anhalt: Siegmund und Müller",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T20:43:03+00:00",
-   "anzahl": 107,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 113,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T20:43:03+00:00",
-   "anzahl": 79,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 90,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T20:43:03+00:00",
-   "anzahl": 36,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 41,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 45,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 50,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -123,8 +123,8 @@
    "name": "Gaza und Israel",
    "beschreibung": "Berichte und Debatten zum Gazakrieg und zu Israel.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T20:43:03+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 26,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 46,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 49,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -520,8 +520,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 35,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 39,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -547,8 +547,8 @@
    "name": "BSW-Parteitag Magdeburger Weg",
    "beschreibung": "BSW beschließt Kurs zur Zusammenarbeit mit der AfD in Sachsen-Anhalt, Austritte folgen.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 19,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 20,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -565,8 +565,8 @@
    "name": "Kritik an staatlicher Bevormundung",
    "beschreibung": "Kommentar zu staatlichen Eingriffen gegenüber Bürgern.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -853,8 +853,8 @@
    "name": "Habeck, Gaspreis und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 25,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -907,8 +907,8 @@
    "name": "USAID-Medienfinanzierung",
    "beschreibung": "Veröffentlichte USAID-Akten zu Entwicklungshilfe, Zensur und Revolutionen.",
    "erstellt": "2026-11-29T13:26:27+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-06T20:43:03+00:00",
-   "anzahl": 35,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 37,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1150,8 +1150,8 @@
    "name": "Frankreich Rechte und Gewalt",
    "beschreibung": "Französische Politik zwischen Le Pen, Mélenchon und Angriff auf Le-Pen-Jugend.",
    "erstellt": "2026-12-01T02:33:14+00:00",
-   "zuletzt": "2026-12-06T20:43:03+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1204,8 +1204,8 @@
    "name": "SPD-Kurs und 111 Thesen",
    "beschreibung": "Die SPD fordert mehr Staatseigentum und attackiert Elon Musk.",
    "erstellt": "2026-12-01T21:31:11+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1294,8 +1294,8 @@
    "name": "ARD-Warnhinweise bei Weihnachtsfilmen",
    "beschreibung": "Die ARD versieht Weihnachtsklassiker mit Warnhinweisen, was Kritik auslöst.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -1636,8 +1636,8 @@
    "name": "Spanien: Wahlen und Regierungsbildung",
    "beschreibung": "VOX fordert Massenabschiebungen als Bedingung für einen Regierungspakt in Spanien.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 48,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 49,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1672,8 +1672,8 @@
    "name": "Rekord-Strompreis bei Dunkelflaute",
    "beschreibung": "Der Strompreis steigt bei Windflaute und Kälte auf den höchsten Stand seit Jahren.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-06T20:43:03+00:00",
-   "anzahl": 18,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 21,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -1807,8 +1807,8 @@
    "name": "Corona-Protokolle und Lars Hünich",
    "beschreibung": "Berichte über geheime Corona-Protokolle im Zusammenhang mit Lars Hünich.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -1915,8 +1915,8 @@
    "name": "Bürokratieabbau Vorschläge",
    "beschreibung": "77 Vorschläge zur Vereinfachung staatlicher Verfahren.",
    "erstellt": "2026-12-04T10:20:16+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1942,8 +1942,8 @@
    "name": "Querdenker in Paraguay",
    "beschreibung": "Reportage über Querdenker in Paraguay.",
    "erstellt": "2026-12-04T10:20:16+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -2014,8 +2014,8 @@
    "name": "Kaulitz bei Wetten, dass",
    "beschreibung": "Auftritt von Bill Kaulitz bei „Wetten, dass ...?“ im ZDF und die Reaktionen darauf.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-06T12:12:11+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -2068,8 +2068,8 @@
    "name": "Bitcoin: Kurssturz und Quantenrisiko",
    "beschreibung": "Sorgen vor einem Ende der Bitcoin-Sicherheit.",
    "erstellt": "2026-12-04T19:47:14+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2428,8 +2428,8 @@
    "name": "Urteil Vergewaltigung Syrer Bewährung",
    "beschreibung": "Kritik an einem Bewährungsurteil gegen einen Syrer wegen Vergewaltigung.",
    "erstellt": "2026-12-05T12:14:42+00:00",
-   "zuletzt": "2026-12-05T12:14:42+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -2491,8 +2491,8 @@
    "name": "Abschiebung wohnungsloser EU-Bürger",
    "beschreibung": "Berlin lehnt erleichterte Abschiebung obdachloser EU-Bürger ab.",
    "erstellt": "2026-12-05T20:43:06+00:00",
-   "zuletzt": "2026-12-05T20:43:06+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -2563,8 +2563,8 @@
    "name": "KI-Finanzierung und Datenschutz",
    "beschreibung": "Finanzierung von KI-Firmen und Schicksal privater KI-Chats bei Insolvenz.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2617,8 +2617,8 @@
    "name": "Stellenabbau in der Autoindustrie",
    "beschreibung": "Analyse zum Jobverlust in der Autobranche.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-06T02:27:03+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2981,6 +2981,231 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
+  },
+  "T332": {
+   "name": "KI in der Wissenschaft",
+   "beschreibung": "Auswirkungen künstlicher Intelligenz auf Promotionen und akademische Arbeit.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T333": {
+   "name": "Abschiebepolitik der Länder",
+   "beschreibung": "Pläne zur Erleichterung von Abschiebungen und Rückkehrzentren.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T334": {
+   "name": "Stromtrasse Ultranet",
+   "beschreibung": "Die Stromautobahn Ultranet und ihre Wirkung auf Netzkosten.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T335": {
+   "name": "Spritpreisdeckel ab Januar",
+   "beschreibung": "Neue Regeln für den Spritpreisdeckel und ihre Entlastungswirkung.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T336": {
+   "name": "Verschuldung junger Menschen",
+   "beschreibung": "Schulden und Geldsorgen junger Menschen.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T337": {
+   "name": "Ultras und Kriminalität",
+   "beschreibung": "Debatte über Ultras im Fußball und Strafverfolgung.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T338": {
+   "name": "US-UFO-Akte",
+   "beschreibung": "Veröffentlichung historischer US-Akten zu UFOs.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T339": {
+   "name": "BGH-Urteil Corona-Impfschäden",
+   "beschreibung": "Der Bund haftet bei Impfschäden aus Arztpraxen.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T340": {
+   "name": "Rentenpflicht für Minijobs",
+   "beschreibung": "Kosten der geplanten Rentenversicherungspflicht für Minijobs ab 2028.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T341": {
+   "name": "Lavatunnel auf dem Mond",
+   "beschreibung": "Mögliche Entdeckung riesiger Lavatunnel auf dem Mond.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T342": {
+   "name": "Tarifabschluss Metallindustrie",
+   "beschreibung": "Kritik am Tarifabschluss in der Metall- und Elektroindustrie.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T343": {
+   "name": "Scheitern der COP31",
+   "beschreibung": "Nach dem Klimagipfel wollen arme Länder Klimaschäden einklagen.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T344": {
+   "name": "Debatte um Cyberangriff",
+   "beschreibung": "Berichterstattung und Zweifel zu einem angeblichen Cyberangriff.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T345": {
+   "name": "Organentnahme und Rettung",
+   "beschreibung": "Ethikdebatte über den Wechsel von Rettung zur Organentnahme.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T346": {
+   "name": "Vergewaltigung durch Taxifahrer",
+   "beschreibung": "Ein afghanischer Taxifahrer soll eine Frau vergewaltigt haben.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T347": {
+   "name": "Ulmen gegen Spiegel",
+   "beschreibung": "Gerichtserfolg von Christian Ulmen gegen einen Spiegel-Artikel.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T348": {
+   "name": "Türmer und Fatah-Jugend",
+   "beschreibung": "Kritik an Kontakten von Juso-Chef Türmer zur Fatah-Jugend.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T349": {
+   "name": "Lagarde-Nachfolge bei der EZB",
+   "beschreibung": "Pläne zum Wechsel an der EZB-Spitze.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T350": {
+   "name": "Operation bei Kanzler Merz",
+   "beschreibung": "Merz wurde ein gutartiger Tumor entfernt.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T351": {
+   "name": "Sprengstoffunfall in Atomforschungszentrum",
+   "beschreibung": "Fünf Tote bei einem Unfall in einem russischen Atomforschungszentrum.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T352": {
+   "name": "Politische Autobrandstiftungen Berlin",
+   "beschreibung": "Zahlen zu linksmotivierten Autobrandstiftungen in Berlin.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T353": {
+   "name": "Merkel zur Grenzöffnung",
+   "beschreibung": "Äußerung Merkels zur Flüchtlingspolitik 2015.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T354": {
+   "name": "Kontrollen für Beschäftigte",
+   "beschreibung": "Bundestag verschärft Kontrollen für Beschäftigte.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T355": {
+   "name": "Klingbeils Autosteuer",
+   "beschreibung": "Pläne des Finanzministers für eine neue Autosteuer.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T356": {
+   "name": "Neuer-Abschied und Patriarchatsdebatte",
+   "beschreibung": "Debatte über Manuel Neuers Abschied und Geschlechterfragen.",
+   "erstellt": "2026-12-07T02:40:23+00:00",
+   "zuletzt": "2026-12-07T02:40:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
   }
  }
 }
