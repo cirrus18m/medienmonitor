@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 399,
+ "naechste_nr": 418,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 31,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 32,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -51,8 +51,8 @@
    "name": "CDU Sachsen-Anhalt: Siegmund und Müller",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 152,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 190,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 99,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 103,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-07T13:49:17+00:00",
-   "anzahl": 42,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 44,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 53,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 54,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 51,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 55,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -520,8 +520,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-07T13:49:17+00:00",
-   "anzahl": 40,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 43,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 48,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 53,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1636,8 +1636,8 @@
    "name": "Spanien: Wahlen und Regierungsbildung",
    "beschreibung": "VOX fordert Massenabschiebungen als Bedingung für einen Regierungspakt in Spanien.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 50,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 51,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1807,8 +1807,8 @@
    "name": "Corona-Protokolle und Lars Hünich",
    "beschreibung": "Berichte über geheime Corona-Protokolle im Zusammenhang mit Lars Hünich.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-07T13:49:17+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -2536,8 +2536,8 @@
    "name": "Kosten für Deutschland",
    "beschreibung": "Kommentar zu wachsenden finanziellen Belastungen Deutschlands.",
    "erstellt": "2026-12-05T20:43:06+00:00",
-   "zuletzt": "2026-12-07T13:49:17+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2617,8 +2617,8 @@
    "name": "Stellenabbau in der Autoindustrie",
    "beschreibung": "Analyse zum Jobverlust in der Autobranche.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2725,8 +2725,8 @@
    "name": "Anti-AfD-Proteste und Polizei",
    "beschreibung": "Strafanzeigen nach Angriffen auf Polizisten bei Anti-AfD-Protesten und Streit um Drohung gegen Sachsen-Anhalt.",
    "erstellt": "2026-12-06T12:12:11+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -3265,8 +3265,8 @@
    "name": "Jugendstrafe nach Tötung eines Jugendlichen",
    "beschreibung": "Verurteilung im Mordfall eines 13-Jährigen und Reaktionen aus der US-Politik.",
    "erstellt": "2026-12-07T13:49:17+00:00",
-   "zuletzt": "2026-12-07T13:49:17+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -3283,8 +3283,8 @@
    "name": "Islamschulen und Kopftuch",
    "beschreibung": "Kritik an staatlich finanzierten Islamschulen und Kopftuchpflicht für Kinder.",
    "erstellt": "2026-12-07T13:49:17+00:00",
-   "zuletzt": "2026-12-07T13:49:17+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -3319,8 +3319,8 @@
    "name": "Asylregeln in Niederösterreich",
    "beschreibung": "Neue Regeln für Asylwerber in Niederösterreich.",
    "erstellt": "2026-12-07T13:49:17+00:00",
-   "zuletzt": "2026-12-08T03:38:51+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -3584,6 +3584,177 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "panorama"
+  },
+  "T399": {
+   "name": "AfD-Verbotsprüfung im Bundesrat",
+   "beschreibung": "Mehrere Länder wollen ein AfD-Verbotsverfahren prüfen lassen, Unionsregierungschefs streiten darüber.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T400": {
+   "name": "Deutsch-russischer Dialog in Moskau",
+   "beschreibung": "Dialogveranstaltung in Moskau und Debatte über Verständigung zwischen Deutschen und Russen.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T401": {
+   "name": "Verfassungsschutz-Prüfung im Hamburger Staatsdienst",
+   "beschreibung": "Hamburg lässt Bewerber im öffentlichen Dienst wieder vom Verfassungsschutz überprüfen.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T402": {
+   "name": "Verbot des politischen Streiks",
+   "beschreibung": "Debatte über das Verbot politischer Streiks in Deutschland.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T403": {
+   "name": "Chatkontrolle der EU",
+   "beschreibung": "Forscher warnen vor dem Scannen privater Nachrichten.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T404": {
+   "name": "Seltene Erden und Umweltschäden",
+   "beschreibung": "Thailand stoppt Chemikalien-Export wegen vergifteter Flüsse durch Seltene-Erden-Abbau.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T405": {
+   "name": "Sarkozy und Libyen",
+   "beschreibung": "Rückblick auf die Libyen-Affäre um Nicolas Sarkozy.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T406": {
+   "name": "Attacke auf Merz-Flugzeug",
+   "beschreibung": "Klimaaktivistin klagt nach Aktion gegen das Flugzeug des Kanzlers.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T407": {
+   "name": "Nestlé-Produktion in Deutschland",
+   "beschreibung": "Nestlé-Chef äußert sich zum Produktionsstandort Deutschland.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T408": {
+   "name": "Deutsche Traditionsmarken unter Buchwert",
+   "beschreibung": "Jede vierte Aktie deutscher Traditionsmarken notiert unter Buchwert.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T409": {
+   "name": "Arbeitsbedingungen 2027",
+   "beschreibung": "Ausblick auf längere Arbeit bei gleichem Gehalt im Jahr 2027.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T410": {
+   "name": "Zentrum für Politische Schönheit und Friedländer",
+   "beschreibung": "Vorwürfe gegen das ZPS wegen Umgangs mit der verstorbenen Holocaust-Überlebenden Friedländer.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T411": {
+   "name": "Verfassungsgericht zu Aktienverlusten",
+   "beschreibung": "Karlsruhe kippt Beschränkung bei der Verrechnung von Aktienverlusten.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T412": {
+   "name": "AfD-Tattoo und Sauna-Affäre",
+   "beschreibung": "Rauswurf wegen eines AfD-Tattoos in einer Sauna.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T413": {
+   "name": "White-Tiger-Urteil",
+   "beschreibung": "Nach dem Urteil bleiben Fragen im White-Tiger-Fall offen.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T414": {
+   "name": "Rubio zu radikalem Islam",
+   "beschreibung": "US-Außenminister Rubio nennt den radikalen Islam größte Bedrohung des Westens.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T415": {
+   "name": "Transportable Atomreaktoren in den USA",
+   "beschreibung": "USA setzen auf dezentrale, transportable Kernenergie.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T416": {
+   "name": "Muezzinruf in Herford",
+   "beschreibung": "Stadtrat lehnt Antrag gegen den Muezzinruf ab.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T417": {
+   "name": "EU-Mitgliedschaft zweiter Klasse",
+   "beschreibung": "Brüssel plant abgestufte EU-Mitgliedschaft aus Sorge vor weiteren Orbáns.",
+   "erstellt": "2026-12-08T15:40:16+00:00",
+   "zuletzt": "2026-12-08T15:40:16+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
