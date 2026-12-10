@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 500,
+ "naechste_nr": 513,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -51,8 +51,8 @@
    "name": "CDU Sachsen-Anhalt: Siegmund und Müller",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 248,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 256,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 116,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 117,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 53,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 58,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 62,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 64,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 50,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 53,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -853,8 +853,8 @@
    "name": "Habeck, Gaspreis und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 33,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 35,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 62,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 64,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1636,8 +1636,8 @@
    "name": "Spanien: Wahlen und Regierungsbildung",
    "beschreibung": "VOX fordert Massenabschiebungen als Bedingung für einen Regierungspakt in Spanien.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 52,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 53,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1672,8 +1672,8 @@
    "name": "Rekord-Strompreis bei Dunkelflaute",
    "beschreibung": "Der Strompreis steigt bei Windflaute und Kälte auf den höchsten Stand seit Jahren.",
    "erstellt": "2026-12-03T19:39:20+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 23,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2581,8 +2581,8 @@
    "name": "Militarisierung des Weltraums",
    "beschreibung": "Waffentests, Rüstungsprojekte und Raumfahrt-Aktivitäten im Orbit und Pentagon-Pläne.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -3859,8 +3859,8 @@
    "name": "Kapitalgedeckte Altersvorsorge",
    "beschreibung": "Was junge Sparer von einer Kapitalrente erwarten können.",
    "erstellt": "2026-12-09T01:56:10+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -3967,8 +3967,8 @@
    "name": "Organspende und Widerspruchsregel",
    "beschreibung": "Debatte über die Widerspruchsregel bei der Organspende.",
    "erstellt": "2026-12-09T15:03:41+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -3994,8 +3994,8 @@
    "name": "CDU-Streit um Mike Mohring",
    "beschreibung": "Parteiausschluss-Drohungen gegen Mohring wegen Staatssekretärsposten in Regierung Siegmund.",
    "erstellt": "2026-12-09T15:03:41+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4093,8 +4093,8 @@
    "name": "Messerangriff durch jugendliche Syrer",
    "beschreibung": "Drei Jugendliche nach brutaler Attacke in U-Haft.",
    "erstellt": "2026-12-09T15:03:41+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -4111,8 +4111,8 @@
    "name": "Misshandeltes Mädchen in Berlin",
    "beschreibung": "Serbisches Mädchen gekauft und jahrelang misshandelt.",
    "erstellt": "2026-12-09T15:03:41+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -4228,8 +4228,8 @@
    "name": "BSW und AfD in Sachsen-Anhalt",
    "beschreibung": "Rolle des BSW nach der Regierungsbildung unter Siegmund.",
    "erstellt": "2026-12-10T05:48:55+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4390,8 +4390,8 @@
    "name": "Islamismusprävention des Bundes",
    "beschreibung": "Ausgaben und Wirksamkeit der Islamismusprävention.",
    "erstellt": "2026-12-10T05:48:55+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -4399,8 +4399,8 @@
    "name": "SPD-Vorsitz Schwesig",
    "beschreibung": "Manuela Schwesig kandidiert für den SPD-Vorsitz.",
    "erstellt": "2026-12-10T05:48:55+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4408,8 +4408,8 @@
    "name": "AfD-Klage gegen Merz und Klingbeil",
    "beschreibung": "AfD plant Verfassungsklage gegen Kanzler und Vizekanzler.",
    "erstellt": "2026-12-10T05:48:55+00:00",
-   "zuletzt": "2026-12-10T05:48:55+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4493,6 +4493,123 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
+  },
+  "T500": {
+   "name": "Britische Visasperre für Eritrea",
+   "beschreibung": "Großbritannien verhängt Einreiseverbot für Bürger Eritreas.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T501": {
+   "name": "AfD-Antrag zu Rundfunkstaatsverträgen",
+   "beschreibung": "Die AfD beantragt die Kündigung der Rundfunkstaatsverträge.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T502": {
+   "name": "Haushaltslage Sachsen-Anhalt",
+   "beschreibung": "Haushaltssperre und hohe Schulden in Sachsen-Anhalt.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T503": {
+   "name": "Energiepolitik der Regierung Siegmund",
+   "beschreibung": "Siegmund fordert Kehrtwende bei Kohle und Kernkraft.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T504": {
+   "name": "Asylpolitik der Regierung Siegmund",
+   "beschreibung": "Arbeitspflicht für Asylbewerber in Sachsen-Anhalt.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T505": {
+   "name": "Brosius-Gersdorf als Justizministerin",
+   "beschreibung": "Spekulation über Justizministerposten in Niedersachsen.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T506": {
+   "name": "Messerangriffe und Festnahmen",
+   "beschreibung": "Messerattacken mit festgenommenen Verdächtigen.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T507": {
+   "name": "Kosten für Regierungsflüge und Klausur",
+   "beschreibung": "Ausgaben der Bundesregierung für Flüge und Kabinettsklausur.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T508": {
+   "name": "Widersetzen verkauft Fan-Artikel",
+   "beschreibung": "Protestbündnis finanziert sich über Merchandise.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T509": {
+   "name": "Neue Regierung in Israel",
+   "beschreibung": "Regierungswechsel in Israel und Folgen.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T510": {
+   "name": "Kampfroboter im Gazastreifen",
+   "beschreibung": "US-Firma plant Robotereinsatz in Gaza.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T511": {
+   "name": "Medienkritik und Coronaaufarbeitung",
+   "beschreibung": "Debatte über Medien und Corona-Berichterstattung.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T512": {
+   "name": "Leak von Politiker-Passdaten",
+   "beschreibung": "Passdaten von Spitzenpolitikern wurden veröffentlicht.",
+   "erstellt": "2026-12-10T23:05:28+00:00",
+   "zuletzt": "2026-12-10T23:05:28+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
