@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 467,
+ "naechste_nr": 500,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -15,8 +15,8 @@
    "name": "Streit um Rente mit 63",
    "beschreibung": "Koalitionsstreit um Rentenreform und Erhalt der Rente mit 63.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 36,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 37,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -51,8 +51,8 @@
    "name": "CDU Sachsen-Anhalt: Siegmund und Müller",
    "beschreibung": "Streit um die Wahl Siegmunds in Magdeburg und den Umgang der CDU mit der AfD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 230,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 248,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 107,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 116,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 50,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 53,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 56,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 57,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kritik am öffentlich-rechtlichen Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 57,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 62,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 49,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 50,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -520,8 +520,8 @@
    "name": "Kommentare zum Zustand des Westens",
    "beschreibung": "Essays über westliche Politik und Entscheidungsträger.",
    "erstellt": "2026-11-28T20:18:40+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 45,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 46,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -853,8 +853,8 @@
    "name": "Habeck, Gaspreis und Energiewende-Kritik",
    "beschreibung": "Niedriger Gasspeicherstand und Warnungen vor den Folgen der Energiewende.",
    "erstellt": "2026-11-29T10:40:30+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 31,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 33,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 59,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 62,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1150,8 +1150,8 @@
    "name": "Frankreich Rechte und Gewalt",
    "beschreibung": "Französische Politik zwischen Le Pen, Mélenchon und Angriff auf Le-Pen-Jugend.",
    "erstellt": "2026-12-01T02:33:14+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 20,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 21,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2617,8 +2617,8 @@
    "name": "Stellenabbau in der Autoindustrie",
    "beschreibung": "Analyse zum Jobverlust in der Autobranche.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -2725,8 +2725,8 @@
    "name": "Anti-AfD-Proteste und Polizei",
    "beschreibung": "Strafanzeigen nach Angriffen auf Polizisten bei Anti-AfD-Protesten und Streit um Drohung gegen Sachsen-Anhalt.",
    "erstellt": "2026-12-06T12:12:11+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -3850,8 +3850,8 @@
    "name": "Chinas Raumfahrt und Bahntechnik",
    "beschreibung": "Neue chinesische Technikprojekte in Raumfahrt und Bahn.",
    "erstellt": "2026-12-09T01:56:10+00:00",
-   "zuletzt": "2026-12-09T01:56:10+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -3967,8 +3967,8 @@
    "name": "Organspende und Widerspruchsregel",
    "beschreibung": "Debatte über die Widerspruchsregel bei der Organspende.",
    "erstellt": "2026-12-09T15:03:41+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -3976,8 +3976,8 @@
    "name": "Insolvenzen und Jobverluste",
    "beschreibung": "Creditreform-Bericht zu Insolvenzen und betroffenen Arbeitsplätzen.",
    "erstellt": "2026-12-09T15:03:41+00:00",
-   "zuletzt": "2026-12-09T15:03:41+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -4196,6 +4196,303 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T467": {
+   "name": "BND-Befugnisse gegen Russland",
+   "beschreibung": "Neue Befugnisse und Zielkoordinaten-Weitergabe des BND im Konflikt mit Russland.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T468": {
+   "name": "Macron-Burnham-Telefonat",
+   "beschreibung": "Veröffentlichtes Telefonat zwischen Macron und Burnham und Reaktionen.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T469": {
+   "name": "Deutsch-französisches Verhältnis",
+   "beschreibung": "Zustand der deutsch-französischen Freundschaft.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T470": {
+   "name": "BSW und AfD in Sachsen-Anhalt",
+   "beschreibung": "Rolle des BSW nach der Regierungsbildung unter Siegmund.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T471": {
+   "name": "Spritpreisdeckel",
+   "beschreibung": "Neue Regeln des Spritpreisdeckels ab Januar.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T472": {
+   "name": "Nvidia-Chips auf Chinas Graumarkt",
+   "beschreibung": "Rekordpreise für Nvidia-Server auf dem chinesischen Graumarkt.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T473": {
+   "name": "Ultranet-Stromtrasse",
+   "beschreibung": "Netzkosten und Nutzen der Ultranet-Leitung.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T474": {
+   "name": "Verschuldung junger Menschen",
+   "beschreibung": "Schulden durch Online-Shopping bei Jüngeren.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T475": {
+   "name": "Ultras und Kriminalität",
+   "beschreibung": "Debatte über Ultras als Kriminelle.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T476": {
+   "name": "Bürokratieabbau-Vorschläge",
+   "beschreibung": "Vorschläge zur Vereinfachung staatlicher Verfahren.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T477": {
+   "name": "VW Osnabrück und Rüstung",
+   "beschreibung": "Rüstungsjobs bei VW Osnabrück mit Überprüfung der Beschäftigten.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T478": {
+   "name": "US-UFO-Akte",
+   "beschreibung": "Veröffentlichung historischer UFO-Akten in den USA.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T479": {
+   "name": "BGH-Urteil zu Impfschäden",
+   "beschreibung": "Haftung des Bundes bei Corona-Impfschäden.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T480": {
+   "name": "Kinobesuche steigen",
+   "beschreibung": "Mehr Menschen gehen wieder ins Kino.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T481": {
+   "name": "Rentenpflicht für Minijobs",
+   "beschreibung": "Kosten der Rentenversicherungspflicht für Minijobber ab 2028.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T482": {
+   "name": "Lavatunnel auf dem Mond",
+   "beschreibung": "Mögliche Entdeckung riesiger Lavatunnel auf dem Mond.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T483": {
+   "name": "Querdenker in Paraguay",
+   "beschreibung": "Reportage über ausgewanderte Querdenker.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T484": {
+   "name": "Metall-Tarifabschluss",
+   "beschreibung": "Tarifabschluss in der Metallindustrie und Kritik daran.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T485": {
+   "name": "Scheitern der COP31",
+   "beschreibung": "Klimakonferenz gescheitert, arme Länder erwägen Klagen.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T486": {
+   "name": "Japan und Atomwaffen",
+   "beschreibung": "Japan erwägt Ausnahmen beim Atomwaffen-Einfuhrverbot.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T487": {
+   "name": "USA und Iran",
+   "beschreibung": "Haltung der USA zu Friedensvereinbarungen mit dem Iran.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T488": {
+   "name": "Islamismusprävention des Bundes",
+   "beschreibung": "Ausgaben und Wirksamkeit der Islamismusprävention.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T489": {
+   "name": "SPD-Vorsitz Schwesig",
+   "beschreibung": "Manuela Schwesig kandidiert für den SPD-Vorsitz.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T490": {
+   "name": "AfD-Klage gegen Merz und Klingbeil",
+   "beschreibung": "AfD plant Verfassungsklage gegen Kanzler und Vizekanzler.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T491": {
+   "name": "Entlastung für Arbeitnehmer",
+   "beschreibung": "Verzögerte Entlastung und Kosten für die Wirtschaft.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T492": {
+   "name": "Deutschkenntnisse von Kindern",
+   "beschreibung": "Iglu-Forscherin zu mangelnden Deutschkenntnissen.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T493": {
+   "name": "NASA-Mission zu Sonnenstürmen",
+   "beschreibung": "Geplante Mission zur Erforschung von Sonnenstürmen.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T494": {
+   "name": "Strombedarfsmeldung Bundesnetzagentur",
+   "beschreibung": "Plan, dass Unternehmen Strombedarf ein Jahr vorab anmelden.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T495": {
+   "name": "Stromausfall bei Berlin",
+   "beschreibung": "Großflächiger Stromausfall mit Folgen für Wasserversorgung.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T496": {
+   "name": "Schweden blockiert Stromkabel",
+   "beschreibung": "Schweden stoppt Stromkabel nach Dänemark.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T497": {
+   "name": "Wehrdienst in Österreich",
+   "beschreibung": "Verlängerung des Wehrdienstes um 50 Prozent.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T498": {
+   "name": "Entführung eines Mädchens in Niederlanden",
+   "beschreibung": "Tat an einem Mädchen durch Syrer in den Niederlanden.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T499": {
+   "name": "Zukunftsdepot Österreich",
+   "beschreibung": "Kritik am Zukunftsdepot in Österreich.",
+   "erstellt": "2026-12-10T05:48:55+00:00",
+   "zuletzt": "2026-12-10T05:48:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
   }
  }
 }
