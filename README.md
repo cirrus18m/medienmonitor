@@ -29,7 +29,8 @@ kultur, panorama), das die KI beim Anlegen vergibt (ältere Themen: `classify_mi
 Weil die KI dasselbe Ereignis bei anderer Sichtweise als eigenes Thema anlegen kann,
 fragt `cross_check` für jeden Blasen-Kandidaten (höchstens alle 6 Stunden), ob ein Thema
 der anderen Seite dasselbe Ereignis beschreibt, und legt beide dann zusammen. Die Frage
-nennt keine Seite. Ergebnis: `kategorien` in `daten.json`, Abschnitt unter der Grafik.
+nennt keine Seite. Ergebnis: `kategorien` in `daten.json`; die Seite zeigt sie nicht
+mehr an, die Zusammenlegung verbessert aber weiterhin die Themen.
 
 ## Befehle
 
@@ -46,16 +47,21 @@ uv run pytest && uv run ruff check .
 
 Jeder Lauf schreibt neben `daten.json` die Datei `grafik.html`: die Heatmaps (je Medium,
 nach Lager, nach Spektrum) als Plotly-Grafik aus Python (`src/medienmonitor/render.py`)
-mit Umschalter und den Schlagzeilen samt Links. Die Felder zeigen die Zahl der
-Schlagzeilen (keine Anteile). In der Ansicht „je Medium“ stehen oben die neuen, unten die
-alten Medien, jeweils alphabetisch; der Hover eines Feldes listet seine Schlagzeilen, ein
+mit Umschalter und den Schlagzeilen samt Links. Neue und alte Medien stehen getrennt:
+erst die Heatmap der neuen Medien (eigene Themen, `neu`/`heute_neu` in `daten.json`),
+dann die der alten Medien (Themen aller Medien, nur ihre Schlagzeilen, `alt`/`heute_alt`);
+darunter „Schlagzeilen zum Thema“ in zwei Spalten, auf breiten Bildschirmen links neue,
+rechts alte Medien. Der Filter „alle / nur neue / nur alte Medien“ blendet eine Seite
+aus. Die Felder zeigen die Zahl der Schlagzeilen (keine Anteile), Medien alphabetisch;
+der Hover eines Feldes listet seine Schlagzeilen, ein
 Klick öffnet sie mit Links, ein Klick auf den Namen oder ein leeres Feld die letzten 10
 Schlagzeilen des Mediums (`neueste` in `daten.json`); ↗ hinter dem Namen verlinkt die
 Website (`domain` aus `feeds.yaml`). Der Workflow lädt beide nach
 `deutschlandmonitor.info/medienmonitor/`. Die Seite „Medienmonitor“ des deutschlandmonitor
 bettet `grafik.html` per iframe ein (Vorlage: `seite/medienmonitor.qmd`);
 `plotly.min.js` kommt vom selben Server (`/assets/plotly.min.js`). Ein Thema lässt sich
-direkt verlinken: `medienmonitor.html#thema=T5`.
+direkt verlinken: `medienmonitor.html#thema=T5` (alte Medien) bzw. `#thema-neu=T5`
+(neue Medien; beide Themenlisten zählen ab T1).
 
 ## YouTube-Trends
 

@@ -1,5 +1,7 @@
 from datetime import UTC, datetime, timedelta
 
+import pytest
+
 from medienmonitor import publish, store, topics
 from medienmonitor.feeds import Headline
 
@@ -246,3 +248,20 @@ def test_dissolve_catch_all_in_new_media_list(tmp_path):
     rows = store.read_day(tmp_path, NOW.date())
     assert not any(r.get("thema_neu_id") for r in rows)
     assert topics.dissolve_catch_all(tmp_path, NOW, topics.NEW_MEDIA) == []
+
+
+def test_payload_only_old_media(tmp_path):
+    items = [headline(i, f"Haushalt {i}", f"Neu{i % 2}", "alternativ") for i in range(3)]
+    items += [headline(10 + i, f"Haushalt alt {i}", f"Alt{i % 2}", "rechts") for i in range(5)]
+    store.append_new(tmp_path, items, NOW)
+    topics.assign_new(tmp_path, FakeLabeler(), NOW)
+    payload = publish.build_payload(tmp_path, NOW, only_old=True, categories=False)
+    assert payload["nur_alte_medien"] and not payload["nur_neue_medien"]
+    assert payload["artikel_gesamt"] == 5 and {m["name"] for m in payload["medien"]} == {
+        "Alt0",
+        "Alt1",
+    }
+    assert "alternativ" not in payload["gruppen"]["lager"]
+    assert all(t["anzahl"]["lager"].keys() == {"rechts"} for t in payload["themen"])
+    with pytest.raises(ValueError):
+        publish.build_payload(tmp_path, NOW, only_new=True, only_old=True)

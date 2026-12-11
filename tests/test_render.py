@@ -124,38 +124,90 @@ def test_hover_titles_are_limited():
 
 def test_figure_by_group_counts():
     trace = render.figure_by_group(payload(), "lager").data[0]
-    assert list(trace.z[0]) == [2, 0, 0, 1]
+    assert list(trace.x) == ["links", "alternativ"]  # groups without headlines are left out
+    assert list(trace.z[0]) == [2, 1]
+
+
+def side(key: str) -> dict:
+    """The payload of one side as publish.py builds it (only new or only old media)."""
+    data = payload()
+    new = key == "neu"
+    data["nur_neue_medien"], data["nur_alte_medien"] = new, not new
+    data["medien"] = [m for m in data["medien"] if (m["lager"] == "alternativ") == new]
+    return data
+
+
+def full_payload(today: bool = False) -> dict:
+    full = payload()
+    full["neu"], full["alt"] = side("neu"), side("alt")
+    if today:
+        for key in ("neu", "alt"):
+            entry = side(key)
+            entry["fenster"] = "heute"
+            entry["themen"] = []
+            full[f"heute_{key}"] = entry
+    return full
+
+
+def parsed(html: str) -> dict:
+    return json.loads(html.split("const ALL = ", 1)[1].split(";\n", 1)[0])
 
 
 def test_render_html_escapes_foreign_text():
-    html = render.render_html(payload())
-    assert "Stand: 24.11.2026, 13:17 Uhr" in html and "1.234 Schlagzeilen" in html
+    html = render.render_html(full_payload())
+    assert "Stand: 24.11.2026, 13:17 Uhr" in html
     assert "<script>alert(1)" not in html  # headline cannot close the data script
-    data = html.split("const ALL = ", 1)[1].split(";\n", 1)[0]
-    parsed = json.loads(data)["fenster"]["24h"]
-    assert parsed["themen"]["T1"]["artikel"][0][3].startswith("Haushalt </script>")
-    assert set(parsed["figures"]) == {"medium", "lager", "spektrum"}
+    old = parsed(html)["fenster"]["24h"]["alt"]
+    assert "1.234 Schlagzeilen aus 3 alten Medien" == old["umfang"]
+    assert old["themen"]["T1"]["artikel"][0][3].startswith("Haushalt </script>")
+    assert set(old["figures"]) == {"medium", "lager", "spektrum"}
     assert render.PLOTLY_SRC in html and "cdn" not in html
-    assert parsed["medien"]["taz"] == {
+    assert old["medien"]["taz"] == {
         "domain": "https://taz.de",
         "neueste": [["Wetter", "https://taz.de/w", NOW.isoformat(), None]],
     }
-    assert parsed["medien"]["NIUS"]["domain"] is None
+    new = parsed(html)["fenster"]["24h"]["neu"]
+    assert new["medien"]["NIUS"]["domain"] is None
+
+
+def test_render_html_shows_new_and_old_media_apart():
+    html = render.render_html(full_payload())
+    data = parsed(html)["fenster"]["24h"]
+    assert "lager" not in data["neu"]["figures"]  # one camp only
+    assert "neuen Medien" in data["neu"]["umfang"]
+    assert data["neu"]["figures"]["medium"]["layout"]["meta"]["medien"] == ["NIUS"]
+    assert data["alt"]["figures"]["medium"]["layout"]["meta"]["medien"] == ["Welt", "taz"]
+    assert not data["alt"]["figures"]["medium"]["layout"].get("annotations")  # own heading
+    # new media first: chart, then list on the left
+    assert html.index('<section class="seite" data-seite="neu">') < html.index(
+        '<section class="seite" data-seite="alt">'
+    )
+    assert html.index('class="spalte" data-seite="neu"') < html.index(
+        'class="spalte" data-seite="alt"'
+    )
+    for choice in ("alle", "neu", "alt"):
+        assert f'data-medien="{choice}"' in html
+    assert "Blasen" not in html and "TOP-Themen" not in html
+    assert "eigene Themen" in html
 
 
 def test_render_html_with_window_today():
-    full = payload()
-    today = payload()
-    today["fenster"] = "heute"
-    today["themen"] = []
-    full["heute"] = today
-    html = render.render_html(full)
-    data = json.loads(html.split("const ALL = ", 1)[1].split(";\n", 1)[0])
-    assert set(data["fenster"]) == {"24h", "heute"}
-    assert "heute seit 0:00 Uhr" in data["fenster"]["heute"]["stand"]
-    assert data["fenster"]["heute"]["reihenfolge"] == []
+    html = render.render_html(full_payload(today=True))
+    data = parsed(html)["fenster"]
+    assert set(data) == {"24h", "heute"} and set(data["heute"]) == {"stand", "neu", "alt"}
+    assert "heute seit 0:00 Uhr" in data["heute"]["stand"]
+    assert data["heute"]["alt"]["reihenfolge"] == []
     assert 'data-window="heute"' in html and 'data-window="24h" aria-pressed="true"' in html
-    assert "data-window" not in render.render_html(payload())  # without "heute": no switch
+    assert "data-window" not in render.render_html(full_payload())  # without "heute": no switch
+
+
+def test_render_html_with_one_side_only():
+    full = payload()
+    full["alt"] = side("alt")
+    html = render.render_html(full)
+    assert 'data-seite="neu"' not in html and "data-medien" not in html
+    with pytest.raises(ValueError):
+        render.render_html(payload())
 
 
 def trend_topic(first_hours_ago: float, last: int, before: int) -> dict:
@@ -191,16 +243,3 @@ def test_topic_label_and_hover_mark_the_trend():
     assert label.endswith(" Bahnstreik") and ">neu<" in label
     assert "letzte 6 Stunden: 5" in render.trend_text(trend_topic(2, 5, 0), NOW)
     assert render.topic_label({"name": "A <b>"}, NOW, 30) == "A &lt;b&gt;"
-
-
-def test_render_html_with_only_new_media():
-    full = payload()
-    new = payload()
-    new["nur_neue_medien"] = True
-    full["neu"] = new
-    html = render.render_html(full)
-    data = json.loads(html.split("const ALL = ", 1)[1].split(";\n", 1)[0])
-    assert "24h_neu" in data["fenster"]
-    assert "lager" not in data["fenster"]["24h_neu"]["figures"]  # one camp only
-    assert "neuen Medien" in data["fenster"]["24h_neu"]["stand"]
-    assert 'data-medien="neu"' in html and "Warum diese Auswertung" in html

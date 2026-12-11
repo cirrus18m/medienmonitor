@@ -129,7 +129,8 @@ def test_new_topic_gets_ressort():
     assert topic_list.themen["T1"]["ressort"] == "wirtschaft"
 
 
-def test_render_shows_categories():
+def test_render_leaves_out_categories():
+    """daten.json still holds the TOP- and Blasen-Themen; the page no longer shows them."""
     payload = {
         "stand": "2026-11-24T13:17+01:00",
         "fenster_stunden": 24,
@@ -141,5 +142,5 @@ def test_render_shows_categories():
         "themen": [],
         "kategorien": bubbles.categories(rows(), make_topics(), NOW),
     }
-    html = render.render_html(payload)
-    assert '"blase_neu":[{"id":"T2"' in html and "TOP-Themen und Blasen-Themen" in html
+    html = render.render_html({**payload, "alt": dict(payload, kategorien=None)})
+    assert "blase_neu" not in html and "Blasen-Themen" not in html

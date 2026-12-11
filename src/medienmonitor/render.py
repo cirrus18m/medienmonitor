@@ -1,7 +1,9 @@
 """Build grafik.html: the charts of the Medienmonitor as one HTML file.
 
 deutschlandmonitor.info embeds the file on its page "Medienmonitor" (iframe, same
-domain). The charts are made here with Plotly; the page only adds a view switch and the
+domain). New and old media get charts and lists of headlines of their own: first the new
+media, then the old; on wide screens the lists stand side by side (new media on the
+left). The charts are made here with Plotly; the page only adds the switches and the
 list of headlines (with links) for a clicked cell. plotly.min.js comes from the same
 server (``/assets/plotly.min.js`` of deutschlandmonitor), so the browser asks no third
 party. Headlines and URLs come from foreign feeds: the page script sets them only via
@@ -247,16 +249,18 @@ def figure_by_medium(payload: dict) -> go.Figure:
             ),
         )
     )
+    # Both groups in one chart: label them and draw a line between them. The page shows
+    # them in separate charts with their own headings, so this is for daten.json as a whole.
+    both = 0 < old < len(media)
     band = {"xref": "paper", "x": 1, "xanchor": "left", "textangle": 90, "showarrow": False}
     annotations = []
-    if old:
+    if both:
         annotations.append({**band, "y": (old - 1) / 2, "text": OLD_MEDIA_LABEL, "yref": "y"})
-    if old < len(media):
         annotations.append(
             {**band, "y": (old + len(media) - 1) / 2, "text": NEW_MEDIA_LABEL, "yref": "y"}
         )
     shapes = []
-    if 0 < old < len(media):
+    if both:
         shapes.append(
             {
                 "type": "line",
@@ -272,7 +276,7 @@ def figure_by_medium(payload: dict) -> go.Figure:
     figure.update_layout(
         **_layout(
             230 + 22 * len(media),
-            margin={"l": 10, "r": 28, "t": 10, "b": 10},
+            margin={"l": 10, "r": 28 if both else 10, "t": 10, "b": 10},
             annotations=annotations,
             shapes=shapes,
             meta={
@@ -301,9 +305,9 @@ def figure_by_medium(payload: dict) -> go.Figure:
 
 
 def figure_by_group(payload: dict, grouping: str) -> go.Figure:
-    """Rows = topics (largest on top), columns = groups (lager or spektrum)."""
-    groups = payload["gruppen"][grouping]
+    """Rows = topics (largest on top), columns = groups (lager or spektrum) with headlines."""
     totals = payload["artikel_je_gruppe"][grouping]
+    groups = [g for g in payload["gruppen"][grouping] if totals.get(g)]
     rows = list(reversed(payload["themen"][:MAX_TOPIC_ROWS]))
     now = datetime.fromisoformat(payload["stand"])
     labels = [LABELS[grouping].get(g, g) for g in groups]
@@ -368,9 +372,9 @@ VIEWS = (
 )
 NOTES = {
     "medium": (
-        "Zahl der Schlagzeilen je Medium und Thema in den letzten 24 Stunden. Oben neue "
-        "Medien, unten alte, jeweils alphabetisch; hinter dem Namen ↗ (Website), Spektrum "
-        "und Zahl aller Schlagzeilen des Mediums. Medien mit vielen Meldungen fallen stärker "
+        "Zahl der Schlagzeilen je Medium und Thema in den letzten 24 Stunden, Medien "
+        "alphabetisch; hinter dem Namen ↗ (Website), Spektrum und Zahl aller Schlagzeilen "
+        "des Mediums. Medien mit vielen Meldungen fallen stärker "
         "ins Gewicht. Ein Feld mit Zahl anklicken: die Schlagzeilen mit Links; ein leeres "
         "Feld oder den Namen anklicken: die letzten 10 Schlagzeilen des Mediums."
     ),
@@ -417,17 +421,42 @@ def _json(value) -> str:
 
 
 WINDOWS = (("24h", "letzte 24 Stunden"), ("heute", "nur heute"))
-NEW_ONLY_NOTE = (
-    "Warum diese Auswertung: Die alten Medien veröffentlichen ein Vielfaches an "
-    "Schlagzeilen. In der Auswertung aller Medien bestimmen darum sie, welche Themen oben "
-    "stehen, und was die neuen Medien beschäftigt, fällt kaum ins Gewicht. Hier zählen nur "
-    "die Schlagzeilen der neuen Medien; ein Thema erscheint ab 3 Schlagzeilen aus 2 Medien."
-)
+# The two sides of the page: key in daten.json per window, heading, note.
+SIDES = {
+    "neu": (
+        NEW_MEDIA_LABEL,
+        "Die neuen Medien veröffentlichen weit weniger Schlagzeilen als die alten. Damit "
+        "ihre Themen nicht untergehen, bildet die KI für sie eigene Themen, nur aus ihren "
+        "Schlagzeilen; ein Thema erscheint ab 3 Schlagzeilen aus 2 Medien. Gleiche "
+        "Ereignisse können darum bei neuen und alten Medien unterschiedlich heißen.",
+    ),
+    "alt": (
+        OLD_MEDIA_LABEL,
+        "Themen aller Medien, gezählt nur die Schlagzeilen der alten Medien; ein Thema "
+        "erscheint ab 5 Schlagzeilen aus 2 Medien.",
+    ),
+}
+PAYLOAD_KEYS = {  # (window, side) -> key in daten.json
+    ("24h", "neu"): "neu",
+    ("24h", "alt"): "alt",
+    ("heute", "neu"): "heute_neu",
+    ("heute", "alt"): "heute_alt",
+}
+SIDE_SECTION = """<section class="seite" data-seite="{key}">
+<h2>{title}</h2>
+<p class="stand umfang"></p>
+<p class="hinweis">{note}</p>
+<div class="scroll"><div class="grafik"></div></div>
+</section>"""
+SIDE_COLUMN = """<div class="spalte" data-seite="{key}">
+<h3>{title}</h3>
+<ul class="themen"></ul>
+<div class="artikel" aria-live="polite"></div>
+</div>"""
 
 
 def _window(payload: dict) -> dict:
-    """Figures, notes, topics and media of one time window (24 hours or today)."""
-    stand = datetime.fromisoformat(payload["stand"])
+    """Figures, notes, topics and media of one side (new or old media) in one window."""
     figures = {}
     if payload.get("medien"):
         figures["medium"] = figure_by_medium(payload).to_plotly_json()
@@ -435,21 +464,23 @@ def _window(payload: dict) -> dict:
         figures["lager"] = figure_by_group(payload, "lager").to_plotly_json()
     figures["spektrum"] = figure_by_group(payload, "spektrum").to_plotly_json()
     total = f"{payload['artikel_gesamt']:,}".replace(",", ".")
-    if payload.get("fenster") == "heute":
-        span = "heute seit 0:00 Uhr"
+    if payload.get("nur_neue_medien"):
+        media = " neuen"
+    elif payload.get("nur_alte_medien"):
+        media = " alten"
     else:
-        span = f"letzte {payload['fenster_stunden']} Stunden"
-    media = " neuen" if payload.get("nur_neue_medien") else ""
+        media = ""
+    today = payload.get("fenster") == "heute"
+    span = "heute seit 0:00 Uhr" if today else f"letzte {payload['fenster_stunden']} Stunden"
     return {
-        "stand": (
-            f"Stand: {stand:%d.%m.%Y, %H:%M} Uhr · {span} · {total} Schlagzeilen aus "
-            f"{payload['quellen_gesamt']}{media} Medien"
+        "umfang": (
+            f"{total} Schlagzeile{'' if payload['artikel_gesamt'] == 1 else 'n'} aus "
+            f"{payload['quellen_gesamt']}{media} "
+            + ("Medium" if payload["quellen_gesamt"] == 1 else "Medien")
         ),
         "figures": figures,
         "notes": {
-            key: NOTES[key].replace("in den letzten 24 Stunden", span)
-            if payload.get("fenster") == "heute"
-            else NOTES[key]
+            key: NOTES[key].replace("in den letzten 24 Stunden", span) if today else NOTES[key]
             for key in figures
         },
         "themen": _articles(payload),
@@ -459,15 +490,37 @@ def _window(payload: dict) -> dict:
     }
 
 
+def _stand(payload: dict, window: str) -> str:
+    stand = datetime.fromisoformat(payload["stand"])
+    span = (
+        "heute seit 0:00 Uhr"
+        if window == "heute"
+        else f"letzte {payload['fenster_stunden']} Stunden"
+    )
+    return f"Stand: {stand:%d.%m.%Y, %H:%M} Uhr · {span}"
+
+
 def render_html(payload: dict) -> str:
-    """grafik.html; ``payload["heute"]`` (optional) adds the filter "nur heute"."""
-    windows = {"24h": _window(payload)}
-    for key in ("heute", "neu", "heute_neu"):
+    """grafik.html: new and old media in separate charts and lists of headlines.
+
+    The sides come from ``payload["neu"]``, ``payload["alt"]`` and, for the filter
+    "nur heute", ``payload["heute_neu"]`` and ``payload["heute_alt"]`` (publish.py); a
+    side without data is left out.
+    """
+    windows: dict[str, dict] = {}
+    for (window, side), key in PAYLOAD_KEYS.items():
         if payload.get(key):
-            windows["24h_neu" if key == "neu" else key] = _window(payload[key])
-    views = [(key, label) for key, label in VIEWS if key in windows["24h"]["figures"]]
+            windows.setdefault(window, {"stand": _stand(payload[key], window)})[side] = _window(
+                payload[key]
+            )
+    if "24h" not in windows:
+        raise ValueError("daten.json enthält weder neue noch alte Medien (neu, alt)")
+    sides = [key for key in SIDES if key in windows["24h"]]
+    figures = {view for side in sides for view in windows["24h"][side]["figures"]}
     buttons = "".join(
-        f'<button type="button" data-view="{key}">{escape(label)}</button>' for key, label in views
+        f'<button type="button" data-view="{key}">{escape(label)}</button>'
+        for key, label in VIEWS
+        if key in figures
     )
     window_buttons = (
         '<div class="schalter zeitraum" role="group" aria-label="Zeitraum">'
@@ -485,8 +538,9 @@ def render_html(payload: dict) -> str:
         '<div class="schalter medienauswahl" role="group" aria-label="Medien">'
         '<button type="button" data-medien="alle" aria-pressed="true">alle Medien</button>'
         '<button type="button" data-medien="neu" aria-pressed="false">nur neue Medien</button>'
+        '<button type="button" data-medien="alt" aria-pressed="false">nur alte Medien</button>'
         "</div>"
-        if "24h_neu" in windows
+        if len(sides) == 2
         else ""
     )
     new_buttons = "".join(
@@ -499,16 +553,22 @@ def render_html(payload: dict) -> str:
         f"<span style='color:{color}'><b>{escape(text)}</b></span> {escape(meaning)}"
         for text, color, meaning in TREND_MARKS.values()
     )
-    data = {"fenster": windows, "labels": LABELS, "kategorien": payload.get("kategorien")}
+    sections = "\n".join(
+        SIDE_SECTION.format(key=key, title=escape(SIDES[key][0]), note=escape(SIDES[key][1]))
+        for key in sides
+    )
+    columns = "\n".join(SIDE_COLUMN.format(key=key, title=escape(SIDES[key][0])) for key in sides)
+    data = {"fenster": windows, "labels": LABELS}
     template = (Path(__file__).parent / "chart_template.html").read_text(encoding="utf-8")
     return (
         template.replace("{{PLOTLY_SRC}}", PLOTLY_SRC)
         .replace("{{STAND}}", escape(windows["24h"]["stand"]))
         .replace("{{WINDOW_BUTTONS}}", window_buttons + media_buttons)
-        .replace("{{NEW_ONLY_NOTE}}", escape(NEW_ONLY_NOTE))
         .replace("{{BUTTONS}}", buttons)
         .replace("{{NEW_BUTTONS}}", new_buttons)
         .replace("{{TREND_LEGEND}}", legend)
+        .replace("{{SIDES}}", sections)
+        .replace("{{COLUMNS}}", columns)
         .replace("{{SOURCE}}", escape(SOURCE))
         .replace("{{DATA}}", _json(data))
     )

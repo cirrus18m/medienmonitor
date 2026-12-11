@@ -76,6 +76,15 @@ def _valid_topic(topics: TopicList, row: dict, field: str = ALL_MEDIA.field) -> 
     return None
 
 
+def _side(rows: list[dict], only_new: bool, only_old: bool) -> list[dict]:
+    """Headlines of the new media, of the old media or of all media."""
+    if only_new:
+        return [row for row in rows if row["lager"] == NEW_CAMP]
+    if only_old:
+        return [row for row in rows if row["lager"] != NEW_CAMP]
+    return rows
+
+
 def topic_trends(
     rows: list[dict], topics: TopicList, now: datetime, field: str = ALL_MEDIA.field
 ) -> dict[str, dict]:
@@ -108,6 +117,7 @@ def build_payload(
     start: datetime | None = None,
     categories: bool = True,
     only_new: bool = False,
+    only_old: bool = False,
 ) -> dict:
     """Topics of the last WINDOW_HOURS hours, or since ``start`` (filter "nur heute").
 
@@ -116,14 +126,16 @@ def build_payload(
     ``only_new``: only headlines of the new media (lager NEW_CAMP), so that their topics
     are not drowned by the many headlines of the old media; lower thresholds. Their topics
     come from the separate clustering of the new media (topics.NEW_MEDIA).
+    ``only_old``: only headlines of the old media (all other camps), with the topics of all
+    media; the page shows new and old media side by side.
     """
+    if only_new and only_old:
+        raise ValueError("only_new und only_old schließen sich aus")
     now = now or datetime.now(UTC)
     domains = domains or {}
     scope = NEW_MEDIA if only_new else ALL_MEDIA
     topics = TopicList.load(data_dir, scope)
-    rows = window_rows(data_dir, now, start=start)
-    if only_new:
-        rows = [row for row in rows if row["lager"] == NEW_CAMP]
+    rows = _side(window_rows(data_dir, now, start=start), only_new, only_old)
     min_articles = MIN_ARTICLES_NEW if only_new else MIN_ARTICLES
     per_camp = Counter(row["lager"] for row in rows)
     per_spectrum = Counter(row["spektrum"] for row in rows)
@@ -160,9 +172,7 @@ def build_payload(
         topic_id = _valid_topic(topics, row, scope.field)
         if topic_id:
             grouped[topic_id].append(row)
-    recent = window_rows(data_dir, now, FIRST_SEEN_HOURS)
-    if only_new:
-        recent = [row for row in recent if row["lager"] == NEW_CAMP]
+    recent = _side(window_rows(data_dir, now, FIRST_SEEN_HOURS), only_new, only_old)
     trends = topic_trends(recent, topics, now, scope.field)
 
     entries = []
@@ -207,11 +217,15 @@ def build_payload(
         "fenster_stunden": WINDOW_HOURS,
         "fenster": "heute" if start is not None else "24h",
         "nur_neue_medien": only_new,
+        "nur_alte_medien": only_old,
         "min_artikel": min_articles,
         "seit": (start or now - timedelta(hours=WINDOW_HOURS))
         .astimezone(BERLIN)
         .isoformat(timespec="minutes"),
-        "gruppen": {"lager": list(CAMPS), "spektrum": list(SPECTRA)},
+        "gruppen": {
+            "lager": [c for c in CAMPS if not only_old or c != NEW_CAMP],
+            "spektrum": list(SPECTRA),
+        },
         "artikel_je_gruppe": {"lager": dict(per_camp), "spektrum": dict(per_spectrum)},
         "artikel_gesamt": len(rows),
         "artikel_zugeordnet": assigned,

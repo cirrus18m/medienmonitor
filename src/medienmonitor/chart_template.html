@@ -27,14 +27,6 @@
   .artikel a { color: #0077BB; }
   .grau { color: #767676; }
   .fehler { color: #B2182B; }
-  .kategorien { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-    gap: 0.4rem 1.2rem; }
-  .kategorien h3 { font-size: 1rem; margin: 0.6rem 0 0.1rem; }
-  .kategorien details { margin: 0.25rem 0; }
-  .kategorien summary { cursor: pointer; }
-  .kategorien summary .grau { font-size: 0.85rem; }
-  .kategorien ul { padding-left: 1.1rem; margin: 0.2rem 0 0.5rem; font-size: 0.9rem; }
-  .kategorien a { color: #0077BB; }
   .ytick text { pointer-events: all; cursor: pointer; }
   .fenster { position: absolute; z-index: 10; width: min(30rem, calc(100vw - 1.5rem));
     max-height: 22rem; overflow-y: auto; background: #fff; border: 1px solid #c7ccd4;
@@ -47,67 +39,80 @@
   .fenster .zu { position: absolute; top: 0.3rem; right: 0.4rem; font: inherit;
     font-size: 1.2rem; line-height: 1; background: none; border: 0; cursor: pointer;
     color: #555; }
+  .seite { margin-top: 0.8rem; }
+  .seite h2 { border-bottom: 2px solid #1B1B1B; padding-bottom: 0.15rem; }
+  .spalten { display: grid; grid-template-columns: 1fr; gap: 0.5rem 1.5rem; }
+  @media (min-width: 720px) {
+    .spalten.beide { grid-template-columns: 1fr 1fr; }
+    .spalten.beide .themen { columns: 1; }
+  }
+  .spalte h3 { font-size: 1rem; margin: 0.6rem 0 0.2rem; }
+  .artikel h4 { font-size: 1rem; margin: 0.6rem 0 0.2rem; }
 </style>
 </head>
 <body>
 <p class="stand" id="stand">{{STAND}}</p>
 {{WINDOW_BUTTONS}}
 <div class="schalter ansicht" role="group" aria-label="Ansicht">{{BUTTONS}}</div>
-<p class="hinweis" id="nur-neu" hidden>{{NEW_ONLY_NOTE}}</p>
 <div class="schalter neu" role="group" aria-label="Neue Themen">{{NEW_BUTTONS}}</div>
 <p class="klein">{{TREND_LEGEND}}</p>
 <p class="hinweis" id="hinweis"></p>
-<div class="scroll"><div id="grafik"></div></div>
+{{SIDES}}
 <p class="quelle">{{SOURCE}}.</p>
-<section id="vergleich" hidden>
-<h2>TOP-Themen und Blasen-Themen</h2>
-<p class="klein" id="vergleich-hinweis"></p>
-<div class="kategorien" id="kategorien"></div>
-</section>
 <h2>Schlagzeilen zum Thema</h2>
 <p class="klein">Ein Feld der Grafik oder ein Thema anklicken, um die Schlagzeilen mit Links
 zu sehen.</p>
-<ul class="themen" id="themen"></ul>
-<div class="artikel" id="artikel" aria-live="polite"></div>
+<div class="spalten beide" id="spalten">
+{{COLUMNS}}
+</div>
 <div class="fenster" id="fenster" role="dialog" aria-live="polite" hidden></div>
 <script src="{{PLOTLY_SRC}}"></script>
 <script>
 // Data: Plotly figures made in Python (render.py) and the headlines per topic.
-// ALL.fenster: one set per time window ("24h", "heute"); DATA = the chosen one.
+// ALL.fenster[window][side]: window "24h" or "heute", side "neu" (new media) or "alt".
 const ALL = {{DATA}};
-let DATA = {...ALL, ...ALL.fenster["24h"]};
 (() => {
   "use strict";
-  const chart = document.getElementById("grafik");
-  const note = document.getElementById("hinweis");
-  const list = document.getElementById("artikel");
   const popup = document.getElementById("fenster");
+  const note = document.getElementById("hinweis");
+  const columnsBox = document.getElementById("spalten");
   const buttons = [...document.querySelectorAll(".schalter.ansicht button")];
   const windowButtons = [...document.querySelectorAll(".schalter.zeitraum button")];
   const mediaButtons = [...document.querySelectorAll(".schalter.medienauswahl button")];
-  const newOnlyNote = document.getElementById("nur-neu");
   const newButtons = [...document.querySelectorAll(".schalter.neu button")];
   const stand = document.getElementById("stand");
   const time = new Intl.DateTimeFormat("de-DE", {
     weekday: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Berlin",
   });
-  const state = {view: buttons[0]?.dataset.view, topic: null, group: null, neu: 0,
-    window: "24h", media: "alle"};
+  const state = {view: buttons[0]?.dataset.view, neu: 0, window: "24h", media: "alle"};
+  // One entry per side: its chart (section) and its list of headlines (column).
+  const sides = [...document.querySelectorAll("section.seite")].map(section => {
+    const key = section.dataset.seite;
+    const column = document.querySelector(`.spalte[data-seite="${key}"]`);
+    return {key, section, column, chart: section.querySelector(".grafik"),
+      scope: section.querySelector(".umfang"),
+      nav: column.querySelector(".themen"), list: column.querySelector(".artikel"),
+      topic: null, group: null};
+  });
+  const data = side => (ALL.fenster[state.window] || ALL.fenster["24h"])[side.key]
+    || ALL.fenster["24h"][side.key];
+  const visible = side => state.media === "alle" || state.media === side.key;
 
   // Filter "neu seit 3/6 Stunden": topics whose first headline is that recent.
-  function keepTopic(id) {
+  function keepTopic(side, id) {
     if (!state.neu) return true;
+    const DATA = data(side);
     const first = DATA.themen[id]?.erste;
     return Boolean(first) && new Date(first) >= new Date(DATA.jetzt) - state.neu * 3600e3;
   }
   // Copy of a heatmap with only the kept topics (columns in "je Medium", rows otherwise).
-  function filtered(figure) {
+  function filtered(side, figure) {
     const trace = {...figure.data[0]};
     const layout = {...figure.layout};
     if (!state.neu) return {trace, layout};
     if (state.view === "medium") {
       const columns = trace.customdata[0].map((cell, c) => [cell[4], c])
-        .filter(([id]) => keepTopic(id)).map(([, c]) => c);
+        .filter(([id]) => keepTopic(side, id)).map(([, c]) => c);
       if (!columns.length) return null;
       const pick = row => columns.map(c => row[c]);
       Object.assign(trace, {z: trace.z.map(pick), text: trace.text.map(pick),
@@ -116,7 +121,7 @@ let DATA = {...ALL, ...ALL.fenster["24h"]};
         ticktext: columns.map(c => layout.xaxis.ticktext[c])};
     } else {
       const rows = trace.customdata.map((row, r) => [row[0][4], r])
-        .filter(([id]) => keepTopic(id)).map(([, r]) => r);
+        .filter(([id]) => keepTopic(side, id)).map(([, r]) => r);
       if (!rows.length) return null;
       const pick = list => rows.map(r => list[r]);
       Object.assign(trace, {z: pick(trace.z), text: pick(trace.text),
@@ -174,15 +179,15 @@ let DATA = {...ALL, ...ALL.fenster["24h"]};
     }
     popup.replaceChildren(close, heading, intro, items);
     popup.hidden = false;
-    Plotly.Fx.unhover(chart);
+    for (const side of sides) if (side.chart.data) Plotly.Fx.unhover(side.chart);
     const width = popup.offsetWidth;
     const left = Math.min(Math.max(x + 12, 8), document.documentElement.clientWidth - width - 8);
     popup.style.left = `${Math.max(left, 8)}px`;
     popup.style.top = `${y + 12}px`;
     reportHeight();
   }
-  function mediumHeading(name) {
-    const medium = DATA.medien[name] || {};
+  function mediumHeading(side, name) {
+    const medium = data(side).medien[name] || {};
     const heading = el("h3", {text: name});
     if (medium.domain) {
       heading.append(" ", link(medium.domain, new URL(medium.domain).host.replace(/^www\./, "")
@@ -190,22 +195,22 @@ let DATA = {...ALL, ...ALL.fenster["24h"]};
     }
     return heading;
   }
-  function showLatest(name, x, y) {
-    const latest = (DATA.medien[name] || {}).neueste || [];
-    openPopup(x, y, mediumHeading(name),
+  function showLatest(side, name, x, y) {
+    const latest = (data(side).medien[name] || {}).neueste || [];
+    openPopup(x, y, mediumHeading(side, name),
       el("p", {class: "klein", text: latest.length
         ? `Die letzten ${latest.length} Schlagzeilen (alle Themen):`
         : "Keine Schlagzeilen in den letzten 24 Stunden."}),
       latest.map(([title, url, moment, topic]) => [title, url, moment, topic]));
   }
-  function showCell(topicId, name, x, y) {
-    const topic = DATA.themen[topicId];
+  function showCell(side, topicId, name, x, y) {
+    const topic = data(side).themen[topicId];
     const rows = topic.artikel.filter(a => a[0] === name).map(a => [a[3], a[4], a[5], null]);
     if (!rows.length) {
-      showLatest(name, x, y);
+      showLatest(side, name, x, y);
       return;
     }
-    openPopup(x, y, mediumHeading(name),
+    openPopup(x, y, mediumHeading(side, name),
       el("p", {class: "klein", text: `${topic.name}: ${rows.length} Schlagzeile`
         + (rows.length === 1 ? "" : "n")}), rows);
   }
@@ -225,29 +230,30 @@ let DATA = {...ALL, ...ALL.fenster["24h"]};
     window.parent.postMessage({medienmonitorHoehe: height}, location.origin);
   }
 
-  function draw() {
-    for (const button of buttons) {
-      button.setAttribute("aria-pressed", String(button.dataset.view === state.view));
-    }
+  function message(side, text) {
+    if (side.chart.data) Plotly.purge(side.chart);
+    side.chart.replaceChildren(el("p", {class: "klein", text}));
+    reportHeight();
+  }
+  function draw(side) {
+    const DATA = data(side);
+    side.scope.textContent = DATA.umfang;
     const figure = DATA.figures[state.view];
+    if (!figure && state.view === "lager") {
+      message(side, "Die neuen Medien bilden ein Lager („alternativ“); einen Vergleich "
+        + "nach Lager gibt es darum nur bei den alten Medien.");
+      return;
+    }
     if (!figure || !DATA.reihenfolge.length) {
-      note.textContent = "";
-      Plotly.purge(chart);
-      chart.replaceChildren(el("p", {class: "klein",
-        text: "Für diesen Zeitraum gibt es noch zu wenige Schlagzeilen."}));
-      reportHeight();
+      message(side, "Für diesen Zeitraum gibt es noch zu wenige Schlagzeilen.");
       return;
     }
-    note.textContent = DATA.notes[state.view];
-    const narrow = document.body.clientWidth < 640;
-    const chosen = filtered(figure);
+    const chosen = filtered(side, figure);
     if (!chosen) {
-      Plotly.purge(chart);
-      chart.replaceChildren(el("p", {class: "klein",
-        text: `Keine neuen Themen in den letzten ${state.neu} Stunden.`}));
-      reportHeight();
+      message(side, `Keine neuen Themen in den letzten ${state.neu} Stunden.`);
       return;
     }
+    const narrow = document.body.clientWidth < 640;
     const layout = chosen.layout;
     if (state.view === "medium") {
       // many topic columns: keep cells readable and scroll sideways on small screens
@@ -262,127 +268,147 @@ let DATA = {...ALL, ...ALL.fenster["24h"]};
       layout.yaxis = {...layout.yaxis, ticktext: layout.meta.kurz};
     }
     // a note from an earlier empty selection must not stay below the chart
-    for (const node of chart.querySelectorAll(":scope > p")) node.remove();
-    Plotly.react(chart, [trace], layout, {displayModeBar: false, locale: "de"})
+    for (const node of side.chart.querySelectorAll(":scope > p")) node.remove();
+    Plotly.react(side.chart, [trace], layout, {displayModeBar: false, locale: "de"})
       .then(reportHeight);
-    chart.removeAllListeners?.("plotly_click");
-    chart.on("plotly_click", event => {
+    side.chart.removeAllListeners?.("plotly_click");
+    side.chart.on("plotly_click", event => {
       const custom = event.points[0].customdata;
       if (state.view === "medium") {
         const mouse = event.event;
-        showCell(custom[4], custom[5], mouse.pageX, mouse.pageY);
+        showCell(side, custom[4], custom[5], mouse.pageX, mouse.pageY);
         return;
       }
-      state.topic = custom[4];
-      state.group = custom[5];
-      showArticles(true);
+      side.topic = custom[4];
+      side.group = custom[5];
+      showArticles(side, true);
     });
   }
+  function drawAll() {
+    for (const button of buttons) {
+      button.setAttribute("aria-pressed", String(button.dataset.view === state.view));
+    }
+    // one note on the view for both charts (the same text on both sides)
+    const shown = sides.filter(visible).map(data).find(DATA => DATA.notes[state.view]);
+    note.textContent = shown ? shown.notes[state.view] : "";
+    for (const side of sides) if (visible(side)) draw(side);
+  }
 
-  function showArticles(scroll) {
-    const topic = DATA.themen[state.topic];
+  function showArticles(side, scroll) {
+    const topic = data(side).themen[side.topic];
     if (!topic) {
-      list.replaceChildren();
+      side.list.replaceChildren();
       reportHeight();
       return;
     }
     // group filter: medium name (view "je Medium") or lager/spektrum key
     const field = {medium: 0, spektrum: 1, lager: 2}[state.view];
-    const labels = DATA.labels[state.view === "lager" ? "lager" : "spektrum"];
-    const articles = topic.artikel.filter(a => !state.group || a[field] === state.group);
-    const groupName = state.view === "medium" ? state.group : labels[state.group];
-    const heading = el("h3", {text: topic.name + (state.group ? ` – ${groupName}` : "")});
+    const labels = ALL.labels[state.view === "lager" ? "lager" : "spektrum"];
+    const articles = topic.artikel.filter(a => !side.group || a[field] === side.group);
+    const groupName = state.view === "medium" ? side.group : labels[side.group];
+    const heading = el("h4", {text: topic.name + (side.group ? ` – ${groupName}` : "")});
     const items = el("ul");
     for (const [source, spectrum, camp, title, url, moment] of articles) {
-      const safe = safeUrl(url);
       const label = state.view === "lager" ? labels[camp] : labels[spectrum];
       items.append(el("li", {},
         el("span", {class: "grau", text: `${time.format(new Date(moment))} · `}),
         el("strong", {text: source}),
         el("span", {class: "grau", text: ` (${label ?? ""}): `}),
-        safe
-          ? el("a", {href: safe, target: "_blank", rel: "noopener nofollow noreferrer",
-            text: title})
-          : el("span", {text: title})));
+        link(url, title)));
     }
     let all = null;
-    if (state.group) {
+    if (side.group) {
       all = el("button", {type: "button", class: "alle",
         text: state.view === "medium" ? "alle Medien zeigen" : "alle Gruppen zeigen"});
-      all.addEventListener("click", () => { state.group = null; showArticles(false); });
+      all.addEventListener("click", () => { side.group = null; showArticles(side, false); });
     }
-    list.replaceChildren(heading, el("p", {class: "klein", text: topic.beschreibung}), all, items);
+    side.list.replaceChildren(
+      ...[heading, el("p", {class: "klein", text: topic.beschreibung}), all, items]
+        .filter(Boolean));
     reportHeight();
     if (scroll) heading.scrollIntoView({behavior: "smooth", block: "nearest"});
   }
 
   if (!window.Plotly) {
-    chart.replaceChildren(el("p", {class: "fehler",
-      text: "Die Grafik konnte nicht geladen werden. Bitte später erneut versuchen."}));
+    for (const side of sides) {
+      side.chart.replaceChildren(el("p", {class: "fehler",
+        text: "Die Grafik konnte nicht geladen werden. Bitte später erneut versuchen."}));
+    }
     return;
   }
-  // Click on a medium's name (y axis label); its ↗ link opens the website instead.
-  chart.addEventListener("click", event => {
-    if (state.view !== "medium" || event.target.closest("a")) return;
-    const tick = event.target.closest(".ytick");
-    const row = tick?.querySelector("text")?.__data__?.x;
-    const names = DATA.figures.medium.layout.meta.medien;
-    if (row === undefined || !names[row]) return;
-    event.stopPropagation();
-    showLatest(names[row], event.pageX, event.pageY);
-  });
+  for (const side of sides) {
+    // Click on a medium's name (y axis label); its ↗ link opens the website instead.
+    side.chart.addEventListener("click", event => {
+      if (state.view !== "medium" || event.target.closest("a")) return;
+      const tick = event.target.closest(".ytick");
+      const row = tick?.querySelector("text")?.__data__?.x;
+      const names = data(side).figures.medium?.layout.meta.medien || [];
+      if (row === undefined || !names[row]) return;
+      event.stopPropagation();
+      showLatest(side, names[row], event.pageX, event.pageY);
+    });
+  }
   document.addEventListener("click", event => {
-    if (!popup.hidden && !popup.contains(event.target) && !chart.contains(event.target)) {
+    if (!popup.hidden && !popup.contains(event.target)
+      && !sides.some(side => side.chart.contains(event.target))) {
       closePopup();
     }
   });
   document.addEventListener("keydown", event => {
     if (event.key === "Escape") closePopup();
   });
-  const nav = document.getElementById("themen");
-  function buildNav() {
-    nav.replaceChildren();
-    for (const id of DATA.reihenfolge.filter(keepTopic)) {
+  function buildNav(side) {
+    side.nav.replaceChildren();
+    const DATA = data(side);
+    for (const id of DATA.reihenfolge.filter(id => keepTopic(side, id))) {
       const topic = DATA.themen[id];
       const button = el("button", {type: "button",
         text: `${topic.marke ? topic.marke + " · " : ""}${topic.name} (${topic.artikel.length})`});
       button.addEventListener("click", () => {
-        state.topic = id;
-        state.group = null;
-        showArticles(true);
+        side.topic = id;
+        side.group = null;
+        showArticles(side, true);
       });
-      nav.append(el("li", {}, button));
+      side.nav.append(el("li", {}, button));
+    }
+    if (!side.nav.children.length) {
+      side.nav.append(el("li", {class: "grau", text: "keine Themen"}));
     }
   }
-  buildNav();
   for (const button of newButtons) {
     button.addEventListener("click", () => {
       for (const other of newButtons) {
         other.setAttribute("aria-pressed", String(other === button));
       }
       state.neu = Number(button.dataset.neu);
-      state.group = null;
+      for (const side of sides) side.group = null;
       closePopup();
-      buildNav();
-      draw();
+      for (const side of sides) buildNav(side);
+      drawAll();
     });
   }
-  // Time window (last 24 hours or today) and media (all or only the new media): one of
-  // the prepared sets "24h", "heute", "24h_neu", "heute_neu".
+  // Time window (last 24 hours or today) and media (all, only new or only old media).
   function applyChoice() {
-    const key = state.window + (state.media === "neu" ? "_neu" : "");
-    DATA = {...ALL, ...(ALL.fenster[key] || ALL.fenster[state.window])};
-    newOnlyNote.hidden = state.media !== "neu";
-    // views without data in this set (e.g. "nach Lager" for the new media alone) disappear
-    for (const button of buttons) button.hidden = !DATA.figures[button.dataset.view];
-    if (!DATA.figures[state.view]) state.view = buttons.find(b => !b.hidden)?.dataset.view;
-    stand.textContent = DATA.stand;
-    if (!DATA.themen[state.topic]) state.topic = null;
-    state.group = null;
+    for (const side of sides) {
+      side.section.hidden = side.column.hidden = !visible(side);
+    }
+    columnsBox.classList.toggle("beide", sides.filter(visible).length > 1);
+    // a view without a chart on any shown side (e.g. "nach Lager" for the new media alone)
+    for (const button of buttons) {
+      button.hidden = !sides.some(side => visible(side) && data(side).figures[button.dataset.view]);
+    }
+    if (buttons.find(b => b.dataset.view === state.view)?.hidden) {
+      state.view = buttons.find(b => !b.hidden)?.dataset.view;
+    }
+    stand.textContent = (ALL.fenster[state.window] || ALL.fenster["24h"]).stand;
+    for (const side of sides) {
+      if (!data(side).themen[side.topic]) side.topic = null;
+      side.group = null;
+      buildNav(side);
+    }
     closePopup();
-    buildNav();
-    draw();
-    showArticles(false);
+    drawAll();
+    for (const side of sides) showArticles(side, false);
   }
   for (const [group, field] of [[windowButtons, "window"], [mediaButtons, "medien"]]) {
     for (const button of group) {
@@ -397,68 +423,21 @@ let DATA = {...ALL, ...ALL.fenster["24h"]};
   for (const button of buttons) {
     button.addEventListener("click", () => {
       state.view = button.dataset.view;
-      state.group = null;
+      for (const side of sides) side.group = null;
       closePopup();
-      draw();
-      showArticles(false);
+      drawAll();
+      for (const side of sides) showArticles(side, false);
     });
   }
-  // Direct link to a topic: the embedding page passes #thema=T5 on.
-  const wanted = new URLSearchParams(location.hash.slice(1)).get("thema");
-  if (wanted && DATA.themen[wanted]) state.topic = wanted;
-  draw();
-  showArticles(false);
-  // TOP-Themen (both sides) and Blasen-Themen (one side only), each with its headlines.
-  function showCategories() {
-    const data = DATA.kategorien;
-    if (!data) return;
-    const labels = {politik: "Politik", wirtschaft: "Wirtschaft", gesellschaft: "Gesellschaft"};
-    const ressorts = data.ressorts.map(r => labels[r] ?? r).join(", ");
-    document.getElementById("vergleich-hinweis").textContent =
-      `TOP-Themen: in den letzten ${data.stunden.top} Stunden von mindestens `
-      + `${data.min_medien.neu} neuen und ${data.min_medien.alt} alten Medien aufgegriffen. `
-      + `Blasen-Themen: in den letzten ${data.stunden.blasen} Stunden nur von einer Seite `
-      + `(mindestens ${data.min_medien.neu} neue bzw. ${data.min_medien.alt} alte Medien, `
-      + `${data.min_artikel} Schlagzeilen), nur Ressorts ${ressorts}. Bevor ein Thema hier erscheint, prüft die KI, ob die `
-      + "andere Seite dasselbe Ereignis unter anderem Namen behandelt; dann werden beide "
-      + "Themen zusammengelegt. Thema anklicken: Schlagzeilen mit Links.";
-    const columns = [
-      ["top", "TOP-Themen", "von beiden Seiten aufgegriffen"],
-      ["blase_neu", "Blasen-Themen: nur neue Medien", "kein altes Medium berichtet"],
-      ["blase_alt", "Blasen-Themen: nur alte Medien", "kein neues Medium berichtet"],
-    ];
-    const grid = document.getElementById("kategorien");
-    for (const [key, title, empty] of columns) {
-      const column = el("div", {}, el("h3", {text: title}));
-      const entries = data[key] || [];
-      if (!entries.length) column.append(el("p", {class: "klein", text: `Zurzeit keine (${empty}).`}));
-      for (const entry of entries) {
-        const count = side => `${side.artikel} Schlagzeilen aus ${side.medien} Medien`;
-        const numbers = key === "top"
-          ? ` · neu ${entry.neu.artikel} (${entry.neu.medien} Medien) · alt `
-            + `${entry.alt.artikel} (${entry.alt.medien} Medien)`
-          : ` · ${count(key === "blase_neu" ? entry.neu : entry.alt)}`;
-        const summary = el("summary", {}, el("span", {text: entry.name}),
-          el("span", {class: "grau", text: numbers}));
-        const items = el("ul");
-        for (const article of entry.artikel) {
-          items.append(el("li", {},
-            el("span", {class: "grau", text: `${time.format(new Date(article.zeit))} · `}),
-            el("strong", {text: article.quelle}),
-            el("span", {class: "grau", text: ": "}),
-            link(article.url, article.titel)));
-        }
-        const details = el("details", {}, summary,
-          el("p", {class: "klein", text: entry.beschreibung}), items);
-        details.addEventListener("toggle", reportHeight);
-        column.append(details);
-      }
-      grid.append(column);
-    }
-    document.getElementById("vergleich").hidden = false;
-    reportHeight();
+  // Direct link to a topic, passed on by the embedding page: #thema=T5 (topics of the
+  // old media, i.e. of all media) or #thema-neu=T5 (topics of the new media).
+  const hash = new URLSearchParams(location.hash.slice(1));
+  for (const [key, side] of [["thema", "alt"], ["thema-neu", "neu"]]) {
+    const wanted = hash.get(key);
+    const target = sides.find(s => s.key === side);
+    if (wanted && target && data(target).themen[wanted]) target.topic = wanted;
   }
-  showCategories();
+  applyChoice();
 
   // Redraw only when the width changes; a new frame height needs no redraw.
   let timer;
@@ -468,7 +447,7 @@ let DATA = {...ALL, ...ALL.fenster["24h"]};
     timer = setTimeout(() => {
       if (document.body.clientWidth === width) return;
       width = document.body.clientWidth;
-      draw();
+      drawAll();
     }, 150);
   });
 })();

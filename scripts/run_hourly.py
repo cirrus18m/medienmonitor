@@ -145,6 +145,18 @@ def main() -> int:
         categories=False,
         only_new=True,
     )
+    # the page shows the old media on their own, next to the new media
+    payload["alt"] = publish.build_payload(
+        args.data_dir, now, domains, categories=False, only_old=True
+    )
+    payload["heute_alt"] = publish.build_payload(
+        args.data_dir,
+        now,
+        domains,
+        start=publish.start_of_day(now),
+        categories=False,
+        only_old=True,
+    )
     payload_path = args.payload or args.data_dir / "daten.json"
     publish.write_payload(payload, payload_path)
     render.write_html(payload, payload_path.with_name("grafik.html"))

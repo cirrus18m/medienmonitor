@@ -7,18 +7,19 @@ title: "Medienmonitor: Text-Medien"
 sie per SFTP hoch; diese Seite bettet sie nur ein. -->
 
 Welche Themen bestimmen die Schlagzeilen der letzten 24 Stunden – und welche Medien
-greifen sie auf? Die Grafik zeigt für jedes Medium, wie viele seiner Schlagzeilen zu einem
-Thema gehören. Oben stehen neue Medien, unten alte Medien, jeweils alphabetisch. Fährt
-man über ein Feld, erscheinen die Schlagzeilen; ein Klick zeigt sie mit Links. Ein Klick
-auf den Namen oder auf ein leeres Feld zeigt die letzten 10 Schlagzeilen des Mediums, ↗
-hinter dem Namen führt zu seiner Website. Wählbar sind die letzten 24 Stunden oder nur
-der heutige Tag. Kennzeichen an den Themen zeigen, ob ein Thema neu ist (erste Schlagzeile
-vor höchstens 6 Stunden), häufiger (↑) oder seltener (↓) wird als in den 6 Stunden davor
-oder ruht; ein Filter zeigt nur die neuen Themen. Mit „nur neue Medien“ zählen allein
-deren Schlagzeilen: Die alten Medien veröffentlichen ein Vielfaches an Meldungen, sodass
-die Themen der neuen Medien in der Auswertung aller Medien kaum ins Gewicht fallen.
-Deshalb bildet die KI für die neuen Medien eigene Themen, nur aus deren Schlagzeilen. Die
-Grafik wird stündlich erneuert.
+greifen sie auf? Die Grafiken zeigen für jedes Medium, wie viele seiner Schlagzeilen zu
+einem Thema gehören: zuerst für die neuen Medien, darunter für die alten, jeweils
+alphabetisch. Die alten Medien veröffentlichen ein Vielfaches an Meldungen; damit die
+Themen der neuen Medien nicht untergehen, bildet die KI für sie eigene Themen, nur aus
+deren Schlagzeilen. Fährt man über ein Feld, erscheinen die Schlagzeilen; ein Klick zeigt
+sie mit Links. Ein Klick auf den Namen oder auf ein leeres Feld zeigt die letzten 10
+Schlagzeilen des Mediums, ↗ hinter dem Namen führt zu seiner Website. Unter den Grafiken
+stehen die Schlagzeilen zum Thema, auf breiten Bildschirmen links für die neuen, rechts
+für die alten Medien. Wählbar sind die letzten 24 Stunden oder nur der heutige Tag sowie
+alle, nur neue oder nur alte Medien. Kennzeichen an den Themen zeigen, ob ein Thema neu
+ist (erste Schlagzeile vor höchstens 6 Stunden), häufiger (↑) oder seltener (↓) wird als
+in den 6 Stunden davor oder ruht; ein Filter zeigt nur die neuen Themen. Die Grafik wird
+stündlich erneuert.
 
 ```{=html}
 <iframe id="medienmonitor" src="medienmonitor/grafik.html" title="Medienmonitor: Themen der Schlagzeilen je Medium" loading="lazy" style="width:100%;height:1400px;border:0;display:block"></iframe>
@@ -42,18 +43,14 @@ Grafik wird stündlich erneuert.
   abgerufen. Gespeichert werden nur Überschrift, Link, Medium und Zeit.
 * **Themen:** Eine KI (Claude von Anthropic) ordnet jede neue Schlagzeile einem Thema
   zu, ohne zu erfahren, aus welchem Medium sie stammt. Ratgeber, Sport und Unterhaltung
-  zählen als „Sonstiges“ und erscheinen nicht in der Grafik. Gezeigt werden Themen mit
-  mindestens 5 Schlagzeilen aus 2 Medien. Die Zuordnung ist automatisch und kann im
-  Einzelfall danebenliegen.
+  zählen als „Sonstiges“ und erscheinen nicht in der Grafik. Die Schlagzeilen der neuen
+  Medien ordnet sie zusätzlich eigenen Themen zu, gebildet nur aus diesen Schlagzeilen.
+  Gezeigt werden Themen mit mindestens 5 Schlagzeilen aus 2 Medien, bei den neuen Medien
+  ab 3 Schlagzeilen aus 2 Medien. Die Zuordnung ist automatisch und kann im Einzelfall
+  danebenliegen.
 * **Einordnung der Medien:** Lager (links, Mitte, rechts, alternativ) und das feinere
   Spektrum sind eine eigene, grobe Einschätzung der KI. „Neue Medien“ (Lager
   „alternativ“) positionieren sich ausdrücklich gegen „Alte Medien“.
-* **TOP- und Blasen-Themen:** TOP-Themen greifen in den letzten 24 Stunden neue wie
-  alte Medien auf. Blasen-Themen aus Politik, Wirtschaft und Gesellschaft behandelt in
-  den letzten 72 Stunden nur eine Seite. Bevor ein Thema als Blasen-Thema erscheint,
-  prüft die KI, ob die andere Seite dasselbe Ereignis unter anderem Namen behandelt.
-  Dass alte Medien mehr Blasen-Themen haben, liegt auch daran, dass sie viel mehr
-  Meldungen veröffentlichen und mehr Medien aus Österreich und der Schweiz umfassen.
 * **Zahlen:** Gezeigt wird die Zahl der Schlagzeilen, nicht ein Anteil. Medien, die
   viele Meldungen veröffentlichen, fallen deshalb stärker ins Gewicht.
 * **Links** führen zu den Artikeln auf den Seiten der Medien.
