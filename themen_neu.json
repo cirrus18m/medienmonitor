@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 729,
+ "naechste_nr": 750,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 168,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 172,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 72,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 73,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -147,11 +147,11 @@
    "ressort": "wirtschaft"
   },
   "T17": {
-   "name": "Kritik am öffentlich-rechtlichen Rundfunk",
+   "name": "Kritik und Kündigung öffentlich-rechtlicher Rundfunk",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 103,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 114,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 67,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 71,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 107,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 108,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2581,8 +2581,8 @@
    "name": "Militarisierung des Weltraums",
    "beschreibung": "Waffentests, Rüstungsprojekte und Raumfahrt-Aktivitäten im Orbit und Pentagon-Pläne.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 26,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -2727,7 +2727,7 @@
    "erstellt": "2026-12-06T12:12:11+00:00",
    "zuletzt": "2026-12-16T07:02:02+00:00",
    "anzahl": 24,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T654",
    "ressort": "gesellschaft"
   },
   "T304": {
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 20,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 22,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 20,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5020,8 +5020,8 @@
    "name": "Zensur und Medienfreiheit",
    "beschreibung": "EU-Sanktionen, Zensur und Angriffe auf freie Medien.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5236,8 +5236,8 @@
    "name": "USA, Kuba und Venezuela",
    "beschreibung": "Mögliche US-Militäroperation gegen Kuba und Geldtransporte nach Venezuela.",
    "erstellt": "2026-12-12T22:28:20+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5560,8 +5560,8 @@
    "name": "Widerspruchsregelung Organspende",
    "beschreibung": "Reform der Organspende mit Blick auf Angehörige.",
    "erstellt": "2026-12-14T02:00:09+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -5580,15 +5580,15 @@
    "erstellt": "2026-12-14T02:00:09+00:00",
    "zuletzt": "2026-12-16T07:02:02+00:00",
    "anzahl": 13,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T677",
    "ressort": "politik"
   },
   "T621": {
    "name": "Politischer Streik und Gewerkschaften",
    "beschreibung": "Debatte über das Verbot politischer Streiks.",
    "erstellt": "2026-12-14T02:00:09+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -5677,8 +5677,8 @@
    "name": "Angriff auf Streamer Weichreite",
    "beschreibung": "Angriff bei Antifa-Demo und Ermittlungen.",
    "erstellt": "2026-12-14T02:00:09+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -5857,8 +5857,8 @@
    "name": "KI-Agenten im Arbeitsalltag",
    "beschreibung": "KI-Agenten als Teamkollegen.",
    "erstellt": "2026-12-14T02:00:09+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5881,11 +5881,11 @@
    "ressort": "kultur"
   },
   "T654": {
-   "name": "Kritik an Anti-AfD-Protesten Magdeburg",
+   "name": "Anti-AfD-Proteste in Magdeburg",
    "beschreibung": "Debatte über Proteste, Zivilgesellschaft und Kirche nach der Siegmund-Wahl.",
    "erstellt": "2026-12-14T17:41:01+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-16T07:02:02+00:00",
+   "anzahl": 30,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5938,8 +5938,8 @@
    "name": "AfD-Regierung und Beamte Sachsen-Anhalt",
    "beschreibung": "Streit um Neutralitätsgebot, Beamte und Kontrolle unter AfD-Regierung.",
    "erstellt": "2026-12-14T17:41:01+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5956,8 +5956,8 @@
    "name": "Heimaturlaub von Syrern",
    "beschreibung": "Bundesregierung nennt keine Zahlen zu Heimaturlauben von Syrern.",
    "erstellt": "2026-12-14T17:41:01+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -6012,7 +6012,7 @@
    "erstellt": "2026-12-14T17:41:01+00:00",
    "zuletzt": "2026-12-16T07:02:02+00:00",
    "anzahl": 3,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T732",
    "ressort": "panorama"
   },
   "T669": {
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6073,8 +6073,8 @@
    "name": "Neue Euro-Banknoten",
    "beschreibung": "Vorstellung des neuen Designs der Euro-Scheine mit Vögeln und Bauwerken.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -6082,17 +6082,17 @@
    "name": "Räumung der Rigaer 94",
    "beschreibung": "Großer Polizeieinsatz zur Räumung des linken Hausprojekts in Berlin.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
   "T677": {
-   "name": "Siegmunds erste Regierungserklärung",
+   "name": "Siegmund: Wahl und Regierungserklärung",
    "beschreibung": "Regierungserklärung des Ministerpräsidenten Siegmund mit Plänen zu Remigration und Förderung.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 22,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6100,8 +6100,8 @@
    "name": "Umfragehoch der AfD",
    "beschreibung": "Neue Umfragen sehen die AfD deutlich vor der Union.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6109,8 +6109,8 @@
    "name": "G20-Gipfel mit Trump und Merz",
    "beschreibung": "Auftritte von Merz und Trump beim G20-Gipfel und Schlagabtausch mit Russland.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6253,8 +6253,8 @@
    "name": "Kosten der Krankenkassen",
    "beschreibung": "Selbstbehalt und steigende Zusatzbeiträge in der Krankenversicherung.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -6298,8 +6298,8 @@
    "name": "Sellner-Institut Sparkasse Konto",
    "beschreibung": "Gericht entscheidet über Kontoverweigerung für Sellners Institut.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -6379,8 +6379,8 @@
    "name": "Drohnen und Seekrieg",
    "beschreibung": "Neue Kriegsführung mit Drohnenschwärmen und Schattenflotte auf See.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6397,8 +6397,8 @@
    "name": "Datenleck und digitaler Staat",
    "beschreibung": "Geleakte Passdaten und Debatte über Sicherheit des digitalen Staats.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6451,8 +6451,8 @@
    "name": "Bürokratieabbau und Staatsausgaben",
    "beschreibung": "Vorschläge zum Bürokratieabbau, Schuldenerlass und Kritik an Staatsprojekten.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6496,8 +6496,8 @@
    "name": "SPD-Parteispitze Nachfolge",
    "beschreibung": "Forderungen nach Jung und Schwesig als SPD-Chefs.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-16T07:02:02+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6551,6 +6551,195 @@
    "beschreibung": "Tschechischer Parlamentspräsident hält EU für nicht reformierbar.",
    "erstellt": "2026-12-16T07:02:02+00:00",
    "zuletzt": "2026-12-16T07:02:02+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T729": {
+   "name": "Kündigung der Rundfunkstaatsverträge",
+   "beschreibung": "Der Landtag Sachsen-Anhalts beschließt mit AfD- und BSW-Stimmen die Kündigung der Rundfunkstaatsverträge, weitere Länder erwägen dies.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 11,
+   "zusammengelegt_in": "T17",
+   "ressort": "politik"
+  },
+  "T730": {
+   "name": "Pensionen und Renten im Vergleich",
+   "beschreibung": "Vergleich der Pensionen im Staatsdienst mit den gesetzlichen Renten.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T731": {
+   "name": "Energieverbrauch auf Tiefstand",
+   "beschreibung": "Der Energieverbrauch in Deutschland sinkt auf den niedrigsten Stand seit der Wende.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T732": {
+   "name": "Festnahme von Syrern in Schweinfurt",
+   "beschreibung": "Sechs Syrer sollen Mädchen betäubt und vergewaltigt haben.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 5,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T733": {
+   "name": "Gaza-Truppen und Nahost-Allianzen",
+   "beschreibung": "Ausländische Truppen für Gaza und neue regionale Bündnisse gegen Israel.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T734": {
+   "name": "Debatte über Zionismus und Existenzrecht",
+   "beschreibung": "Beiträge zu Zionismus und zum Existenzrecht Israels.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T735": {
+   "name": "Bürgergeld und Vermögenszugriff",
+   "beschreibung": "Koalition beschließt Vermögensgrenzen beim Bürgergeld, begleitet von Kritik.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T736": {
+   "name": "Gesetz gegen digitale Gewalt",
+   "beschreibung": "Pläne der Koalition zum Gesetz gegen digitale Gewalt.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T737": {
+   "name": "Wohngeld-Nullrunde",
+   "beschreibung": "Kein Anstieg beim Wohngeld und die Folgen für Mieter.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T738": {
+   "name": "EU-Gebäuderichtlinie",
+   "beschreibung": "Brüssel droht Deutschland wegen der Gebäuderichtlinie mit Klage, Sorge um Baukosten.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T739": {
+   "name": "Neue EU-Schulden",
+   "beschreibung": "Die EU plant die Aufnahme von 110 Milliarden Euro neuer Schulden.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T740": {
+   "name": "Arbeitszeit bei Mercedes",
+   "beschreibung": "Debatte über die 35-Stunden-Woche bei Mercedes.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T741": {
+   "name": "Drogenbeauftragter und Sozialarbeiter",
+   "beschreibung": "Kritik an der Förderung durch den Drogenbeauftragten.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T742": {
+   "name": "Veruntreuung bei Jugendhilfe",
+   "beschreibung": "Ehemalige Grünen-Chefin wegen Veruntreuung verurteilt.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T743": {
+   "name": "Melonis Widerstand gegen Brüssel",
+   "beschreibung": "Italiens Regierungschefin Meloni organisiert Widerstand gegen EU-Zentralismus.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T744": {
+   "name": "Berliner Enteignungspläne",
+   "beschreibung": "Die Bundesregierung will Berliner Enteignungspläne verhindern.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T745": {
+   "name": "Dublin-Fälle aus Spanien",
+   "beschreibung": "Unbekannter Aufenthalt von Asylbewerbern, die nach Dublin-Regeln aus Spanien kamen.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T746": {
+   "name": "Tödlicher Polizeieinsatz in Waiblingen",
+   "beschreibung": "Polizei erschießt Autofahrer bei einer Kontrolle.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T747": {
+   "name": "Messerangriff durch Georgier",
+   "beschreibung": "Ein Georgier verletzt einen Mann mit einem Messer schwer.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T748": {
+   "name": "Regierungsflieger-Beschaffung",
+   "beschreibung": "Der Bund plant 600 Millionen Euro für neue Regierungsflieger.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T749": {
+   "name": "Strafmündigkeit in Österreich",
+   "beschreibung": "FPÖ fordert Strafmündigkeit ab zwölf Jahren.",
+   "erstellt": "2026-12-16T18:05:44+00:00",
+   "zuletzt": "2026-12-16T18:05:44+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
