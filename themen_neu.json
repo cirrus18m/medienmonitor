@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 809,
+ "naechste_nr": 811,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-17T19:47:36+00:00",
-   "anzahl": 57,
+   "zuletzt": "2026-12-17T23:41:21+00:00",
+   "anzahl": 59,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7054,8 +7054,8 @@
    "name": "Digitaler Medien-Staatsvertrag",
    "beschreibung": "Landtag stimmt dem neuen Medienstaatsvertrag zu.",
    "erstellt": "2026-12-17T15:11:48+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-17T23:41:21+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7274,6 +7274,24 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T809": {
+   "name": "Moleküle auf Titan",
+   "beschreibung": "Forschung zu möglichen Wegen der Entstehung von Lebensbausteinen auf dem Saturnmond Titan.",
+   "erstellt": "2026-12-17T23:41:21+00:00",
+   "zuletzt": "2026-12-17T23:41:21+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T810": {
+   "name": "Ramadan will Bürgermeister werden",
+   "beschreibung": "Kida Khodr Ramadan kündigt Kandidatur für das Berliner Bürgermeisteramt an und kritisiert die CDU.",
+   "erstellt": "2026-12-17T23:41:21+00:00",
+   "zuletzt": "2026-12-17T23:41:21+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
