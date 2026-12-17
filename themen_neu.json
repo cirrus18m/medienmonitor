@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 766,
+ "naechste_nr": 769,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 176,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 177,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 88,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 89,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 119,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 120,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 71,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 72,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 114,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 116,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 22,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 25,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 52,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 55,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6091,8 +6091,8 @@
    "name": "Siegmund: Wahl und Regierungserklärung",
    "beschreibung": "Regierungserklärung des Ministerpräsidenten Siegmund mit Plänen zu Remigration und Förderung.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 23,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 25,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6100,8 +6100,8 @@
    "name": "Umfragehoch der AfD",
    "beschreibung": "Neue Umfragen sehen die AfD deutlich vor der Union.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6316,8 +6316,8 @@
    "name": "Epstein-Enthüllungen",
    "beschreibung": "Reaktionen auf Berichte zur Epstein-Affäre.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-15T14:09:18+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6766,8 +6766,8 @@
    "name": "Bürgermeisterwahl Neukölln",
    "beschreibung": "Linken-Kandidat Abed scheitert bei der Bürgermeisterwahl.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6811,8 +6811,8 @@
    "name": "CO2-armer Stahl bei Aufträgen",
    "beschreibung": "EU-Parlament verschärft Vorgaben für Stahl bei öffentlichen Aufträgen.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -6874,8 +6874,8 @@
    "name": "Staat und Protest",
    "beschreibung": "Debatte über Protest und Staatsgewalt.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -6883,10 +6883,37 @@
    "name": "Ostdeutschland und Heimat",
    "beschreibung": "Beitrag zur Stimmung im Osten Deutschlands.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T766": {
+   "name": "Sanktionen der Jobcenter nach Reform",
+   "beschreibung": "Jobcenter verhängen nach der Bürgergeld-Reform weniger Sanktionen.",
+   "erstellt": "2026-12-17T07:23:58+00:00",
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T767": {
+   "name": "AfD-Klage zur Kommunalwahl Hannover",
+   "beschreibung": "Die AfD klagt gegen Abläufe bei der Kommunalwahl in der Region Hannover.",
+   "erstellt": "2026-12-17T07:23:58+00:00",
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T768": {
+   "name": "Euro-Kursentwicklung",
+   "beschreibung": "Kursverlust des Euro an den Finanzmärkten.",
+   "erstellt": "2026-12-17T07:23:58+00:00",
+   "zuletzt": "2026-12-17T07:23:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
   }
  }
 }
