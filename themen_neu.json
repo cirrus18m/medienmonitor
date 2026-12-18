@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 873,
+ "naechste_nr": 875,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-18T18:11:46+00:00",
-   "anzahl": 49,
+   "zuletzt": "2026-12-18T22:10:18+00:00",
+   "anzahl": 52,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7850,6 +7850,24 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
+  },
+  "T873": {
+   "name": "Frauenhaus-Finanzierung Sachsen-Anhalt",
+   "beschreibung": "Finanzierung von Frauenhäusern in Sachsen-Anhalt und politischer Streit darüber.",
+   "erstellt": "2026-12-18T22:10:18+00:00",
+   "zuletzt": "2026-12-18T22:10:18+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T874": {
+   "name": "Linken-Reiseangebot für Migrationshintergrund",
+   "beschreibung": "Kritik an einer Berlin-Reise einer Linken-Abgeordneten nur für Menschen mit Migrationshintergrund.",
+   "erstellt": "2026-12-18T22:10:18+00:00",
+   "zuletzt": "2026-12-18T22:10:18+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
