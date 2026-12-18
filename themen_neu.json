@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 836,
+ "naechste_nr": 852,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 184,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 185,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 127,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 129,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 77,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 78,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 124,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 126,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -1150,8 +1150,8 @@
    "name": "Frankreich Rechte und Gewalt",
    "beschreibung": "Französische Politik zwischen Le Pen, Mélenchon und Angriff auf Le-Pen-Jugend.",
    "erstellt": "2026-12-01T02:33:14+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 30,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 31,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -2581,8 +2581,8 @@
    "name": "Terafab und Militarisierung des Orbits",
    "beschreibung": "Waffentests, Rüstungsprojekte und Raumfahrt-Aktivitäten im Orbit und Pentagon-Pläne.",
    "erstellt": "2026-12-06T02:27:03+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 34,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 35,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 60,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 63,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5560,8 +5560,8 @@
    "name": "Widerspruchsregelung Organspende",
    "beschreibung": "Reform der Organspende mit Blick auf Angehörige.",
    "erstellt": "2026-12-14T02:00:09+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -5884,9 +5884,9 @@
    "name": "Anti-AfD-Proteste in Magdeburg",
    "beschreibung": "Debatte über Proteste, Zivilgesellschaft und Kirche nach der Siegmund-Wahl.",
    "erstellt": "2026-12-14T17:41:01+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 31,
-   "zusammengelegt_in": null,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 32,
+   "zusammengelegt_in": "T811",
    "ressort": "politik"
   },
   "T655": {
@@ -5938,8 +5938,8 @@
    "name": "AfD-Regierung und Beamte Sachsen-Anhalt",
    "beschreibung": "Streit um Neutralitätsgebot, Beamte und Kontrolle unter AfD-Regierung.",
    "erstellt": "2026-12-14T17:41:01+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 30,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6091,8 +6091,8 @@
    "name": "Siegmund: Wahl und Regierungserklärung",
    "beschreibung": "Regierungserklärung des Ministerpräsidenten Siegmund mit Plänen zu Remigration und Förderung.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 30,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 36,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6316,8 +6316,8 @@
    "name": "Epstein-Enthüllungen",
    "beschreibung": "Reaktionen auf Berichte zur Epstein-Affäre.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6379,8 +6379,8 @@
    "name": "Drohnen und Seekrieg",
    "beschreibung": "Neue Kriegsführung mit Drohnenschwärmen und Schattenflotte auf See.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6397,8 +6397,8 @@
    "name": "Datenleck und digitaler Staat",
    "beschreibung": "Geleakte Passdaten und Debatte über Sicherheit des digitalen Staats.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6640,8 +6640,8 @@
    "name": "EU-Gebäuderichtlinie",
    "beschreibung": "Brüssel droht Deutschland wegen der Gebäuderichtlinie mit Klage, Sorge um Baukosten.",
    "erstellt": "2026-12-16T18:05:44+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6694,8 +6694,8 @@
    "name": "Berliner Enteignungspläne",
    "beschreibung": "Die Bundesregierung will Berliner Enteignungspläne verhindern.",
    "erstellt": "2026-12-16T18:05:44+00:00",
-   "zuletzt": "2026-12-16T18:05:44+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6829,8 +6829,8 @@
    "name": "KI-Steuer-Vorschlag",
    "beschreibung": "Debatte über Besteuerung von KI-Token zur Sozialstaatsfinanzierung.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-17T00:18:52+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7009,8 +7009,8 @@
    "name": "Deutsche Wirtschaft stagniert",
    "beschreibung": "Konjunkturlage und Wettbewerbsfähigkeit der deutschen Industrie.",
    "erstellt": "2026-12-17T15:11:48+00:00",
-   "zuletzt": "2026-12-17T19:47:36+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7051,11 +7051,11 @@
    "ressort": "politik"
   },
   "T784": {
-   "name": "Digitaler Medien-Staatsvertrag",
+   "name": "Medienregulierung: Streaming und Medienstaatsvertrag",
    "beschreibung": "Landtag stimmt dem neuen Medienstaatsvertrag zu.",
    "erstellt": "2026-12-17T15:11:48+00:00",
-   "zuletzt": "2026-12-17T23:41:21+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-18T05:36:55+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7162,8 +7162,8 @@
    "name": "Studien mit Zufallsdaten",
    "beschreibung": "Hunderte Studien enthalten Messdaten aus dem Zufallsgenerator.",
    "erstellt": "2026-12-17T15:11:48+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -7191,7 +7191,7 @@
    "erstellt": "2026-12-17T19:47:36+00:00",
    "zuletzt": "2026-12-18T05:36:55+00:00",
    "anzahl": 2,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T784",
    "ressort": "kultur"
   },
   "T800": {
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 42,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7468,8 +7468,8 @@
    "name": "Ukraine und EU-Beitritt",
    "beschreibung": "Debatte über einen EU-Beitritt der Ukraine.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7517,6 +7517,150 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
+  },
+  "T836": {
+   "name": "Geheimdienstreform Bundesrat",
+   "beschreibung": "Bundesrat billigt Dobrindts Geheimdienstreform, Kritik an Überwachung und neuem EU-Nachrichtendienst.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T837": {
+   "name": "Vorratsdatenspeicherung beschlossen",
+   "beschreibung": "Union und SPD beschließen die Vorratsdatenspeicherung.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T838": {
+   "name": "EU-Parlament Boykott israelischer Waren",
+   "beschreibung": "Das EU-Parlament stimmt für einen Boykott israelischer Waren.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T839": {
+   "name": "Kerkeling Rede des Jahres",
+   "beschreibung": "Hape Kerkeling wird von der Universität Tübingen für die Rede des Jahres ausgezeichnet.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T840": {
+   "name": "Beiträge Selbstständiger Sozialversicherung",
+   "beschreibung": "Pläne von Ministerin Prien, Selbstständige zur Kasse zu bitten.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T841": {
+   "name": "Geheimnisverrat Deutsch-Iraner Pistorius",
+   "beschreibung": "Pistorius muss zu Staatsgeheimnissen aussagen, die ein Deutsch-Iraner verkauft haben soll.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T842": {
+   "name": "Linke Kandidatur Bundespräsidentin",
+   "beschreibung": "Kritik an der Linken-Kandidatin für das Bundespräsidentenamt.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T843": {
+   "name": "Stromnetz bremst Rechenzentren",
+   "beschreibung": "Das Stromnetz verzögert Rechenzentrumsprojekte in Europa.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T844": {
+   "name": "Videoüberwachung in Schlachthöfen",
+   "beschreibung": "Videoüberwachung in Schlachthöfen wird Pflicht.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T845": {
+   "name": "Tierversuche Zahlen",
+   "beschreibung": "Forscher setzen 1,2 Millionen Tiere für Versuche ein.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T846": {
+   "name": "Rückgang der Kita-Kinder",
+   "beschreibung": "Zahl der Kita-Kinder sinkt deutlich.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T847": {
+   "name": "Shell Klimaurteil Niederlande",
+   "beschreibung": "Shell muss keine CO2-Zwangsquote erfüllen.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T848": {
+   "name": "Brandenburger Rekordhaushalt",
+   "beschreibung": "Kritik am Haushalt Brandenburgs.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T849": {
+   "name": "Identitäre vor Schulen",
+   "beschreibung": "Identitäre verteilen Flugblätter vor Schulen in Österreich.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T850": {
+   "name": "Chinas Mars-Sauerstoffgerät",
+   "beschreibung": "China entwickelt ein Gerät zur Sauerstoffgewinnung auf dem Mars.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T851": {
+   "name": "Gedenken an Hubert Aiwanger",
+   "beschreibung": "Partnerin wünscht Gedenkort für Hubert Aiwanger.",
+   "erstellt": "2026-12-18T12:59:31+00:00",
+   "zuletzt": "2026-12-18T12:59:31+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
   }
  }
 }
