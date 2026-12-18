@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 852,
+ "naechste_nr": 873,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 129,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 131,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 78,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 79,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -3904,8 +3904,8 @@
    "name": "Spritpreisdeckel und 12-Uhr-Regel",
    "beschreibung": "Die Koalition will die 12-Uhr-Regel für Tankstellen zum Jahreswechsel streichen.",
    "erstellt": "2026-12-09T15:03:41+00:00",
-   "zuletzt": "2026-12-18T05:36:55+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 63,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 64,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5938,8 +5938,8 @@
    "name": "AfD-Regierung und Beamte Sachsen-Anhalt",
    "beschreibung": "Streit um Neutralitätsgebot, Beamte und Kontrolle unter AfD-Regierung.",
    "erstellt": "2026-12-14T17:41:01+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6091,8 +6091,8 @@
    "name": "Siegmund: Wahl und Regierungserklärung",
    "beschreibung": "Regierungserklärung des Ministerpräsidenten Siegmund mit Plänen zu Remigration und Förderung.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 36,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 40,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6316,8 +6316,8 @@
    "name": "Epstein-Enthüllungen",
    "beschreibung": "Reaktionen auf Berichte zur Epstein-Affäre.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6583,11 +6583,11 @@
    "ressort": "wirtschaft"
   },
   "T732": {
-   "name": "Festnahme von Syrern in Schweinfurt",
+   "name": "Syrer in Schweinfurt: Steinwürfe und Festnahme",
    "beschreibung": "Sechs Syrer sollen Mädchen betäubt und vergewaltigt haben.",
    "erstellt": "2026-12-16T18:05:44+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -6691,11 +6691,11 @@
    "ressort": "politik"
   },
   "T744": {
-   "name": "Berliner Enteignungspläne",
+   "name": "Vergesellschaftung von Wohnungen in Berlin",
    "beschreibung": "Die Bundesregierung will Berliner Enteignungspläne verhindern.",
    "erstellt": "2026-12-16T18:05:44+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6766,8 +6766,8 @@
    "name": "Bürgermeisterwahl Neukölln",
    "beschreibung": "Linken-Kandidat Abed scheitert bei der Bürgermeisterwahl.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6901,8 +6901,8 @@
    "name": "AfD-Klage zur Kommunalwahl Hannover",
    "beschreibung": "Die AfD klagt gegen Abläufe bei der Kommunalwahl in der Region Hannover.",
    "erstellt": "2026-12-17T07:23:58+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6966,7 +6966,7 @@
    "erstellt": "2026-12-17T15:11:48+00:00",
    "zuletzt": "2026-12-17T15:11:48+00:00",
    "anzahl": 1,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T744",
    "ressort": "politik"
   },
   "T775": {
@@ -7027,8 +7027,8 @@
    "name": "Klimaklage Peruaner gegen RWE",
    "beschreibung": "Peruaner wollen RWE für Gletscherschmelze haftbar machen.",
    "erstellt": "2026-12-17T15:11:48+00:00",
-   "zuletzt": "2026-12-17T15:11:48+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 42,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 49,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7389,7 +7389,7 @@
    "erstellt": "2026-12-18T05:36:55+00:00",
    "zuletzt": "2026-12-18T05:36:55+00:00",
    "anzahl": 1,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T17",
    "ressort": "politik"
   },
   "T822": {
@@ -7540,8 +7540,8 @@
    "name": "EU-Parlament Boykott israelischer Waren",
    "beschreibung": "Das EU-Parlament stimmt für einen Boykott israelischer Waren.",
    "erstellt": "2026-12-18T12:59:31+00:00",
-   "zuletzt": "2026-12-18T12:59:31+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7661,6 +7661,195 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "panorama"
+  },
+  "T852": {
+   "name": "Autokrise: Stellantis und Volvo",
+   "beschreibung": "Produktionsstopps und Verluste bei Autoherstellern wie Stellantis und Volvo.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T853": {
+   "name": "Kürzung des Rentenzuschusses",
+   "beschreibung": "Der Bundesrat lässt die Kürzung des Bundeszuschusses zur Rente passieren.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T854": {
+   "name": "Konsumklima und Kaufkraft",
+   "beschreibung": "Einbruch des Konsumklimas und Warnungen vor sinkendem Wohlstand.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T855": {
+   "name": "Moderna und Arzneimittelkontrolle",
+   "beschreibung": "Vorwürfe zu liegengelassenen Verdachtsmeldungen und Mängeln bei der Arzneimittelaufsicht.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T856": {
+   "name": "Landespflegekammer Rheinland-Pfalz aufgelöst",
+   "beschreibung": "Die Pflegekammer in Rheinland-Pfalz ist zahlungsunfähig und wird aufgelöst.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T857": {
+   "name": "Sicherheitslücke in Siemens-Netzsoftware",
+   "beschreibung": "Kritische Schwachstelle in Siemens-Software für das Stromnetz.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T858": {
+   "name": "Böllerverbot an Silvester",
+   "beschreibung": "Grüne und Linke fordern ein Böllerverbot.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T859": {
+   "name": "Urteil zu Rassismus gegen Weiße",
+   "beschreibung": "Französische Justiz wertet Rassismus gegen Weiße als strafverschärfend.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T860": {
+   "name": "Bahn-Milliardenfinanzierung",
+   "beschreibung": "Kritik an 98 Milliarden Euro für die Bahn.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T861": {
+   "name": "Neue Regierungsflugzeuge",
+   "beschreibung": "Beschaffung neuer Flugzeuge für die Regierung für über eine halbe Milliarde Euro.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T862": {
+   "name": "Morddrohungen gegen AfD-Abgeordnete",
+   "beschreibung": "Morddrohungen gegen Kinder einer AfD-Abgeordneten.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T863": {
+   "name": "BKA und Volksverhetzung",
+   "beschreibung": "Viele Meldungen wegen Volksverhetzung sind strafrechtlich nicht relevant.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T864": {
+   "name": "Bürgermeisterwahl mit BSW-Stimmen",
+   "beschreibung": "Linken-Bürgermeister wird mit BSW-Stimmen durchgesetzt.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": "T752",
+   "ressort": "politik"
+  },
+  "T865": {
+   "name": "Steinwürfe eines Syrers",
+   "beschreibung": "Syrer wirft Steine, Bürger wird angezeigt.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": "T732",
+   "ressort": "panorama"
+  },
+  "T866": {
+   "name": "Verfahren gegen Petr Bystron",
+   "beschreibung": "Kritik an der Justiz im Verfahren gegen Bystron.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T867": {
+   "name": "Alter der Hunderassen",
+   "beschreibung": "Gen-Analyse zeigt höheres Alter der Hunderassen.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T868": {
+   "name": "NIUS-Pressefreiheit im Ausschuss",
+   "beschreibung": "Streit im Ausschuss um Pressefreiheit von NIUS und Wortentzug für AfD-Abgeordneten.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T869": {
+   "name": "Pension grüner Politikerin mit 41",
+   "beschreibung": "Bericht über frühe Pension einer grünen Politikerin.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T870": {
+   "name": "Studie zu Wärmepumpen und E-Autos",
+   "beschreibung": "Studie stellt Wirtschaftlichkeit von Wärmepumpen und E-Autos infrage.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T871": {
+   "name": "Hitze- und Kältetote Europa",
+   "beschreibung": "Debatte über Temperaturtote in Europa.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T872": {
+   "name": "Proteinmangel im Mutterleib",
+   "beschreibung": "Studie zu Folgen von Proteinmangel vor der Geburt.",
+   "erstellt": "2026-12-18T18:11:46+00:00",
+   "zuletzt": "2026-12-18T18:11:46+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
   }
  }
 }
