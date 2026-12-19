@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 920,
+ "naechste_nr": 921,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 82,
+   "zuletzt": "2026-12-19T22:18:01+00:00",
+   "anzahl": 83,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8273,6 +8273,15 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
+  },
+  "T920": {
+   "name": "Bleiberecht für Ausreisepflichtige",
+   "beschreibung": "Die Grünen wollen Ausreisepflichtigen nach drei Jahren einen Weg zum Bleiberecht eröffnen.",
+   "erstellt": "2026-12-19T22:18:01+00:00",
+   "zuletzt": "2026-12-19T22:18:01+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
