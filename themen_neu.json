@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 977,
+ "naechste_nr": 979,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-20T20:10:15+00:00",
-   "anzahl": 33,
+   "zuletzt": "2026-12-20T23:41:08+00:00",
+   "anzahl": 34,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 58,
+   "zuletzt": "2026-12-20T23:41:08+00:00",
+   "anzahl": 59,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8467,8 +8467,8 @@
    "name": "Explosion und russische Spione",
    "beschreibung": "US-Geheimdienst verdächtigt russische Spione im Zusammenhang mit einer Explosion.",
    "erstellt": "2026-12-20T08:22:49+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-20T23:41:08+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8512,8 +8512,8 @@
    "name": "Feministinnen stören Sport1-Doppelpass",
    "beschreibung": "Aktivistinnen stürmen oben ohne die Sport1-Sendung Doppelpass.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-20T23:41:08+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -8521,8 +8521,8 @@
    "name": "CDU Sachsen-Anhalt und Brandmauer",
    "beschreibung": "Die CDU in Sachsen-Anhalt überprüft ihre Abgrenzung zur AfD.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-20T20:10:15+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-20T23:41:08+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8783,6 +8783,24 @@
    "beschreibung": "Die Bundesregierung will Syrern den Schutzstatus entziehen; Damaskus spricht von freiwilliger Rückkehr.",
    "erstellt": "2026-12-20T20:10:15+00:00",
    "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T977": {
+   "name": "Mythische Heldenfiguren im Vergleich",
+   "beschreibung": "Beitrag über Gemeinsamkeiten mythischer Helden wie Ödipus, Artus und Maui.",
+   "erstellt": "2026-12-20T23:41:08+00:00",
+   "zuletzt": "2026-12-20T23:41:08+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T978": {
+   "name": "Nachruf auf Lambsdorff",
+   "beschreibung": "Rückblick auf den liberalen Politiker Lambsdorff und sein politisches Selbstverständnis.",
+   "erstellt": "2026-12-20T23:41:08+00:00",
+   "zuletzt": "2026-12-20T23:41:08+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
