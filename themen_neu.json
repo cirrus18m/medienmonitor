@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 946,
+ "naechste_nr": 966,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -87,8 +87,8 @@
    "name": "Nato, USA und Russland",
    "beschreibung": "Verhandlungen und Erklärungen zur europäischen Sicherheitsordnung.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 95,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 96,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 82,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 86,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 138,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 139,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 136,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 137,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 35,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 36,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-19T14:19:11+00:00",
-   "anzahl": 31,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 32,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6379,8 +6379,8 @@
    "name": "Drohnen und Seekrieg",
    "beschreibung": "Neue Kriegsführung mit Drohnenschwärmen und Schattenflotte auf See.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-19T01:25:04+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 55,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 58,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7684,8 +7684,8 @@
    "name": "Konsumklima und Kaufkraft",
    "beschreibung": "Einbruch des Konsumklimas und Warnungen vor sinkendem Wohlstand.",
    "erstellt": "2026-12-18T18:11:46+00:00",
-   "zuletzt": "2026-12-18T18:11:46+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7864,8 +7864,8 @@
    "name": "Linken-Reiseangebot für Migrationshintergrund",
    "beschreibung": "Kritik an einer Berlin-Reise einer Linken-Abgeordneten nur für Menschen mit Migrationshintergrund.",
    "erstellt": "2026-12-18T22:10:18+00:00",
-   "zuletzt": "2026-12-19T14:19:11+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7963,8 +7963,8 @@
    "name": "Zehn Jahre Breitscheidplatz-Anschlag",
    "beschreibung": "Rückblick und Kritik zum Staatsversagen beim Anschlag auf dem Berliner Breitscheidplatz vor zehn Jahren.",
    "erstellt": "2026-12-19T08:04:44+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -8026,8 +8026,8 @@
    "name": "Saluschny tritt zurück",
    "beschreibung": "Bericht über den Rücktritt Saluschnys für eine politische Rolle.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2026-12-19T14:19:11+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8278,8 +8278,8 @@
    "name": "Bleiberecht für Ausreisepflichtige",
    "beschreibung": "Die Grünen wollen Ausreisepflichtigen nach drei Jahren einen Weg zum Bleiberecht eröffnen.",
    "erstellt": "2026-12-19T22:18:01+00:00",
-   "zuletzt": "2026-12-19T22:18:01+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -8458,8 +8458,8 @@
    "name": "Massenproteste in Frankreich",
    "beschreibung": "Bei Protesten in Frankreich gibt es Ausschreitungen und hunderte Festnahmen.",
    "erstellt": "2026-12-20T08:22:49+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8507,6 +8507,186 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
+  },
+  "T946": {
+   "name": "Feministinnen stören Sport1-Doppelpass",
+   "beschreibung": "Aktivistinnen stürmen oben ohne die Sport1-Sendung Doppelpass.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T947": {
+   "name": "CDU Sachsen-Anhalt und Brandmauer",
+   "beschreibung": "Die CDU in Sachsen-Anhalt überprüft ihre Abgrenzung zur AfD.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T948": {
+   "name": "Rentzing zur Kirchenkritik",
+   "beschreibung": "Ex-Landesbischof Rentzing äußert sich kritisch über den Umgang mit ihm.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T949": {
+   "name": "Machetengewalt in Düsseldorf",
+   "beschreibung": "Nach Gewalt mit Macheten in Düsseldorf gibt es vier Festnahmen.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T950": {
+   "name": "Brandanschlag auf Israelladen",
+   "beschreibung": "Ein Unbekannter wirft einen Brandsatz in einen Laden mit Israelbezug.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T951": {
+   "name": "Angriff auf Berliner Schlüsseldienst",
+   "beschreibung": "Linksextremisten attackieren einen Schlüsseldienst in Berlin.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T952": {
+   "name": "Mord an Jermaine",
+   "beschreibung": "Mutter des ermordeten 14-Jährigen will den Staat verklagen.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T953": {
+   "name": "Globale CO2-Emissionen 2026",
+   "beschreibung": "Bericht zu CO2-Emissionen und neuem Rekord.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T954": {
+   "name": "EU-Datenweitergabe durch Google",
+   "beschreibung": "Debatte über Weitergabe von Suchanfragen an Behörden.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T955": {
+   "name": "Technikbudget Stuttgarter Landtag",
+   "beschreibung": "Kritik an Technikzuschüssen für Landtagsabgeordnete.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T956": {
+   "name": "Klingbeils Sparvorsätze",
+   "beschreibung": "Wirtschaftsrat kritisiert die Haushaltspolitik des Finanzministers.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T957": {
+   "name": "CSU warnt Schwesig",
+   "beschreibung": "CSU-Landesgruppenchef warnt vor Konfrontationskurs.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T958": {
+   "name": "Separatisten-Prozess bis 2028",
+   "beschreibung": "Ein Prozess gegen Separatisten dürfte bis 2028 dauern.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T959": {
+   "name": "Fentanyl in E-Zigaretten Detroit",
+   "beschreibung": "US-Fahnder finden mit Fentanyl versetzte Vapes.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T960": {
+   "name": "Impf-KI und Gates-Vorwürfe",
+   "beschreibung": "Behauptungen zu Impfkontrolle und mRNA-Finanzierung.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T961": {
+   "name": "Streit mit der Bahn",
+   "beschreibung": "Vorwurf der Nötigung durch die Bahn gegenüber Fahrgästen.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T962": {
+   "name": "Lage Israels",
+   "beschreibung": "Kommentar zur Lage Israels.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T963": {
+   "name": "Kritik am neuen Euro",
+   "beschreibung": "Kritik an der Gestaltung des neuen Euro.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T964": {
+   "name": "Ölverbrauch der Windkraft",
+   "beschreibung": "Behauptung zum Ölbedarf von Windkraftanlagen.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T965": {
+   "name": "Grüne und Pazifismus",
+   "beschreibung": "Kommentar zum Wandel der Grünen in der Friedensfrage.",
+   "erstellt": "2026-12-20T15:18:39+00:00",
+   "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
