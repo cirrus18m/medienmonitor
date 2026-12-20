@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 966,
+ "naechste_nr": 977,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 196,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 198,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 85,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 86,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 137,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 139,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 68,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 69,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5020,8 +5020,8 @@
    "name": "Zensur und Medienfreiheit",
    "beschreibung": "EU-Sanktionen, Zensur und Angriffe auf freie Medien.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 32,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 33,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8197,8 +8197,8 @@
    "name": "Streit um Staatsquote und Arbeitskosten",
    "beschreibung": "Arbeitgeber und Gewerkschaften streiten über Abgaben, Arbeitskosten und Standortnachteile.",
    "erstellt": "2026-12-19T19:10:19+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -8521,8 +8521,8 @@
    "name": "CDU Sachsen-Anhalt und Brandmauer",
    "beschreibung": "Die CDU in Sachsen-Anhalt überprüft ihre Abgrenzung zur AfD.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8548,8 +8548,8 @@
    "name": "Brandanschlag auf Israelladen",
    "beschreibung": "Ein Unbekannter wirft einen Brandsatz in einen Laden mit Israelbezug.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -8638,8 +8638,8 @@
    "name": "Impf-KI und Gates-Vorwürfe",
    "beschreibung": "Behauptungen zu Impfkontrolle und mRNA-Finanzierung.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -8684,6 +8684,105 @@
    "beschreibung": "Kommentar zum Wandel der Grünen in der Friedensfrage.",
    "erstellt": "2026-12-20T15:18:39+00:00",
    "zuletzt": "2026-12-20T15:18:39+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T966": {
+   "name": "Europas Beteiligung am Ukraine-Krieg",
+   "beschreibung": "Meinungsbeitrag zur Beteiligung europäischer Staaten am Krieg gegen Russland und zur Medienberichterstattung.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T967": {
+   "name": "Christen und gesellschaftliche Debatte",
+   "beschreibung": "Meinungsbeitrag zur Rolle der Christen in aktuellen Debatten.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T968": {
+   "name": "Frankreichs Staatsverschuldung und EZB",
+   "beschreibung": "Frankreichs wachsender Schuldenberg setzt die Europäische Zentralbank unter Druck.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T969": {
+   "name": "Migrationsansturm auf Ceuta",
+   "beschreibung": "Vox will wegen des Massenübertritts nach Ceuta gegen zwei Minister ermitteln lassen.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T970": {
+   "name": "EU-Voucher für griechische Roma",
+   "beschreibung": "Bericht über EU-Gutscheine und Weihnachtsgeld für Roma in Griechenland.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T971": {
+   "name": "Essay zur Poesie der Katastrophe",
+   "beschreibung": "Kulturbeitrag über Katastrophen und Poesie.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T972": {
+   "name": "Nibelungensage und rechte Deutung",
+   "beschreibung": "Kulturbeitrag zur politischen Deutung der Nibelungensage.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T973": {
+   "name": "Belgiens föderale Krise",
+   "beschreibung": "Beitrag über die Spannungen in Belgiens föderaler Struktur.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T974": {
+   "name": "Cato, Umsturz und Kirche",
+   "beschreibung": "Beitrag zu Umsturz, Vergebung und Kirche.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T975": {
+   "name": "Konservative Regierung in Schweden",
+   "beschreibung": "Bilanz von vier Jahren konservativer Regierung mit rechter Unterstützung in Schweden.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T976": {
+   "name": "Schutzstatus für Syrer",
+   "beschreibung": "Die Bundesregierung will Syrern den Schutzstatus entziehen; Damaskus spricht von freiwilliger Rückkehr.",
+   "erstellt": "2026-12-20T20:10:15+00:00",
+   "zuletzt": "2026-12-20T20:10:15+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
