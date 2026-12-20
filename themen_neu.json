@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 939,
+ "naechste_nr": 946,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 137,
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 138,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 133,
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 136,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 33,
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 35,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6091,8 +6091,8 @@
    "name": "Siegmund: Wahl und Regierungserklärung",
    "beschreibung": "Regierungserklärung des Ministerpräsidenten Siegmund mit Plänen zu Remigration und Förderung.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 53,
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 55,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 54,
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 55,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8444,6 +8444,69 @@
    "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T939": {
+   "name": "AfD-Umfragewerte bei 29 Prozent",
+   "beschreibung": "Die AfD bleibt trotz Verbotsdebatte in Umfragen stabil.",
+   "erstellt": "2026-12-20T08:22:49+00:00",
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T940": {
+   "name": "Massenproteste in Frankreich",
+   "beschreibung": "Bei Protesten in Frankreich gibt es Ausschreitungen und hunderte Festnahmen.",
+   "erstellt": "2026-12-20T08:22:49+00:00",
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T941": {
+   "name": "Explosion und russische Spione",
+   "beschreibung": "US-Geheimdienst verdächtigt russische Spione im Zusammenhang mit einer Explosion.",
+   "erstellt": "2026-12-20T08:22:49+00:00",
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T942": {
+   "name": "Fall Georgescu Rumänien",
+   "beschreibung": "Der rumänische Präsident und der Umgang mit dem Fall Georgescu.",
+   "erstellt": "2026-12-20T08:22:49+00:00",
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T943": {
+   "name": "Einbruch Chinas Smartphone-Markt",
+   "beschreibung": "Teure Speicherchips lassen den chinesischen Smartphone-Markt einbrechen.",
+   "erstellt": "2026-12-20T08:22:49+00:00",
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T944": {
+   "name": "Frederiksen warnt vor Islamismus",
+   "beschreibung": "Dänemarks Regierungschefin warnt intern vor einem islamistischen Glaubenskrieg in Europa.",
+   "erstellt": "2026-12-20T08:22:49+00:00",
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T945": {
+   "name": "Bauernsterben in Deutschland",
+   "beschreibung": "Immer mehr landwirtschaftliche Betriebe geben auf.",
+   "erstellt": "2026-12-20T08:22:49+00:00",
+   "zuletzt": "2026-12-20T08:22:49+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
   }
  }
 }
