@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1005,
+ "naechste_nr": 1041,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 201,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 204,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 142,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 144,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 88,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 90,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 73,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 75,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 35,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 37,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6091,8 +6091,8 @@
    "name": "Siegmund: Wahl und Regierungserklärung",
    "beschreibung": "Regierungserklärung des Ministerpräsidenten Siegmund mit Plänen zu Remigration und Förderung.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 59,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 61,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6748,8 +6748,8 @@
    "name": "Tod von Jens Berger",
    "beschreibung": "Nachrufe auf den verstorbenen Autor Jens Berger.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 67,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 71,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7684,8 +7684,8 @@
    "name": "Konsumklima und Kaufkraft",
    "beschreibung": "Einbruch des Konsumklimas und Warnungen vor sinkendem Wohlstand.",
    "erstellt": "2026-12-18T18:11:46+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7864,8 +7864,8 @@
    "name": "Linken-Reiseangebot für Migrationshintergrund",
    "beschreibung": "Kritik an einer Berlin-Reise einer Linken-Abgeordneten nur für Menschen mit Migrationshintergrund.",
    "erstellt": "2026-12-18T22:10:18+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7891,8 +7891,8 @@
    "name": "Hypergamie im Punjab",
    "beschreibung": "Heiratsregel im Punjab und ihre tödlichen Folgen für Mädchen.",
    "erstellt": "2026-12-19T01:25:04+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -8080,8 +8080,8 @@
    "name": "Festnahme Weihnachtsmarkt Berlin Islamist",
    "beschreibung": "Festnahme eines Islamisten trotz Verbots auf dem Berliner Weihnachtsmarkt.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -8125,8 +8125,8 @@
    "name": "Böhmermann und Schönbohm",
    "beschreibung": "Streit um Böhmermanns Darstellung zu Schönbohm trotz Gerichtsrüge.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -8206,8 +8206,8 @@
    "name": "Krise des deutschen Luftverkehrs",
    "beschreibung": "Eurowings-Chef fordert staatliche Entlastung für den Luftverkehr.",
    "erstellt": "2026-12-19T19:10:19+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -8233,8 +8233,8 @@
    "name": "Republikanischer Widerstand gegen Trump",
    "beschreibung": "Abgeordnete der eigenen Partei stellen sich gegen Präsident Trump.",
    "erstellt": "2026-12-19T19:10:19+00:00",
-   "zuletzt": "2026-12-19T19:10:19+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8440,8 +8440,8 @@
    "name": "Streit um AfD-Sprache und NS-Vergleiche",
    "beschreibung": "Debatte über NS-Begriffe und Spiegel-Berichterstattung zur AfD.",
    "erstellt": "2026-12-20T01:59:35+00:00",
-   "zuletzt": "2026-12-20T01:59:35+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8449,8 +8449,8 @@
    "name": "AfD-Umfragewerte bei 29 Prozent",
    "beschreibung": "Die AfD bleibt trotz Verbotsdebatte in Umfragen stabil.",
    "erstellt": "2026-12-20T08:22:49+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8494,8 +8494,8 @@
    "name": "Frederiksen warnt vor Islamismus",
    "beschreibung": "Dänemarks Regierungschefin warnt intern vor einem islamistischen Glaubenskrieg in Europa.",
    "erstellt": "2026-12-20T08:22:49+00:00",
-   "zuletzt": "2026-12-20T08:22:49+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8539,8 +8539,8 @@
    "name": "Machetengewalt in Düsseldorf",
    "beschreibung": "Nach Gewalt mit Macheten in Düsseldorf gibt es vier Festnahmen.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -8557,8 +8557,8 @@
    "name": "Angriff auf Berliner Schlüsseldienst",
    "beschreibung": "Linksextremisten attackieren einen Schlüsseldienst in Berlin.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-20T15:18:39+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -8692,8 +8692,8 @@
    "name": "Europas Beteiligung am Ukraine-Krieg",
    "beschreibung": "Meinungsbeitrag zur Beteiligung europäischer Staaten am Krieg gegen Russland und zur Medienberichterstattung.",
    "erstellt": "2026-12-20T20:10:15+00:00",
-   "zuletzt": "2026-12-20T20:10:15+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8719,8 +8719,8 @@
    "name": "Migrationsansturm auf Ceuta",
    "beschreibung": "Vox will wegen des Massenübertritts nach Ceuta gegen zwei Minister ermitteln lassen.",
    "erstellt": "2026-12-20T20:10:15+00:00",
-   "zuletzt": "2026-12-20T20:10:15+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8755,8 +8755,8 @@
    "name": "Belgiens föderale Krise",
    "beschreibung": "Beitrag über die Spannungen in Belgiens föderaler Struktur.",
    "erstellt": "2026-12-20T20:10:15+00:00",
-   "zuletzt": "2026-12-20T20:10:15+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8872,8 +8872,8 @@
    "name": "Tankerkrieg und Hormus",
    "beschreibung": "Angriffe, Tankeraufbringungen und Ölpreis rund um Hormus.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9038,6 +9038,330 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T1005": {
+   "name": "G20-Gipfel Ergebnisse",
+   "beschreibung": "Bewertung und Berichterstattung zum G20-Gipfel.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1006": {
+   "name": "Steigende Pflegeheim-Eigenanteile",
+   "beschreibung": "Eigenanteile für Pflegeheimplätze steigen weiter deutlich.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1007": {
+   "name": "AfD im MDR-Rundfunkrat",
+   "beschreibung": "Die AfD-geführte Landesregierung entsendet einen Vertreter in den MDR-Rundfunkrat.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1008": {
+   "name": "US-Kurs gegenüber Kuba",
+   "beschreibung": "Einschätzungen zu möglicher US-Militäraktion und Regimewechsel in Kuba.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1009": {
+   "name": "Büttner und Geheimdienst-Gremium",
+   "beschreibung": "Sachsen-Anhalts Innenminister zieht sich aus einem Kontrollgremium zurück.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1010": {
+   "name": "Tod von Frankie Valli",
+   "beschreibung": "Der Sänger Frankie Valli ist gestorben.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1011": {
+   "name": "Angriff an Grundschule Mühlhausen",
+   "beschreibung": "Ein 17-Jähriger greift an einer Grundschule Menschen an.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1012": {
+   "name": "Rücktritt Hamburger CDU-Politiker",
+   "beschreibung": "Ein CDU-Politiker tritt nach Verurteilung wegen Aufklebern zurück.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1013": {
+   "name": "Bedrohung von AfD-Politikern",
+   "beschreibung": "Morddrohungen und Belastungen für AfD-Politiker und ihre Familien.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1014": {
+   "name": "Anstieg der Suizidzahlen",
+   "beschreibung": "Die Zahl der Suizide in Deutschland steigt.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1015": {
+   "name": "US-Importverbot chinesischer Autos",
+   "beschreibung": "Der US-Kongress beschließt ein Importverbot für chinesische Autos.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1016": {
+   "name": "Wanderwitz und NGO-Förderung",
+   "beschreibung": "Wanderwitz verteilt Fördermittel an NGOs in Sachsen-Anhalt.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1017": {
+   "name": "Heimlicher Film einer Sterilisation",
+   "beschreibung": "Eine Journalistin filmt heimlich die Sterilisation einer Influencerin.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1018": {
+   "name": "Brand chinesischer E-Autos Spanien",
+   "beschreibung": "Hunderte chinesische Elektroautos brennen in einem spanischen Hafen.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1019": {
+   "name": "Neues Coronavirus in China",
+   "beschreibung": "Die WHO meldet einen Todesfall durch ein weiteres Coronavirus.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1020": {
+   "name": "Entführung Vierjähriger Sachsen",
+   "beschreibung": "Zwei Festnahmen nach mutmaßlicher Entführung eines Vierjährigen.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1021": {
+   "name": "Überstunden der Bundespolizei",
+   "beschreibung": "Der Überstundenberg der Bundespolizei ist groß.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1022": {
+   "name": "Streit um Harald Lesch",
+   "beschreibung": "Kritik an Äußerungen Harald Leschs zu Strompreisen.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1023": {
+   "name": "Verbrenner-Aus der EU",
+   "beschreibung": "Debatte über das EU-Verbrenner-Aus und die Autoindustrie.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1024": {
+   "name": "Wasserstoff-Heizen in London",
+   "beschreibung": "London gibt Pläne für Wasserstoffheizungen auf.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1025": {
+   "name": "Militär-Schengen",
+   "beschreibung": "Vorrang für Militärtransporte in und außerhalb der EU.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1026": {
+   "name": "Migrantengeld Wien",
+   "beschreibung": "Wiener Mindestsicherung steigt stärker als Pensionen.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1027": {
+   "name": "Digitale ID und Bankkunden",
+   "beschreibung": "Berlin plant digitale Identifizierung im Bankwesen.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1028": {
+   "name": "Niederlande und Gold-Eigentümer",
+   "beschreibung": "Den Haag erhöht Druck auf Gold- und Bitcoin-Besitzer.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1029": {
+   "name": "Börsen und Notenbanken",
+   "beschreibung": "Börsenentwicklung, Zinserhöhungen und Liquiditätsausblick.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1030": {
+   "name": "KI-Investitionen auf Kredit",
+   "beschreibung": "Risiken schuldenfinanzierter KI-Investitionen.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1031": {
+   "name": "Telekom KI-Rechenzentrum",
+   "beschreibung": "Telekom plant ein neues KI-Rechenzentrum.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1032": {
+   "name": "Kirchliche Entwicklungshilfe Kontrolle",
+   "beschreibung": "Bund kontrolliert Milliardenförderung kirchlicher Entwicklungshilfe kaum.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1033": {
+   "name": "Indonesiens Außenpolitik",
+   "beschreibung": "Indonesien setzt auf Waffen aus China und Partnerschaft mit Moskau.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1034": {
+   "name": "MDR-Bericht Soldaten im Kindergarten",
+   "beschreibung": "Leserreaktionen auf MDR-Bericht zu Soldaten im Kindergarten.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1035": {
+   "name": "Bevölkerungsrückgang USA",
+   "beschreibung": "Demografischer Wandel in den USA.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1036": {
+   "name": "Glaube an Weltregierung Österreich",
+   "beschreibung": "Umfrage zu Verschwörungsglauben in Österreich.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1037": {
+   "name": "KFC und islamische Speisevorschriften",
+   "beschreibung": "Behauptung zu KFC-Sortiment nach islamischen Vorschriften.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1038": {
+   "name": "Kritik an DIHK",
+   "beschreibung": "Debatte über die Interessenvertretung der DIHK.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1039": {
+   "name": "Debatte linker Antisemitismus",
+   "beschreibung": "Kommentar zum Vorwurf des linken Antisemitismus.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1040": {
+   "name": "Kritik an NGOs",
+   "beschreibung": "Meinungsbeitrag gegen NGO-Finanzierung.",
+   "erstellt": "2026-12-21T15:45:41+00:00",
+   "zuletzt": "2026-12-21T15:45:41+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
