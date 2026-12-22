@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1080,
+ "naechste_nr": 1103,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 208,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 211,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -96,8 +96,8 @@
    "name": "Bundeswehr und Aufrüstung",
    "beschreibung": "Rüstungsvorhaben und militärische Neuausrichtung Deutschlands.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 87,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 89,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 144,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 145,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 143,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 144,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 37,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 39,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 37,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 38,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 75,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 82,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7684,8 +7684,8 @@
    "name": "Konsumklima und Kaufkraft",
    "beschreibung": "Einbruch des Konsumklimas und Warnungen vor sinkendem Wohlstand.",
    "erstellt": "2026-12-18T18:11:46+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -8314,8 +8314,8 @@
    "name": "Bundesnetzagentur Stromausfall-Prognose",
    "beschreibung": "Bericht warnt vor möglichen Stromausfällen ab 2032.",
    "erstellt": "2026-12-20T01:59:35+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -8449,8 +8449,8 @@
    "name": "AfD-Umfragewerte bei 29 Prozent",
    "beschreibung": "Die AfD bleibt trotz Verbotsdebatte in Umfragen stabil.",
    "erstellt": "2026-12-20T08:22:49+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8521,8 +8521,8 @@
    "name": "CDU Sachsen-Anhalt und Brandmauer",
    "beschreibung": "Die CDU in Sachsen-Anhalt überprüft ihre Abgrenzung zur AfD.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-21T23:06:28+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8782,8 +8782,8 @@
    "name": "Schutzstatus für Syrer",
    "beschreibung": "Die Bundesregierung will Syrern den Schutzstatus entziehen; Damaskus spricht von freiwilliger Rückkehr.",
    "erstellt": "2026-12-20T20:10:15+00:00",
-   "zuletzt": "2026-12-20T20:10:15+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8953,8 +8953,8 @@
    "name": "Kapital und Demokratie",
    "beschreibung": "Essays zu Kapital, Macht und Technologie.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9070,8 +9070,8 @@
    "name": "US-Kurs gegenüber Kuba",
    "beschreibung": "Einschätzungen zu möglicher US-Militäraktion und Regimewechsel in Kuba.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9187,8 +9187,8 @@
    "name": "Überstunden der Bundespolizei",
    "beschreibung": "Der Überstundenberg der Bundespolizei ist groß.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9259,8 +9259,8 @@
    "name": "Börsen und Notenbanken",
    "beschreibung": "Börsenentwicklung, Zinserhöhungen und Liquiditätsausblick.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -9403,8 +9403,8 @@
    "name": "Stromnetze und Windkraftausbau",
    "beschreibung": "Debatte über den Zustand der Stromnetze und den Ausbau der Windenergie.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-21T23:06:28+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -9421,8 +9421,8 @@
    "name": "Christenverfolgung und Kirchen",
    "beschreibung": "Beiträge zur Lage verfolgter Christen und zum Umgang der Kirchen damit.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-21T23:06:28+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9430,8 +9430,8 @@
    "name": "Sternsinger und Staatskanzlei Sachsen-Anhalt",
    "beschreibung": "Die Sternsinger verzichten auf den Besuch bei Ministerpräsident Siegmund.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-21T23:06:28+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9439,8 +9439,8 @@
    "name": "AfD und mögliche Neuwahlen",
    "beschreibung": "Die AfD bereitet sich laut Berichten auf eine vorgezogene Bundestagswahl vor.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-21T23:06:28+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9700,8 +9700,8 @@
    "name": "Debatte über Remigration",
    "beschreibung": "Äußerungen und Diskussionen zur Forderung nach Remigration.",
    "erstellt": "2026-12-22T03:58:21+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9713,6 +9713,213 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T1080": {
+   "name": "Aktivist konfrontiert Ex-Mossad-Chef",
+   "beschreibung": "Ein jüdischer Aktivist konfrontiert im Bundestag den früheren Mossad-Chef.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1081": {
+   "name": "Antikriegsfilm und zurückhaltende Kinos",
+   "beschreibung": "Kritik am Umgang der Kinos mit einem Film gegen den Krieg.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1082": {
+   "name": "Steuern und Abgaben 2027",
+   "beschreibung": "Debatte über den Steuerkurs der Regierung und die Belastung durch Steuern und Beiträge ab 2027.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1083": {
+   "name": "Exportkontrollen für KI-Chips",
+   "beschreibung": "Frage, wer über den Zugang zu KI-Chips und -Technologie entscheidet.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1084": {
+   "name": "Verhältnis der AfD zu China",
+   "beschreibung": "Beitrag zu den Beziehungen und Positionen der AfD gegenüber China.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1085": {
+   "name": "Katholische Kirche und das Böse",
+   "beschreibung": "Beitrag zum Vorgehen der katholischen Kirche gegen das Böse.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1086": {
+   "name": "Empfehlung zur Bargeld-Reserve",
+   "beschreibung": "Die Zentralbank rät Bürgern, Bargeld für Notfälle zu Hause zu halten.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1087": {
+   "name": "Trumps Druck bei Europas Abschiebungen",
+   "beschreibung": "US-Präsident Trump verlangt Auskunft, warum Europa abgelehnte Asylbewerber nicht abschiebt.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1088": {
+   "name": "Guérots Kandidatur für das BSW",
+   "beschreibung": "Ulrike Guérot will für das BSW in den nordrhein-westfälischen Landtag.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1089": {
+   "name": "Mehrheit für Ilse Aigner",
+   "beschreibung": "Die Mehrheit für Ilse Aigner steht in Frage.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1090": {
+   "name": "Gefälschte Kunstwerke in Belgien",
+   "beschreibung": "Die belgische Justiz beschlagnahmt Tausende gefälschte Werke.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1091": {
+   "name": "Preisanstieg bei Elektronikgeräten",
+   "beschreibung": "Smartphones und Laptops werden 2027 voraussichtlich deutlich teurer.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1092": {
+   "name": "Mieten für Singles in Großstädten",
+   "beschreibung": "Wohnungen in Großstädten sind für Alleinlebende kaum noch bezahlbar.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1093": {
+   "name": "Sprach-Leitfaden zum Weihnachtsessen",
+   "beschreibung": "Die Bundesregierung gibt einen Leitfaden für Gespräche beim Weihnachtsessen heraus.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1094": {
+   "name": "Vereitelter Anschlag in Freiburg",
+   "beschreibung": "Mutmaßlich russische Agenten wurden vor einem Anschlag in Freiburg festgenommen.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1095": {
+   "name": "Anwaltskosten im Wirtschaftsministerium",
+   "beschreibung": "Das Ministerium von Katherina Reiche zahlt Millionenbeträge an Anwaltskanzleien.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1096": {
+   "name": "Übergriffe in Bahnen und Bahnhöfen",
+   "beschreibung": "Meldungen über Angriffe und Übergriffe in S-Bahnen und an Bahnhöfen mit Festnahmen.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1097": {
+   "name": "Messerangriff in Gießen",
+   "beschreibung": "Ein 19-Jähriger wird bei einem Messerangriff in Gießen lebensgefährlich verletzt.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1098": {
+   "name": "Angriff auf Influencer bei AfD-Demo",
+   "beschreibung": "Der Influencer Marcant wird bei einer AfD-Demonstration angegriffen und erhebt Vorwürfe.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1099": {
+   "name": "Theater Eisleben gegen AfD-Regierung",
+   "beschreibung": "Das Theater Eisleben ändert sein Programm als Zeichen gegen die AfD-Landesregierung.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1100": {
+   "name": "Weihnachtsgeschäft im Gastgewerbe",
+   "beschreibung": "Fast jeder zweite Gastgewerbebetrieb meldet ein schlechteres Weihnachtsgeschäft.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1101": {
+   "name": "Historische Haft eines Geheimdienstchefs",
+   "beschreibung": "Rückblick auf die Inhaftierung eines Agentenchefs vor 70 Jahren.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1102": {
+   "name": "Vandalismus an Marienstatuen in Belgien",
+   "beschreibung": "Unbekannte köpfen kurz vor Weihnachten Marienstatuen in Belgien.",
+   "erstellt": "2026-12-22T11:45:58+00:00",
+   "zuletzt": "2026-12-22T11:45:58+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
   }
  }
 }
