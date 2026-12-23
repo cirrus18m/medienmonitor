@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1127,
+ "naechste_nr": 1154,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 213,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 214,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 146,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 148,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 90,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 91,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-22T11:45:58+00:00",
-   "anzahl": 144,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 145,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-22T11:45:58+00:00",
-   "anzahl": 39,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 40,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 80,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 81,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5560,8 +5560,8 @@
    "name": "Widerspruchsregelung Organspende",
    "beschreibung": "Reform der Organspende mit Blick auf Angehörige.",
    "erstellt": "2026-12-14T02:00:09+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 14,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -6316,8 +6316,8 @@
    "name": "Epstein-Enthüllungen",
    "beschreibung": "Reaktionen auf Berichte zur Epstein-Affäre.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6379,8 +6379,8 @@
    "name": "Drohnen und Seekrieg",
    "beschreibung": "Neue Kriegsführung mit Drohnenschwärmen und Schattenflotte auf See.",
    "erstellt": "2026-12-16T07:02:02+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6829,8 +6829,8 @@
    "name": "KI-Steuer-Vorschlag",
    "beschreibung": "Debatte über Besteuerung von KI-Token zur Sozialstaatsfinanzierung.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-21T05:53:06+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 85,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 86,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-22T11:45:58+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7891,8 +7891,8 @@
    "name": "Hypergamie im Punjab",
    "beschreibung": "Heiratsregel im Punjab und ihre tödlichen Folgen für Mädchen.",
    "erstellt": "2026-12-19T01:25:04+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -8026,8 +8026,8 @@
    "name": "Saluschny tritt zurück",
    "beschreibung": "Bericht über den Rücktritt Saluschnys für eine politische Rolle.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8314,8 +8314,8 @@
    "name": "Bundesnetzagentur Stromausfall-Prognose",
    "beschreibung": "Bericht warnt vor möglichen Stromausfällen ab 2032.",
    "erstellt": "2026-12-20T01:59:35+00:00",
-   "zuletzt": "2026-12-22T11:45:58+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -8440,8 +8440,8 @@
    "name": "Streit um AfD-Sprache und NS-Vergleiche",
    "beschreibung": "Debatte über NS-Begriffe und Spiegel-Berichterstattung zur AfD.",
    "erstellt": "2026-12-20T01:59:35+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8656,8 +8656,8 @@
    "name": "Lage Israels",
    "beschreibung": "Kommentar zur Lage Israels.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8692,8 +8692,8 @@
    "name": "Europas Beteiligung am Ukraine-Krieg",
    "beschreibung": "Meinungsbeitrag zur Beteiligung europäischer Staaten am Krieg gegen Russland und zur Medienberichterstattung.",
    "erstellt": "2026-12-20T20:10:15+00:00",
-   "zuletzt": "2026-12-21T15:45:41+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -8890,8 +8890,8 @@
    "name": "Explosion in Sprengstofffabrik Serbien",
    "beschreibung": "Schwere Explosionen in einer Fabrik bei Belgrad.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -9367,8 +9367,8 @@
    "name": "Aktivitäten europäischer Geheimdienste",
    "beschreibung": "Bericht über ein mögliches verdecktes Vorgehen von Geheimdiensten in der EU.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9394,8 +9394,8 @@
    "name": "Debatte über Rentenfinanzierung",
    "beschreibung": "Diskussion über die Tragfähigkeit der gesetzlichen Rentenkasse.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-21T23:06:28+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -9459,7 +9459,7 @@
    "erstellt": "2026-12-21T23:06:28+00:00",
    "zuletzt": "2026-12-22T19:27:39+00:00",
    "anzahl": 2,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T1106",
    "ressort": "politik"
   },
   "T1052": {
@@ -9628,8 +9628,8 @@
    "name": "Elternbrief zum Wahlergebnis Sachsen-Anhalt",
    "beschreibung": "Eine Schulleiterin kritisiert das Wahlergebnis in einem offiziellen Elternbrief.",
    "erstellt": "2026-12-22T03:58:21+00:00",
-   "zuletzt": "2026-12-22T03:58:21+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9953,7 +9953,7 @@
    "beschreibung": "Debatte über die Verfassungsmäßigkeit der Geheimdienstreform.",
    "erstellt": "2026-12-22T19:27:39+00:00",
    "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 1,
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10136,6 +10136,249 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T1127": {
+   "name": "Vorwürfe gegen Bahnpersonal",
+   "beschreibung": "Bericht über eine als Nötigung empfundene Aufforderung zum Aussteigen bei der Bahn.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1128": {
+   "name": "Neulektüre marxistischer Theorie",
+   "beschreibung": "Beitrag über Ingar Soltys mehrbändiges Theorieprojekt.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1129": {
+   "name": "Ähnlichkeiten mythischer Heldenfiguren",
+   "beschreibung": "Beitrag darüber, warum Heldenmythen verschiedener Kulturen einander ähneln.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1130": {
+   "name": "Analoge Langzeitarchivierung von Daten",
+   "beschreibung": "Analoge Datenspeicherung als Schutz vor Hackerangriffen.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1131": {
+   "name": "Globale CO2-Emissionen 2026",
+   "beschreibung": "Entwicklung der fossilen Emissionen und neuer globaler Höchststand.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1132": {
+   "name": "Porträt des Investors Warren Buffett",
+   "beschreibung": "Beitrag über Warren Buffett und seine Haltung zu Geld.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1133": {
+   "name": "Tierleid in der Putenmast",
+   "beschreibung": "Bericht über die Haltungsbedingungen von Puten in deutschen Mastställen.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1134": {
+   "name": "Einbruch des chinesischen Smartphone-Markts",
+   "beschreibung": "Teure Speicherchips belasten den Smartphone-Absatz in China.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1135": {
+   "name": "Lebensbausteine auf dem Mond Titan",
+   "beschreibung": "Forschung zu möglichen Entstehungswegen von Lebensbausteinen auf Titan.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1136": {
+   "name": "Konjunkturflaute und Staatsdefizit",
+   "beschreibung": "Die deutsche Wirtschaft kommt trotz hoher Defizite nicht in Schwung.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1137": {
+   "name": "Wehrdienst und Kriegsdienstverweigerung",
+   "beschreibung": "Debatte über Wehrpflicht und die Zahl der Verweigerungsanträge.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1138": {
+   "name": "Abkommen zwischen Trump und Xi",
+   "beschreibung": "Die USA und China vereinbaren eine Chip-Kooperation und eine längere Zollpause.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1139": {
+   "name": "Jakartas Schutzmauer gegen das Versinken",
+   "beschreibung": "Milliardenprojekt zum Schutz Jakartas vor dem Meer.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1140": {
+   "name": "Stellenwert der Generation Z",
+   "beschreibung": "Beitrag über die gesunkene Nachfrage nach jungen Menschen.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1141": {
+   "name": "KI-Entwicklung alkoholfreier Getränke",
+   "beschreibung": "Künstliche Intelligenz soll den Geschmack alkoholfreier Drinks verbessern.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1142": {
+   "name": "Rekord in der Kernfusionsforschung",
+   "beschreibung": "Einordnung eines neuen Laufzeitrekords bei der Kernfusion.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1143": {
+   "name": "Gefahren durch Masern",
+   "beschreibung": "Bericht über die unterschätzte Gefährlichkeit der Masern.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1144": {
+   "name": "Neuer Dortmunder Tatort",
+   "beschreibung": "Besprechung einer Tatort-Folge aus Dortmund.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1145": {
+   "name": "Suche nach Alexanders Grab",
+   "beschreibung": "Archäologen diskutieren einen möglichen Fund des Grabs Alexanders.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1146": {
+   "name": "Abfangquoten westlicher Raketenabwehr",
+   "beschreibung": "Beitrag zur Wirksamkeit der Systeme THAAD und Patriot.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1147": {
+   "name": "Elizabeth Holmes blickt zurück",
+   "beschreibung": "Die frühere Theranos-Chefin äußert sich rückblickend.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1148": {
+   "name": "Wandel der Grünen beim Pazifismus",
+   "beschreibung": "Meinungsbeitrag zur veränderten Haltung der Grünen zu Militär und Krieg.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1149": {
+   "name": "Rumänien und der Fall Georgescu",
+   "beschreibung": "Äußerungen des rumänischen Präsidenten zum Fall Georgescu.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1150": {
+   "name": "NATO-Aufruf zur Kriegsvorbereitung der Unternehmen",
+   "beschreibung": "Die NATO fordert große Unternehmen auf, sich auf einen Krieg vorzubereiten.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1151": {
+   "name": "Debatte über Remonstrationspflicht für Beamte",
+   "beschreibung": "Die Linke will nach der Wahl in Sachsen-Anhalt das Beamtenrecht ändern.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1152": {
+   "name": "Kritik an Rot-Grün-Rot in Berlin",
+   "beschreibung": "Danyal Bayaz kritisiert das Bündnis aus SPD, Grünen und Linken in Berlin.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1153": {
+   "name": "Liefers zur Empörungskultur",
+   "beschreibung": "Der Schauspieler Liefers kritisiert Amann und die Empörungskultur.",
+   "erstellt": "2026-12-23T00:33:55+00:00",
+   "zuletzt": "2026-12-23T00:33:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
   }
  }
 }
