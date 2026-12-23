@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1154,
+ "naechste_nr": 1168,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-23T00:33:55+00:00",
-   "anzahl": 214,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 216,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-23T00:33:55+00:00",
-   "anzahl": 145,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 146,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-22T11:45:58+00:00",
-   "anzahl": 38,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 39,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-23T00:33:55+00:00",
-   "anzahl": 86,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 88,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-23T00:33:55+00:00",
-   "anzahl": 13,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9259,8 +9259,8 @@
    "name": "Börsen und Notenbanken",
    "beschreibung": "Börsenentwicklung, Zinserhöhungen und Liquiditätsausblick.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-22T11:45:58+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -9412,8 +9412,8 @@
    "name": "Debatte über Einfluss des Islams",
    "beschreibung": "Meinungsbeiträge zur Rolle des Islams in westlichen Gesellschaften.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9448,8 +9448,8 @@
    "name": "Debatte über die Arbeitsagentur",
    "beschreibung": "Diskussion über Kosten und Vermittlungserfolg der Bundesagentur für Arbeit.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-21T23:06:28+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -9790,8 +9790,8 @@
    "name": "Guérots Kandidatur für das BSW",
    "beschreibung": "Ulrike Guérot will für das BSW in den nordrhein-westfälischen Landtag.",
    "erstellt": "2026-12-22T11:45:58+00:00",
-   "zuletzt": "2026-12-22T11:45:58+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9835,8 +9835,8 @@
    "name": "Sprach-Leitfaden zum Weihnachtsessen",
    "beschreibung": "Die Bundesregierung gibt einen Leitfaden für Gespräche beim Weihnachtsessen heraus.",
    "erstellt": "2026-12-22T11:45:58+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10060,8 +10060,8 @@
    "name": "Datenlöschung im Sozialministerium Sachsen-Anhalt",
    "beschreibung": "Verdacht der Sabotage gegen die Regierung Siegmund durch gelöschte Daten.",
    "erstellt": "2026-12-22T19:27:39+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10357,8 +10357,8 @@
    "name": "Debatte über Remonstrationspflicht für Beamte",
    "beschreibung": "Die Linke will nach der Wahl in Sachsen-Anhalt das Beamtenrecht ändern.",
    "erstellt": "2026-12-23T00:33:55+00:00",
-   "zuletzt": "2026-12-23T00:33:55+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10379,6 +10379,132 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "kultur"
+  },
+  "T1154": {
+   "name": "Reform für autonomes Fahren",
+   "beschreibung": "Autonome Busse und Lkw sollen durch eine Reform des Verkehrsministeriums schneller auf die Straße kommen.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1155": {
+   "name": "Risiken ärztlicher Behandlungen",
+   "beschreibung": "Debatte darüber, ob ärztliche Behandlungen eine häufige Todesursache sind.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1156": {
+   "name": "Spekulationen um Kanzlerschaft Schwesigs",
+   "beschreibung": "Beitrag über eine mögliche Kanzlerschaft Schwesigs in einer linken Regierung.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1157": {
+   "name": "Tod von Clint Eastwood",
+   "beschreibung": "Der Schauspieler und Regisseur Clint Eastwood ist gestorben.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1158": {
+   "name": "Bemühungen um Ende des Iran-Kriegs",
+   "beschreibung": "Trump und Eisenkot wollen den Krieg mit dem Iran offenbar beenden.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1159": {
+   "name": "Sparkurs Sachsen-Anhalts bei Medien",
+   "beschreibung": "Der Sparkurs der Landesregierung von Sachsen-Anhalt trifft die Medien.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1160": {
+   "name": "Koalitionsstreit über Sparreformen",
+   "beschreibung": "Kanzler Merz drängt auf Sparreformen, und die SPD wirft dem Kanzleramt Blockade vor.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1161": {
+   "name": "Debatte über propalästinensische Aktionen",
+   "beschreibung": "Beiträge zu Vandalismus und Protestformen von Palästina-Unterstützern.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1162": {
+   "name": "Sorge um Datenabfluss nach Russland",
+   "beschreibung": "Konstantin von Notz warnt vor einem Abfluss sensibler Daten wegen der AfD-Landesregierung.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1163": {
+   "name": "Besetzung von Eralps Wahlkreisbüro",
+   "beschreibung": "Linksextreme besetzen aus Protest gegen eine Zwangsräumung das Wahlkreisbüro von Elif Eralp.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1164": {
+   "name": "Sächsischer Landeshaushalt",
+   "beschreibung": "Sachsens CDU beschließt mit Linken und Grünen einen Rekordhaushalt.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1165": {
+   "name": "Kinderehen und Behördenversagen",
+   "beschreibung": "Drei Mädchen wurden mit zwölf Jahren verheiratet, wovon die zuständige Behörde erst Jahre später erfuhr.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1166": {
+   "name": "VW-Dienstwagen für AfD-Landtagspräsidenten",
+   "beschreibung": "VW begründet die Bereitstellung eines Dienstwagens für den AfD-Landtagspräsidenten.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1167": {
+   "name": "Flüchtlingsverteilung Sachsen-Anhalt und Bremen",
+   "beschreibung": "Sachsen-Anhalts Innenminister will Flüchtlinge an Bremen abgeben.",
+   "erstellt": "2026-12-23T07:22:20+00:00",
+   "zuletzt": "2026-12-23T07:22:20+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
