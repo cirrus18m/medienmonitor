@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 8668,
+ "naechste_nr": 8680,
  "themen": {
   "T1": {
    "name": "Angriff auf Grünen-Sitzung Schwerte",
@@ -195,8 +195,8 @@
    "name": "Krieg in der Ukraine",
    "beschreibung": "Aktuelle Entwicklungen im russischen Krieg gegen die Ukraine und seine Folgen.",
    "erstellt": "2026-11-24T06:41:49+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 949,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 951,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-17T15:11:48+00:00"
@@ -1233,8 +1233,8 @@
    "name": "Iran-Konflikt am Golf",
    "beschreibung": "Iranische Angriffe auf Bahrain und Sorgen der Golfstaaten sowie Lage an der Straße von Hormus.",
    "erstellt": "2026-11-24T08:28:30+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 197,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 198,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-24T10:39:55+00:00"
@@ -38788,8 +38788,8 @@
    "name": "Regierung Siegmund Sachsen-Anhalt",
    "beschreibung": "Reaktionen und Folgen der Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt.",
    "erstellt": "2026-12-10T05:48:55+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 506,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 507,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-16T18:05:44+00:00"
@@ -47993,8 +47993,8 @@
    "name": "Einsamkeit in Deutschland",
    "beschreibung": "Einsamkeit ist weit verbreitet.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 23,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -51090,8 +51090,8 @@
    "name": "Russland im Sport",
    "beschreibung": "Sanktionen, CAS-Urteil und Folgen des Krieges für den Sport.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-23T21:23:55+00:00",
-   "anzahl": 34,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 35,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -51550,11 +51550,11 @@
    "name": "Wehrdienst und Reservistenpflicht",
    "beschreibung": "Debatte über Wehrpflicht und Ungleichheit bei der Verweigerung.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 40,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 41,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2026-12-24T10:39:55+00:00"
+   "gegengeprueft": "2026-12-24T23:04:22+00:00"
   },
   "T5684": {
    "name": "Tod von Jens Berger",
@@ -57175,8 +57175,8 @@
    "name": "Astronomische Entdeckungen",
    "beschreibung": "Neue Beobachtungen zu Funksignalen, Strahlung und dem Schutzschild des Sonnensystems.",
    "erstellt": "2026-12-18T12:59:31+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 21,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 22,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -60214,8 +60214,8 @@
    "name": "Meinungsbeiträge Gesellschaft und Medien",
    "beschreibung": "Kommentare und Meinungstexte zu Politik, Medien und Gesellschaft.",
    "erstellt": "2026-12-19T08:04:44+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 178,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 180,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-19T08:04:44+00:00"
@@ -60515,8 +60515,8 @@
    "name": "Unfälle und Polizeimeldungen",
    "beschreibung": "Lokale Unfälle und Polizeieinsätze.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 151,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 156,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -60551,8 +60551,8 @@
    "name": "Flucht von Straftätern beim Freigang",
    "beschreibung": "Straftäter fliehen bei Freigängen, die Polizei fahndet.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -63586,8 +63586,8 @@
    "name": "KI und Alltag",
    "beschreibung": "KI im Smart Home und in der Kunst.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 30,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 32,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -63704,8 +63704,8 @@
    "name": "Hisbollah-Demonstration in Beirut",
    "beschreibung": "Tausende Hisbollah-Anhänger demonstrieren in Beirut gegen die Regierung.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 30,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 31,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -64104,8 +64104,8 @@
    "name": "Datenschutz und KI-Überwachung",
    "beschreibung": "Kritik an Datenforderungen der EU und KI-gestützten Gesundheitsprojekten.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -64710,8 +64710,8 @@
    "name": "Weihnachtswetter 2026",
    "beschreibung": "Wettervorhersagen für die Tage vor Weihnachten.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 44,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 46,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -64728,8 +64728,8 @@
    "name": "US-Exportregeln für Chips",
    "beschreibung": "Der US-Senat billigt strengere Exportregeln für Hochleistungschips nach China.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 38,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 41,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-22T19:27:39+00:00"
@@ -64927,8 +64927,8 @@
    "name": "Aktienmarkt und Kursentwicklung",
    "beschreibung": "Marktbericht und Einschätzungen zu steigenden Aktienkursen.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 27,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 28,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -65514,8 +65514,8 @@
    "name": "Raumfahrt und Mondmissionen",
    "beschreibung": "Meldungen zu Raumfahrtprogrammen und Weltraumtechnik.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 52,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 54,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -65827,8 +65827,8 @@
    "name": "Pflegereform und Pflegekosten",
    "beschreibung": "Pflegeneuordnungsgesetz und steigende Heimkosten.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 28,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 29,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-21T23:06:28+00:00"
@@ -66304,8 +66304,8 @@
    "name": "Syrerin im Transitbereich München",
    "beschreibung": "Eine Syrerin und ihre Tochter sitzen ohne gültige Papiere seit Wochen am Münchner Flughafen fest.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 20,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -66768,8 +66768,8 @@
    "name": "Wintersturm in den USA",
    "beschreibung": "Ein Sturm führt vor den Feiertagen zu Stromausfällen und Flugbehinderungen in den USA.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 19,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 22,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -72728,8 +72728,8 @@
    "name": "Waffenentzug bei AfD-Mitgliedern",
    "beschreibung": "Sachsen-Anhalts Innenminister will Verfahren zum Waffenentzug bei AfD-Mitgliedern aussetzen.",
    "erstellt": "2026-12-23T00:33:55+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -74512,8 +74512,8 @@
    "name": "Weihnachtsbotschaften der Religionsgemeinschaften",
    "beschreibung": "Religiöse Verbände äußern sich in Botschaften zu Weihnachten.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -75244,8 +75244,8 @@
    "name": "Weihnachten für Christen in Nahost",
    "beschreibung": "Christen in Syrien und Nazareth begehen Weihnachten unter schwierigen Bedingungen.",
    "erstellt": "2026-12-23T21:23:55+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -76121,8 +76121,8 @@
    "name": "Weihnachtsansprache des Bundespräsidenten",
    "beschreibung": "Bundespräsident Steinmeier wirbt in seiner Weihnachtsansprache für Dankbarkeit und Engagement.",
    "erstellt": "2026-12-24T02:44:44+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -76139,8 +76139,8 @@
    "name": "Weihnachtswaffenruhe in der Ukraine",
    "beschreibung": "Russland und die Ukraine vereinbaren eine zweitägige Waffenruhe über Weihnachten.",
    "erstellt": "2026-12-24T02:44:44+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 33,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 37,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -77043,8 +77043,8 @@
    "name": "Weihnachtsgrüße der Mächtigen",
    "beschreibung": "Weihnachtsbotschaften von Staatsspitzen und Königshäusern sorgen für Reaktionen.",
    "erstellt": "2026-12-24T10:39:55+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -77088,8 +77088,8 @@
    "name": "Gewalt gegen Bahnbeschäftigte",
    "beschreibung": "Die Gewalt gegen Beschäftigte der Bahn nimmt weiter zu.",
    "erstellt": "2026-12-24T10:39:55+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -77332,8 +77332,8 @@
    "name": "Weihnachtsgeschäft im Einzelhandel",
    "beschreibung": "Der Handel zieht Bilanz zum Weihnachtsgeschäft.",
    "erstellt": "2026-12-24T10:39:55+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -77666,8 +77666,8 @@
    "name": "Pressefreiheit und U-Haft in Türkei",
    "beschreibung": "Eine türkische Journalistin und Aktivisten werden aus der Untersuchungshaft entlassen.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -77684,8 +77684,8 @@
    "name": "Antikes Mosaik in Griechenland entdeckt",
    "beschreibung": "Archäologen legen ein großes Mosaik aus der Zeit Alexanders des Großen frei.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -77693,8 +77693,8 @@
    "name": "Mammutzahn-Fund an britischem Strand",
    "beschreibung": "Eine Zwölfjährige entdeckt den Zahn eines Steppenmammuts.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -77702,8 +77702,8 @@
    "name": "Weihnachtsmann-Tracking des US-Militärs",
    "beschreibung": "Das US-Militär verfolgt an Weihnachten symbolisch den Weg des Weihnachtsmanns.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -77711,8 +77711,8 @@
    "name": "Fenstersturz von Zwillingen in Frankreich",
    "beschreibung": "Ein Mann wirft die Zwillinge seiner Ex-Partnerin aus dem dritten Stock.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -77720,8 +77720,8 @@
    "name": "Verkaufsverbot für Meta-Brillen Niederlande",
    "beschreibung": "Ein niederländisches Gericht verbietet Meta aus Datenschutzgründen den Verkauf von KI-Brillen.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -77729,8 +77729,8 @@
    "name": "Neues Strafverfahren gegen İmamoğlu",
    "beschreibung": "In der Türkei gibt es ein neues Strafverfahren gegen den Erdoğan-Rivalen Ekrem İmamoğlu.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-24T17:49:36+00:00"
@@ -77757,8 +77757,8 @@
    "name": "Explosion in Jülich an Heiligabend",
    "beschreibung": "Bei einer Explosion in Jülich wird eine Frau verletzt und eine Person vermisst.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -77775,8 +77775,8 @@
    "name": "Regierungskrise in Belgien",
    "beschreibung": "Belgiens König mahnt ein rasches Ende der Regierungskrise an.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -77784,8 +77784,8 @@
    "name": "Versteigerung von Schumachers Bugatti",
    "beschreibung": "Ein früherer Bugatti Michael Schumachers wird versteigert.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -77955,8 +77955,8 @@
    "name": "Ö3-Spendenaktion Weihnachtswunder",
    "beschreibung": "Die Ö3-Aktion sammelt Millionen für Familien in Not.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -78018,10 +78018,11 @@
    "name": "Weihnachtsfeiern und Festtermine weltweit",
    "beschreibung": "Christen feiern weltweit Weihnachten, teils an verschiedenen Tagen.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
-   "ressort": "gesellschaft"
+   "ressort": "gesellschaft",
+   "gegengeprueft": "2026-12-24T23:04:22+00:00"
   },
   "T8607": {
    "name": "Neues Album von Haftbefehl",
@@ -78036,8 +78037,8 @@
    "name": "Sprengstoffexplosion in Damaskus",
    "beschreibung": "Bei einer Explosion in Damaskus sterben drei Menschen.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -78063,10 +78064,11 @@
    "name": "Drohnenabwehr an britischen Militärstützpunkten",
    "beschreibung": "Nach Vorfällen verhängt Großbritannien Flugverbote und es gibt Alarm auf einem Stützpunkt in Zypern.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
-   "ressort": "politik"
+   "ressort": "politik",
+   "gegengeprueft": "2026-12-24T23:04:22+00:00"
   },
   "T8612": {
    "name": "Kriegsgefahr am Horn von Afrika",
@@ -78117,8 +78119,8 @@
    "name": "Gottschalks Rückblick auf 2026",
    "beschreibung": "Thomas Gottschalk blickt auf ein von Arztterminen geprägtes Jahr zurück.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -78225,10 +78227,11 @@
    "name": "Übernahmepläne des Marlboro-Konzerns",
    "beschreibung": "Der Marlboro-Konzern will den Hersteller von Gauloises übernehmen.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
-   "ressort": "wirtschaft"
+   "ressort": "wirtschaft",
+   "gegengeprueft": "2026-12-24T23:04:22+00:00"
   },
   "T8630": {
    "name": "Touristensteuer in Rio de Janeiro",
@@ -78571,6 +78574,114 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T8668": {
+   "name": "Überschwemmungen in Kinshasa",
+   "beschreibung": "Nach starken Regenfällen sterben in der kongolesischen Hauptstadt mindestens 115 Menschen.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 7,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T8669": {
+   "name": "Gewalt gegen Minderheiten in Israel",
+   "beschreibung": "Angriffe auf Christen, Muslime und Drusen in Israel lösen Kritik und Streikaufrufe aus.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T8670": {
+   "name": "Weihnachtsfeiern für Wohnungslose",
+   "beschreibung": "Städte und Initiativen richten Heiligabendfeiern für Wohnungslose und Bedürftige aus, deren Förderung teils in Frage steht.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T8671": {
+   "name": "Lawinengefahr in den Alpen",
+   "beschreibung": "In Teilen der Alpen wird vor erhöhter Lawinengefahr gewarnt.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T8672": {
+   "name": "Erfolgskonzept von Galeries Lafayette",
+   "beschreibung": "Ein Blick darauf, wie die französische Warenhauskette Galeries Lafayette arbeitet.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T8673": {
+   "name": "Demenzerkrankung von Bruce Willis",
+   "beschreibung": "Die Demenz des Schauspielers Bruce Willis schreitet fort.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 5,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T8674": {
+   "name": "Extremwetter in Südamerika",
+   "beschreibung": "Mehrere südamerikanische Länder kämpfen mit Schlammlawinen und Überschwemmungen.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T8675": {
+   "name": "Wiedereröffnung des Flughafens Tripolis",
+   "beschreibung": "Der Flughafen der libyschen Hauptstadt ist nach über einem Jahrzehnt wieder geöffnet.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T8676": {
+   "name": "Steinzeitdorf-Ausgrabung in der Schweiz",
+   "beschreibung": "Forscher graben in einer Schweizer Gemeinde ein prähistorisches Dorf aus.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T8677": {
+   "name": "Medwedews Hassbotschaft gegen EU-Politikerinnen",
+   "beschreibung": "Dmitri Medwedew greift von der Leyen und Kallas mit Gewaltfantasien an.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T8678": {
+   "name": "Junge aus Trümmern gerettet",
+   "beschreibung": "Ein siebenjähriger Junge wird nach Stunden lebend aus Trümmern geborgen.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T8679": {
+   "name": "Vogelgrippe in Mecklenburg-Vorpommern",
+   "beschreibung": "Wegen eines Vogelgrippeausbruchs müssen 250.000 Hühner getötet werden.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
   }
  }
 }

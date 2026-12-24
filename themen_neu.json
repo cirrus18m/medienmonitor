@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1261,
+ "naechste_nr": 1262,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -11339,6 +11339,15 @@
    "beschreibung": "Diskussion darüber, ob die Bezeichnung „Asylant“ verwendet werden darf.",
    "erstellt": "2026-12-24T17:49:36+00:00",
    "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1261": {
+   "name": "UN-Ausschuss zu abgelehnten Asylanträgen",
+   "beschreibung": "Ein UN-Ausschuss fordert trotz abgelehnter Asylanträge die Einreise zweier Syrerinnen.",
+   "erstellt": "2026-12-24T23:04:22+00:00",
+   "zuletzt": "2026-12-24T23:04:22+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
