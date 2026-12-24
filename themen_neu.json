@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1248,
+ "naechste_nr": 1261,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 220,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 222,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-23T21:23:55+00:00",
-   "anzahl": 92,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 93,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 150,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 151,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 42,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 43,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 85,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 86,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5020,8 +5020,8 @@
    "name": "Zensur und Medienfreiheit",
    "beschreibung": "EU-Sanktionen, Zensur und Angriffe auf freie Medien.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 22,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 23,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 91,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 92,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9115,8 +9115,8 @@
    "name": "Bedrohung von AfD-Politikern",
    "beschreibung": "Morddrohungen und Belastungen für AfD-Politiker und ihre Familien.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9421,8 +9421,8 @@
    "name": "Christenverfolgung und Kirchen",
    "beschreibung": "Beiträge zur Lage verfolgter Christen und zum Umgang der Kirchen damit.",
    "erstellt": "2026-12-21T23:06:28+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9943,8 +9943,8 @@
    "name": "Verständnis von Künstlicher Intelligenz",
    "beschreibung": "Beitrag über Missverständnisse im Umgang mit Künstlicher Intelligenz.",
    "erstellt": "2026-12-22T19:27:39+00:00",
-   "zuletzt": "2026-12-22T19:27:39+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -10024,8 +10024,8 @@
    "name": "Kirchen und die AfD",
    "beschreibung": "Beiträge zur Haltung der Amtskirchen gegenüber der AfD.",
    "erstellt": "2026-12-22T19:27:39+00:00",
-   "zuletzt": "2026-12-23T21:23:55+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -10060,8 +10060,8 @@
    "name": "Datenlöschung im Sozialministerium Sachsen-Anhalt",
    "beschreibung": "Verdacht der Sabotage gegen die Regierung Siegmund durch gelöschte Daten.",
    "erstellt": "2026-12-22T19:27:39+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10420,8 +10420,8 @@
    "name": "Bemühungen um Ende des Iran-Kriegs",
    "beschreibung": "Trump und Eisenkot wollen den Krieg mit dem Iran offenbar beenden.",
    "erstellt": "2026-12-23T07:22:20+00:00",
-   "zuletzt": "2026-12-23T07:22:20+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10546,8 +10546,8 @@
    "name": "Kabinett Siegmund in Sachsen-Anhalt",
    "beschreibung": "Zusammensetzung und Ausrichtung der neuen Landesregierung unter Ulrich Siegmund.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10654,8 +10654,8 @@
    "name": "Gerichtsstopp für Abschiebungen nach Spanien",
    "beschreibung": "Ein Gericht hält die Abschiebung afghanischer Migranten nach Spanien für unzumutbar.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -10663,8 +10663,8 @@
    "name": "Weihnachtsbotschaften aus der Politik",
    "beschreibung": "Weihnachtsgrüße und -wünsche von Politikern und Parteien.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -11225,6 +11225,123 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
+  },
+  "T1248": {
+   "name": "Chinas Vorwurf der iPhone-Überwachung",
+   "beschreibung": "China wertet Angriffe auf iPhones als Teil globaler Überwachung durch US-Geheimdienste.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1249": {
+   "name": "IWF-Warnung zur ukrainischen Staatsverschuldung",
+   "beschreibung": "Der IWF warnt vor der Schuldenlage der Ukraine, während über neue Kredite beraten wird.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1250": {
+   "name": "Forschung zu Zufriedenheit und Weltanschauung",
+   "beschreibung": "Beitrag zu Forschungsergebnissen darüber, ob politisch Rechte glücklicher sind.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1251": {
+   "name": "Streit um Deutungen von Weihnachten",
+   "beschreibung": "Debatten über politische Deutungen und Symbole des Weihnachtsfests.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1252": {
+   "name": "Kritik am Geschäft mit Wohltätigkeit",
+   "beschreibung": "Beitrag über wirtschaftliche Interessen hinter wohltätiger Arbeit.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1253": {
+   "name": "Rückforderungen von Corona-Hilfen",
+   "beschreibung": "Die Netto-Rückforderungen von Corona-Hilfen liegen weit über der Prognose.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1254": {
+   "name": "Debatte über Backen und Feminismus",
+   "beschreibung": "Diskussion darüber, ob Backen als antifeministisch gilt.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1255": {
+   "name": "Hausverkauf zur Finanzierung der Pflege",
+   "beschreibung": "Die Chefin der Wirtschaftsweisen hält einen Hausverkauf im Pflegefall für zumutbar.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1256": {
+   "name": "Einstellung des Senders Tagesschau 24",
+   "beschreibung": "Der ARD-Nachrichtensender Tagesschau 24 hat den Betrieb eingestellt.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1257": {
+   "name": "Obszöne Weihnachtsgrüße eines Linken-Abgeordneten",
+   "beschreibung": "Ein Abgeordneter der Linken verschickt obszöne Weihnachtsgrüße.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1258": {
+   "name": "Berliner Förderung von Drag-Workshops",
+   "beschreibung": "Kritik an der öffentlichen Mitfinanzierung von Drag-Workshops für Kinder in Berlin.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1259": {
+   "name": "Messerangriff an Weihnachten in Dresden",
+   "beschreibung": "In Dresden kommt es zu Weihnachten zu einer blutigen Messertat.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1260": {
+   "name": "Debatte über den Begriff Asylant",
+   "beschreibung": "Diskussion darüber, ob die Bezeichnung „Asylant“ verwendet werden darf.",
+   "erstellt": "2026-12-24T17:49:36+00:00",
+   "zuletzt": "2026-12-24T17:49:36+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
