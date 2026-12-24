@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1235,
+ "naechste_nr": 1248,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 41,
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 42,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 84,
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 85,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-23T21:23:55+00:00",
-   "anzahl": 15,
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9835,8 +9835,8 @@
    "name": "Sprach-Leitfaden zum Weihnachtsessen",
    "beschreibung": "Die Bundesregierung gibt einen Leitfaden für Gespräche beim Weihnachtsessen heraus.",
    "erstellt": "2026-12-22T11:45:58+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10060,8 +10060,8 @@
    "name": "Datenlöschung im Sozialministerium Sachsen-Anhalt",
    "beschreibung": "Verdacht der Sabotage gegen die Regierung Siegmund durch gelöschte Daten.",
    "erstellt": "2026-12-22T19:27:39+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10222,8 +10222,8 @@
    "name": "Konjunkturflaute und Staatsdefizit",
    "beschreibung": "Die deutsche Wirtschaft kommt trotz hoher Defizite nicht in Schwung.",
    "erstellt": "2026-12-23T00:33:55+00:00",
-   "zuletzt": "2026-12-23T00:33:55+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -10636,8 +10636,8 @@
    "name": "Produktionsstopp bei Stellantis",
    "beschreibung": "Bei Stellantis steht die Produktion still, wovon auch Opel betroffen ist.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -11108,6 +11108,123 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T1235": {
+   "name": "DNA-Bausteine auf Asteroid Bennu",
+   "beschreibung": "Forschende weisen DNA-Bausteine in Material des Asteroiden Bennu nach.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1236": {
+   "name": "Frontex und EU-Grenzpolitik",
+   "beschreibung": "Beitrag zur Rolle von Frontex in der europäischen Grenzpolitik.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1237": {
+   "name": "Reformblockaden in der EU",
+   "beschreibung": "Frage, wer Reformen in der EU blockiert, angesichts von Trumps Fragen an Brüssel.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1238": {
+   "name": "Glaube in der Öffentlichkeit",
+   "beschreibung": "Martin Mosebach würdigt, dass der Fußballer Nmecha Glauben öffentlich zeigt.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1239": {
+   "name": "FDP-Streit um die Brandmauer",
+   "beschreibung": "Die FDP-Basis wendet sich gegen die Abgrenzung zur AfD und gegen Strack-Zimmermann.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1240": {
+   "name": "Förderung von Demokratie- und Extremismusprävention",
+   "beschreibung": "Debatte über Bundesmittel wie „Demokratie leben!“ und ihre Verteilung.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1241": {
+   "name": "EU-Finanzierung palästinensischer NGOs",
+   "beschreibung": "Beitrag zum Verhältnis von EU und Israel und zur europäischen Förderung palästinensischer NGOs.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1242": {
+   "name": "Debatte über Richterwahlausschüsse",
+   "beschreibung": "Der Richterbund greift aus Sorge vor AfD-Einfluss die Forderung nach Richterwahlausschüssen auf.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1243": {
+   "name": "Schule in Halle und AfD",
+   "beschreibung": "Eine Schule in Halle will einen AfD-Politiker nicht zur Demokratiestunde einladen.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1244": {
+   "name": "Anschlag auf AfD-Büro Freiberg",
+   "beschreibung": "In Freiberg wird ein Büro der AfD Ziel eines Anschlags.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1245": {
+   "name": "Zensur in älteren Fernsehsendungen",
+   "beschreibung": "Debatte über Eingriffe in ältere Unterhaltungssendungen im Fernsehen.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1246": {
+   "name": "Getötete 15-Jährige in Hamburg",
+   "beschreibung": "Eine Mutter soll in Hamburg ihre 15-jährige Tochter mit einem Beil ermordet haben.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1247": {
+   "name": "Immobilienkrise belastet Banken",
+   "beschreibung": "Die Immobilienkrise in Deutschland führt zu wachsenden Verlusten in den Bankbilanzen.",
+   "erstellt": "2026-12-24T10:39:55+00:00",
+   "zuletzt": "2026-12-24T10:39:55+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
   }
  }
 }
