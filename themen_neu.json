@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1311,
+ "naechste_nr": 1312,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -11792,6 +11792,15 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T1311": {
+   "name": "Debatte über konservative Bürgerlichkeit",
+   "beschreibung": "Beitrag zur Bürgerlichkeit konservativer Politiker.",
+   "erstellt": "2026-12-25T23:03:20+00:00",
+   "zuletzt": "2026-12-25T23:03:20+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
   }
  }
 }
