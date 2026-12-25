@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1291,
+ "naechste_nr": 1311,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-25T10:48:07+00:00",
-   "anzahl": 227,
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 228,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-25T10:48:07+00:00",
-   "anzahl": 45,
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 46,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-25T03:13:13+00:00",
-   "anzahl": 88,
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 89,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -5020,8 +5020,8 @@
    "name": "Zensur und Medienfreiheit",
    "beschreibung": "EU-Sanktionen, Zensur und Angriffe auf freie Medien.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-25T10:48:07+00:00",
-   "anzahl": 24,
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 25,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9610,8 +9610,8 @@
    "name": "Debatte über Klimawandel und Klimapolitik",
    "beschreibung": "Beiträge, die die Klimadebatte und Klimapolitik hinterfragen.",
    "erstellt": "2026-12-22T03:58:21+00:00",
-   "zuletzt": "2026-12-25T10:48:07+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -10663,8 +10663,8 @@
    "name": "Weihnachtsbotschaften aus der Politik",
    "beschreibung": "Weihnachtsgrüße und -wünsche von Politikern und Parteien.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-25T10:48:07+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -11257,8 +11257,8 @@
    "name": "Streit um Deutungen von Weihnachten",
    "beschreibung": "Debatten über politische Deutungen und Symbole des Weihnachtsfests.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-25T10:48:07+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -11612,6 +11612,186 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
+  },
+  "T1291": {
+   "name": "Kritik an Tech-Milliardären",
+   "beschreibung": "Beitrag zur Frage, ob sich Tech-Milliardäre der gesellschaftlichen Spannungen bewusst sind.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1292": {
+   "name": "Protest gegen Stadtprojekt in Uruguay",
+   "beschreibung": "Bürger in Uruguay wehren sich gegen die Gruppe Praxis, die eine Stadt als eigene Nation errichten will.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1293": {
+   "name": "Umweltbelastung durch Schmerzgele",
+   "beschreibung": "Nur ein kleiner Teil von Schmerzgel wirkt im Körper, der Rest gelangt ins Abwasser.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1294": {
+   "name": "Kinofilm „Dune 3“",
+   "beschreibung": "Besprechung des Films „Dune 3“.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1295": {
+   "name": "Weihnachtsansprache von König Felipe",
+   "beschreibung": "Spaniens König äußert sich in seiner Weihnachtsansprache zur Lage an der Grenze in Ceuta.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1296": {
+   "name": "Steuerpläne der Berliner Linken",
+   "beschreibung": "Die Linken-Politikerin Elif Eralp stellt höhere Steuern und Gebühren in Berlin in Aussicht.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1297": {
+   "name": "Lufthansa verkleinert Kurzstreckenflotte",
+   "beschreibung": "Wegen weniger Geschäftsreisen reduziert Lufthansa ihre Kurzstreckenflotte.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1298": {
+   "name": "Beförderungsvorwürfe im NRW-Wirtschaftsministerium",
+   "beschreibung": "Vorwürfe, Beförderungen im Ministerium seien nach grünem Parteibuch erfolgt.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1299": {
+   "name": "Verfassungsschutz und Linksextremismus",
+   "beschreibung": "Reaktionen der Linken auf die Beobachtung linker Bestrebungen durch den Verfassungsschutz.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1300": {
+   "name": "Tech-Cluster in München",
+   "beschreibung": "In München entwickelt sich ein innovatives Technologie-Cluster.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1301": {
+   "name": "Porträt eines Entdeckers und Revolutionärs",
+   "beschreibung": "Historischer Beitrag über den Wandel eines Weltentdeckers zum Revolutionär.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1302": {
+   "name": "Reichskanzler Chlodwig zu Hohenlohe-Schillingsfürst",
+   "beschreibung": "Historischer Beitrag über den Reichskanzler des Kaiserreichs.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1303": {
+   "name": "Eierwürfe beim Krippenspiel in Sachsen",
+   "beschreibung": "Ein 41-Jähriger bewirft Kinder bei einem Krippenspiel mit Eiern.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1304": {
+   "name": "Kritischer Beitrag zu Tarek Baé",
+   "beschreibung": "Beitrag über den Publizisten Tarek Baé und sein Wirken.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1305": {
+   "name": "Gewalt zwischen Migrantengruppen in Sachsen",
+   "beschreibung": "Vor Heiligabend kommt es in Sachsen zu einer Auseinandersetzung zwischen Syrern und Afghanen.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1306": {
+   "name": "Strafen und Verbote gegen Flatulenz",
+   "beschreibung": "Kurioser Beitrag über Strafen und Verbote rund ums Furzen.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1307": {
+   "name": "Bargeldreserven und digitales Geld",
+   "beschreibung": "Eine EZB-Aufseherin rät zu Bargeldreserven.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1308": {
+   "name": "Einsturz eines KI-Rechenzentrums",
+   "beschreibung": "Ein im Bau oder Betrieb befindliches Milliardenprojekt für ein KI-Rechenzentrum ist eingestürzt.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1309": {
+   "name": "Kindesmissbrauch zu Geldzwecken in Ukraine",
+   "beschreibung": "Bericht über Mütter in der Ukraine, die mit dem Missbrauch ihrer Kinder Geld verdienen.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1310": {
+   "name": "Halal-Konzept bei deutschen KFC-Filialen",
+   "beschreibung": "KFC streicht in Deutschland Produkte zugunsten eines Halal-Konzepts.",
+   "erstellt": "2026-12-25T17:51:11+00:00",
+   "zuletzt": "2026-12-25T17:51:11+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
