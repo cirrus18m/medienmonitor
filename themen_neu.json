@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1284,
+ "naechste_nr": 1291,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-25T03:13:13+00:00",
-   "anzahl": 226,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 227,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-25T03:13:13+00:00",
-   "anzahl": 44,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 45,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5020,8 +5020,8 @@
    "name": "Zensur und Medienfreiheit",
    "beschreibung": "EU-Sanktionen, Zensur und Angriffe auf freie Medien.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 23,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -6064,8 +6064,8 @@
    "name": "Verfassungsschutz-Gutachten zur AfD",
    "beschreibung": "Neues Gutachten des Verfassungsschutzes zur AfD und Reaktionen darauf.",
    "erstellt": "2026-12-15T14:09:18+00:00",
-   "zuletzt": "2026-12-24T02:44:44+00:00",
-   "anzahl": 42,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 43,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-25T03:13:13+00:00",
-   "anzahl": 20,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 21,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9070,8 +9070,8 @@
    "name": "US-Kurs gegenüber Kuba",
    "beschreibung": "Einschätzungen zu möglicher US-Militäraktion und Regimewechsel in Kuba.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-25T03:13:13+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9610,8 +9610,8 @@
    "name": "Debatte über Klimawandel und Klimapolitik",
    "beschreibung": "Beiträge, die die Klimadebatte und Klimapolitik hinterfragen.",
    "erstellt": "2026-12-22T03:58:21+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -10663,8 +10663,8 @@
    "name": "Weihnachtsbotschaften aus der Politik",
    "beschreibung": "Weihnachtsgrüße und -wünsche von Politikern und Parteien.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-25T03:13:13+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10672,8 +10672,8 @@
    "name": "Gaucks Kritik an Kanzler Merz",
    "beschreibung": "Alt-Bundespräsident Gauck äußert sich kritisch zu Merz, zur Koalition und zum Umgang mit der AfD.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-23T15:51:54+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -11257,8 +11257,8 @@
    "name": "Streit um Deutungen von Weihnachten",
    "beschreibung": "Debatten über politische Deutungen und Symbole des Weihnachtsfests.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-24T17:49:36+00:00",
-   "anzahl": 3,
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -11549,6 +11549,69 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T1284": {
+   "name": "Wirkung des Mindestlohns auf Alleinerziehende",
+   "beschreibung": "Vom höheren Mindestlohn bleibt Alleinerziehenden nur ein kleiner Teil des Zuwachses.",
+   "erstellt": "2026-12-25T10:48:07+00:00",
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1285": {
+   "name": "Krieg im Sudan",
+   "beschreibung": "Der Krieg im Sudan um Macht, Ressourcen und geopolitischen Einfluss.",
+   "erstellt": "2026-12-25T10:48:07+00:00",
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1286": {
+   "name": "Abhängigkeit von Videoplattformen",
+   "beschreibung": "Interview zur Frage, was ein Wegfall von YouTube bedeuten würde.",
+   "erstellt": "2026-12-25T10:48:07+00:00",
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1287": {
+   "name": "Zukunft der Kirchen in Europa",
+   "beschreibung": "Debatte über den Bedeutungsverlust des Christentums und der Kirchen in Europa.",
+   "erstellt": "2026-12-25T10:48:07+00:00",
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1288": {
+   "name": "Ende der Serie „Emily in Paris“",
+   "beschreibung": "Abschied von der Fernsehserie „Emily in Paris“.",
+   "erstellt": "2026-12-25T10:48:07+00:00",
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1289": {
+   "name": "Aufnahme afghanischer Ortskräfte",
+   "beschreibung": "Neue Zahlen dazu, wie viele aufgenommene Afghanen tatsächlich Ortskräfte waren.",
+   "erstellt": "2026-12-25T10:48:07+00:00",
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1290": {
+   "name": "Computer aus menschlichem Hirngewebe",
+   "beschreibung": "In China soll menschliches Hirngewebe als Computer genutzt werden.",
+   "erstellt": "2026-12-25T10:48:07+00:00",
+   "zuletzt": "2026-12-25T10:48:07+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
   }
  }
 }
