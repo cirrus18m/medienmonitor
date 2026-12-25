@@ -26,12 +26,76 @@
     color: #1B1B1B; cursor: pointer; }
   .schalter button + button { border-left: 1px solid #c7ccd4; }
   .schalter button[aria-pressed="true"] { background: #0077BB; color: #fff; }
+  .schalter button:disabled { color: #767676; cursor: default; }
+  .knopf { font: inherit; padding: 0.3rem 0.8rem; border: 1px solid #c7ccd4;
+    border-radius: 0.3rem; background: #fff; color: #1B1B1B; cursor: pointer;
+    margin: 0.2rem 0.4rem 0.2rem 0; }
+  .knopf.haupt { background: #0077BB; border-color: #0077BB; color: #fff; }
+  .hinweis { background: #F2F5F8; padding: 0.5rem 0.7rem; border-radius: 0.3rem; }
+  button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid #1B1B1B;
+    outline-offset: 2px; }
+  input[type="checkbox"] { width: 1.15rem; height: 1.15rem; margin: 0.1rem 0; }
+  #video-liste td:first-child { white-space: nowrap; }
+  #video-liste td.titel { min-width: 12rem; overflow-wrap: anywhere; }
+  .themen { flex-wrap: wrap; }
+  @media (max-width: 640px) {
+    /* phones: one block per video instead of a table wider than the screen */
+    #video-tabelle thead { display: none; }
+    #video-tabelle table, #video-tabelle tbody { display: block; }
+    #video-liste tr { display: flex; flex-wrap: wrap; gap: 0 0.7rem; padding: 0.5rem 0;
+      border-bottom: 1px solid #e3e6ea; font-size: 0.85rem; color: #555; }
+    #video-liste td { padding: 0; border: 0; }
+    #video-liste td.titel { order: -1; flex: 0 0 100%; font-size: 1rem; }
+    #video-liste td:last-child::after { content: " Aufrufe"; }
+  }
   .zeichen { display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.4rem; }
   .medienhaus { background: #0077BB; border-radius: 50%; }
   .unabhaengig { background: #EE7733; transform: rotate(45deg) scale(0.85); }
 </style>
 </head>
 <body>
+<div class="schalter bereiche" role="group" aria-label="Bereich">
+<button type="button" data-bereich="kanaele" aria-pressed="true">Kanäle auswählen</button>
+<button type="button" data-bereich="videos" aria-pressed="false">Meine Videos
+(<span class="anzahl-wahl">0</span>&nbsp;Kanäle)</button>
+</div>
+
+<section id="videos" hidden>
+<p id="wahl-text"></p>
+<p id="wahl-fehlt" class="hinweis" hidden></p>
+<div id="wahl-knoepfe">
+<button type="button" class="knopf haupt" id="kopieren">Link zu dieser Auswahl kopieren</button>
+<button type="button" class="knopf leeren">Auswahl leeren</button>
+<span id="kopiert" role="status"></span>
+</div>
+<p class="stand" id="wahl-hinweis">Die Auswahl steht nur in der Adresse der Seite. Als Lesezeichen
+gespeichert, zeigt sie jedes Mal die neuesten Videos dieser Kanäle.</p>
+<div id="wahl-schalter">
+<div class="schalter laenge" role="group" aria-label="Länge">
+<button type="button" data-laenge="alle" aria-pressed="true">Alle Videos</button>
+<button type="button" data-laenge="lang" aria-pressed="false">Länger als {{MINUTEN}} Minuten</button>
+</div>
+<div class="schalter folge" role="group" aria-label="Reihenfolge">
+<button type="button" data-folge="zeit" aria-pressed="true">Neueste zuerst</button>
+<button type="button" data-folge="kanal" aria-pressed="false">Nach Kanal</button>
+</div>
+</div>
+<p class="stand" id="video-anzahl" role="status"></p>
+<div class="scroll" id="video-tabelle"><table>
+<thead><tr><th>Datum</th><th>Kanal</th><th>Titel</th><th class="zahl">Dauer</th>
+<th class="zahl">Aufrufe</th></tr></thead>
+<tbody id="video-liste"></tbody></table></div>
+<button type="button" class="knopf" id="mehr" hidden>Weitere Videos anzeigen</button>
+<p class="quelle">{{STAND_KURZ}} · Alle Veröffentlichungen der letzten {{TAGE}} Tage, auch kurze
+Videos, Livestreams und Nachrichten, höchstens die {{HOECHSTENS}} neuesten je Kanal. Ohne
+Empfehlungen und ohne Rangfolge.</p>
+</section>
+
+<section id="kanaele">
+<p class="hinweis">Eigene Übersicht ohne Empfehlungen von YouTube: Kanäle ankreuzen, dann
+„Meine Videos“ öffnen und die Adresse als Lesezeichen speichern.</p>
+<button type="button" class="knopf" id="alle-waehlen">Alle angezeigten Kanäle ankreuzen</button>
+<button type="button" class="knopf leeren">Auswahl leeren</button>
 <p class="stand">{{STAND}}</p>
 <div class="schalter" role="group" aria-label="Sprache">{{BUTTONS}}</div>
 <div class="schalter sortierung" role="group" aria-label="Sortierung">{{SORT_BUTTONS}}</div>
@@ -39,10 +103,13 @@
 <p class="stand" id="themen-hinweis">Themen: mehrere wählbar; gezeigt werden Kanäle mit
 mindestens einem der gewählten Themen. Ohne Auswahl alle Kanäle.</p>
 {{SECTIONS}}
+<button type="button" class="knopf haupt" id="ansehen">Meine Videos ansehen
+(<span class="anzahl-wahl">0</span>&nbsp;Kanäle)</button>
+</section>
 <p class="quelle">{{SOURCE}}.</p>
 <script>
   // Language choice: show one of the prepared views.
-  const buttons = [...document.querySelectorAll(".schalter:not(.sortierung):not(.themen) button")];
+  const buttons = [...document.querySelectorAll("button[data-view]")];
   const themeButtons = [...document.querySelectorAll(".themen button")];
   const sortButtons = [...document.querySelectorAll(".sortierung button")];
   const views = [...document.querySelectorAll(".ansicht")];
@@ -78,7 +145,7 @@ mindestens einem der gewählten Themen. Ohne Auswahl alle Kanäle.</p>
   for (const button of sortButtons) {
     button.addEventListener("click", () => {
       press(sortButtons, button);
-      for (const body of document.querySelectorAll("tbody")) {
+      for (const body of document.querySelectorAll(".ansicht tbody")) {
         body.append(...[...body.rows].sort(compare(button.dataset.sort)));
       }
     });
@@ -113,6 +180,183 @@ mindestens einem der gewählten Themen. Ohne Auswahl alle Kanäle.</p>
       filterThemes();
     });
   }
+  // ---- Personal selection: the codes of the chosen channels stand in the address
+  // (#kanaele=…, four characters each, sorted: the same channels give the same address).
+  // Nothing is stored or sent; browsers do not send the part after # to the server.
+  const DATA = {{DATA}};
+  const KEY = "kanaele";
+  const PAGE = 200;
+  const boxes = [...document.querySelectorAll('.ansicht input[type="checkbox"]')];
+  const areaButtons = [...document.querySelectorAll("button[data-bereich]")];
+  const lengthButtons = [...document.querySelectorAll("button[data-laenge]")];
+  const orderButtons = [...document.querySelectorAll("button[data-folge]")];
+  const byId = id => document.getElementById(id);
+  const chosen = new Set();
+  const state = {area: "kanaele", length: "alle", order: "zeit", shown: PAGE};
+  // The page that embeds this one (same domain), else this page itself.
+  const host = (() => {
+    try {
+      return window.parent.location.origin === location.origin ? window.parent : window;
+    } catch {
+      return window;
+    }
+  })();
+  const code = () => [...chosen].sort().join("");
+  const link = () => {
+    const url = new URL(host.location.href);
+    url.hash = chosen.size ? `${KEY}=${code()}` : "";
+    return url.href;
+  };
+  function readAddress() {
+    const text = new URLSearchParams(host.location.hash.slice(1)).get(KEY) ?? "";
+    chosen.clear();
+    // unknown codes stay in the selection: a channel may only be missing for a while
+    for (const part of text.match(new RegExp(`[A-Za-z0-9_-]{${DATA.code}}`, "g")) ?? []) {
+      chosen.add(part);
+    }
+  }
+  const writeAddress = () => host.history.replaceState(host.history.state, "", link());
+  const known = () => [...chosen].filter(c => Object.hasOwn(DATA.kanaele, c));
+
+  const time = new Intl.DateTimeFormat("de-DE", {timeZone: "Europe/Berlin", weekday: "short",
+    day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"});
+  const count = new Intl.NumberFormat("de-DE");
+  const cell = (content, name) => {
+    const node = document.createElement("td");
+    if (name) node.className = name;
+    node.append(content);
+    return node;
+  };
+  function length(seconds, live) {
+    if (!seconds) return live ? "live" : "–";
+    const pad = n => String(n).padStart(2, "0");
+    const h = Math.floor(seconds / 3600), m = Math.floor(seconds / 60) % 60;
+    return (h ? `${h}:${pad(m)}` : String(m)) + `:${pad(seconds % 60)}`;
+  }
+  function videoRow([channel, id, title, published, seconds, views, live]) {
+    const row = document.createElement("tr");
+    // titles come from foreign channels: only as text, links only to YouTube
+    const anchor = document.createElement("a");
+    anchor.href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
+    anchor.target = "_blank";
+    anchor.rel = "noopener nofollow noreferrer";
+    anchor.textContent = title;
+    const titleCell = cell(anchor, "titel");
+    if (live) {
+      const tag = document.createElement("span");
+      tag.className = "grau";
+      tag.textContent = " Livestream";
+      titleCell.append(tag);
+    }
+    row.append(cell(time.format(new Date(published)).replace(",", "")),
+      cell(DATA.kanaele[channel]), titleCell, cell(length(seconds, live), "zahl"),
+      cell(views === null ? "–" : count.format(views), "zahl"));
+    return row;
+  }
+  function drawVideos() {
+    const names = known().map(c => DATA.kanaele[c]).sort((a, b) => a.localeCompare(b, "de"));
+    const missing = chosen.size - names.length;
+    byId("wahl-text").textContent = names.length
+      ? `${names.length === 1 ? "Kanal" : `${names.length} Kanäle`}: ${names.join(", ")}`
+      : "Noch keine Kanäle ausgewählt. Unter „Kanäle auswählen“ ankreuzen.";
+    byId("wahl-fehlt").hidden = !missing;
+    byId("wahl-fehlt").textContent = missing === 1
+      ? "Ein Kanal aus dieser Adresse ist zurzeit nicht in der Liste."
+      : `${missing} Kanäle aus dieser Adresse sind zurzeit nicht in der Liste.`;
+    for (const id of ["wahl-knoepfe", "wahl-hinweis", "wahl-schalter", "video-anzahl"]) {
+      byId(id).hidden = !chosen.size;
+    }
+    let videos = DATA.videos.filter(v => chosen.has(v[0])
+      && Object.hasOwn(DATA.kanaele, v[0])
+      && (state.length === "alle" || v[4] > DATA.lang_s));
+    if (state.order === "kanal") {
+      // stable sort: within a channel the newest stay first
+      videos = videos.sort((a, b) =>
+        DATA.kanaele[a[0]].localeCompare(DATA.kanaele[b[0]], "de"));
+    }
+    byId("video-anzahl").textContent = videos.length === 1 ? "1 Video"
+      : `${count.format(videos.length)} Videos`
+        + (videos.length > state.shown ? `, davon ${count.format(state.shown)} angezeigt` : "");
+    byId("video-tabelle").hidden = !videos.length;
+    byId("video-liste").replaceChildren(...videos.slice(0, state.shown).map(videoRow));
+    byId("mehr").hidden = videos.length <= state.shown;
+  }
+  function update() {
+    for (const box of boxes) box.checked = chosen.has(box.value);
+    for (const node of document.querySelectorAll(".anzahl-wahl")) {
+      node.textContent = String(known().length);
+    }
+    byId("ansehen").disabled = !chosen.size;
+    for (const node of document.querySelectorAll(".leeren")) node.disabled = !chosen.size;
+    for (const button of areaButtons) {
+      button.setAttribute("aria-pressed", String(button.dataset.bereich === state.area));
+    }
+    byId("videos").hidden = state.area !== "videos";
+    byId("kanaele").hidden = state.area !== "kanaele";
+    byId("kopiert").textContent = "";
+    if (state.area === "videos") drawVideos();
+    report();
+  }
+  function select(codes, on) {
+    for (const c of codes) on ? chosen.add(c) : chosen.delete(c);
+    state.shown = PAGE;
+    writeAddress();
+    update();
+  }
+  function show(area) {
+    state.area = area;
+    update();
+    document.body.scrollIntoView();
+  }
+  for (const box of boxes) box.addEventListener("change", () => select([box.value], box.checked));
+  for (const button of areaButtons) {
+    button.addEventListener("click", () => show(button.dataset.bereich));
+  }
+  byId("ansehen").addEventListener("click", () => show("videos"));
+  byId("alle-waehlen").addEventListener("click", () => {
+    const view = views.find(v => !v.hidden);
+    select([...view.querySelectorAll("tbody tr:not([hidden]) input")].map(b => b.value), true);
+  });
+  for (const node of document.querySelectorAll(".leeren")) {
+    node.addEventListener("click", () => select([...chosen], false));
+  }
+  for (const button of lengthButtons) {
+    button.addEventListener("click", () => {
+      press(lengthButtons, button);
+      Object.assign(state, {length: button.dataset.laenge, shown: PAGE});
+      update();
+    });
+  }
+  for (const button of orderButtons) {
+    button.addEventListener("click", () => {
+      press(orderButtons, button);
+      Object.assign(state, {order: button.dataset.folge, shown: PAGE});
+      update();
+    });
+  }
+  byId("mehr").addEventListener("click", () => {
+    state.shown += PAGE;
+    update();
+  });
+  byId("kopieren").addEventListener("click", async () => {
+    let done = true;
+    try {
+      await host.navigator.clipboard.writeText(link());
+    } catch {
+      done = false;
+    }
+    byId("kopiert").textContent = done ? "Link kopiert."
+      : "Bitte die Adresse aus der Adresszeile kopieren.";
+    report();
+  });
+  function open() {
+    readAddress();
+    state.area = chosen.size ? "videos" : "kanaele";
+    state.shown = PAGE;
+    update();
+  }
+  host.addEventListener("hashchange", open);
+  open();
   window.addEventListener("load", report);
   let width = document.body.clientWidth;
   window.addEventListener("resize", () => {

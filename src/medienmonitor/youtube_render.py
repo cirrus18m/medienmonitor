@@ -17,7 +17,7 @@ from pathlib import Path
 import plotly.graph_objects as go
 
 from medienmonitor.render import PLOTLY_SRC, _json, _layout
-from medienmonitor.youtube import ALL_THEMES, THEMES, TOP_N
+from medienmonitor.youtube import ALL_THEMES, CODE_LENGTH, PAGES_PER_CHANNEL, THEMES, TOP_N
 
 # Groups: color AND symbol differ (readable without colors), colors of deutschlandmonitor.
 GROUPS = (
@@ -309,6 +309,8 @@ def _channel_table(channels: list[dict], both: bool) -> str:
         kind = "Neue Medien" if c["lager"] == "alternativ" else ART_LABELS.get(c["art"], c["art"])
         rows.append(
             f"<tr{data}>"
+            f'<td><input type="checkbox" value="{escape(c["code"])}" '
+            f'aria-label="{escape(c["name"])} auswählen"></td>'
             f'<td><a href="{escape(c["url"])}" target="_blank" '
             f'rel="noopener nofollow noreferrer">{escape(c["name"])}</a>{handle}{tag}</td>'
             f"<td>{escape(c['land'])}</td>"
@@ -323,7 +325,7 @@ def _channel_table(channels: list[dict], both: bool) -> str:
             "</tr>"
         )
     return (
-        '<div class="scroll"><table><thead><tr><th>Kanal</th><th>Land</th><th>Art</th>'
+        '<div class="scroll"><table><thead><tr><th>Wahl</th><th>Kanal</th><th>Land</th><th>Art</th>'
         '<th>Spektrum</th><th>Themen</th><th class="zahl">Abonnenten</th>'
         '<th class="zahl">Veränderung</th><th class="zahl">in %</th>'
         '<th class="zahl">Videos</th>'
@@ -336,6 +338,28 @@ def _channel_table(channels: list[dict], both: bool) -> str:
 def _in_view(channel: dict, view: str) -> bool:
     """Multilingual channels appear in every view: their videos count by video language."""
     return view == "alle" or channel["sprache"] in (view, "mehrsprachig")
+
+
+def _selection_data(payload: dict) -> dict:
+    """Data of the personal selection (kanaele.html): channels by code and all videos as
+    short lists [code, id, title, time, seconds, views, live], newest first."""
+    return {
+        "code": CODE_LENGTH,
+        "lang_s": payload["mindestdauer_min"] * 60,
+        "kanaele": {c["code"]: c["name"] for c in payload["kanaele"]},
+        "videos": [
+            [
+                v["code"],
+                v["video_id"],
+                v["titel"],
+                v["veroeffentlicht"],
+                v["dauer_s"],
+                v["aufrufe"],
+                int(v["live"]),
+            ]
+            for v in payload["alle_videos"]
+        ],
+    }
 
 
 def render_channels_html(payload: dict) -> str:
@@ -393,11 +417,17 @@ def render_channels_html(payload: dict) -> str:
     template = (Path(__file__).parent / "kanaele_template.html").read_text(encoding="utf-8")
     return (
         template.replace("{{STAND}}", escape(numbers))
+        .replace("{{STAND_KURZ}}", escape(_stand(payload)))
+        .replace("{{TAGE}}", str(payload["fenster_tage"]))
+        .replace("{{MINUTEN}}", str(payload["mindestdauer_min"]))
+        .replace("{{HOECHSTENS}}", str(PAGES_PER_CHANNEL * 50))
         .replace("{{THEME_BUTTONS}}", theme_buttons)
         .replace("{{BUTTONS}}", buttons)
         .replace("{{SORT_BUTTONS}}", sort_buttons)
         .replace("{{SECTIONS}}", "\n".join(views))
         .replace("{{SOURCE}}", escape(SOURCE))
+        # last: titles come from foreign channels and must not be searched for {{…}}
+        .replace("{{DATA}}", _json(_selection_data(payload)))
     )
 
 

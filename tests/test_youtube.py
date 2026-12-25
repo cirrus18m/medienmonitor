@@ -411,3 +411,40 @@ def test_theme_lists_are_own_top_lists():
     assert 'data-themen="Finanzen|Gesellschaft"' in channels_html
     assert "<td>Finanzen, Gesellschaft</td>" in channels_html
     assert 'data-thema="Natur"' in channels_html
+
+
+def test_all_videos_are_unfiltered_and_newest_first():
+    c = channel(kanal_id="UCabcdef")
+    videos = [
+        (video(video_id="alt", veroeffentlicht=NOW - timedelta(days=11)), c),
+        (video(video_id="kurz", dauer_s=30, veroeffentlicht=NOW - timedelta(days=3)), c),
+        (video(video_id="live", live=True, veroeffentlicht=NOW - timedelta(hours=1)), c),
+        (video(video_id="news", titel="tagesschau 20:00 Uhr"), c),
+    ]
+    payload = youtube.build_payload(videos, NOW)
+    assert [v["video_id"] for v in payload["alle_videos"]] == ["live", "news", "kurz"]
+    assert {v["code"] for v in payload["alle_videos"]} == {"abcd"}
+    assert payload["kanaele"][0]["code"] == "abcd"
+
+
+def test_same_channel_code_is_rejected(tmp_path):
+    line = "  - {{name: {}, kanal_id: {}, land: DE, art: x, lager: mitte, spektrum: mitte}}\n"
+    path = tmp_path / "youtube.yaml"
+    path.write_text("kanaele:\n" + line.format("A", "UCabcd1") + line.format("B", "UCabcd2"))
+    with pytest.raises(ValueError, match="gleiches Kürzel abcd"):
+        youtube.load_channels(path)
+
+
+def test_selection_data_on_channel_page():
+    hostile = "</script><script>alert(1)</script> {{SOURCE}}"
+    c = channel(name="<i>K</i>", kanal_id="UCab-_xyz")
+    payload = youtube.build_payload([(video(titel=hostile, live=True), c)], NOW)
+    html = youtube_render.render_channels_html(payload)
+    assert "<script>alert(1)" not in html and "<i>K</i>" not in html
+    data = json.loads(html.split("const DATA = ", 1)[1].split(";\n", 1)[0])
+    assert data["kanaele"] == {"ab-_": "<i>K</i>"} and data["code"] == 4 and data["lang_s"] == 480
+    code, video_id, title, _, seconds, views, live = data["videos"][0]
+    assert (code, video_id, title) == ("ab-_", "v1", hostile)
+    assert (seconds, views, live) == (3600, 50_000, 1)
+    assert 'value="ab-_"' in html and 'aria-label="&lt;i&gt;K&lt;/i&gt; auswählen"' in html
+    assert "{{" not in html.replace(hostile.split("> ")[1], "")

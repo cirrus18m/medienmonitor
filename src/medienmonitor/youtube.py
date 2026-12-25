@@ -30,11 +30,13 @@ TIMEOUT_S = 20.0
 WINDOW_DAYS = 10
 TOP_N = 50
 MAX_PER_CHANNEL = 3  # per list, so that a few busy channels do not fill it
+PAGES_PER_CHANNEL = 5  # of 50 uploads each: at most the 250 newest per channel
 MIN_DURATION_S = 8 * 60  # interviews, talks and documentaries, no news clips or Shorts
-SCHEMA = 4
+SCHEMA = 5
 # Topic labels of the channels (field "themen" in youtube.yaml, several possible).
 THEMES = ("Technik", "Innenpolitik", "Geopolitik", "Gesellschaft", "Finanzen", "Natur")
 ALL_THEMES = "alle"
+CODE_LENGTH = 4  # characters per channel in the address of a selection
 LANGUAGES = ("de", "en")  # choices of the chart; "alle" = both
 LISTS = ("de", "en", "alle")
 # sort keys of the lists (fields of a list entry)
@@ -93,6 +95,13 @@ class Channel:
     def url(self) -> str:
         return f"https://www.youtube.com/channel/{self.kanal_id}"
 
+    @property
+    def code(self) -> str:
+        """Short name in the address of a personal selection: the first four characters of
+        the channel id after "UC". Never changes, so saved bookmarks stay valid when
+        channels are added or removed; load_channels checks that it is unique."""
+        return self.kanal_id[2 : 2 + CODE_LENGTH]
+
 
 def load_channels(path: Path) -> list[Channel]:
     """Active channels with an id."""
@@ -113,6 +122,11 @@ def load_channels(path: Path) -> list[Channel]:
         channel = Channel(**entry)
         if channel.aktiv and channel.kanal_id.startswith("UC"):
             channels.append(channel)
+    names: dict[str, str] = {}
+    for channel in channels:
+        other = names.setdefault(channel.code, channel.name)
+        if other != channel.name:
+            raise ValueError(f"{channel.name} und {other}: gleiches Kürzel {channel.code}")
     return channels
 
 
@@ -290,7 +304,9 @@ class YouTubeApi:
             raise YouTubeError(f"{path}: HTTP {response.status_code} ({reason})")
         return response.json()
 
-    def recent_ids(self, channel: Channel, since: datetime, max_pages: int = 5) -> list[str]:
+    def recent_ids(
+        self, channel: Channel, since: datetime, max_pages: int = PAGES_PER_CHANNEL
+    ) -> list[str]:
         """Ids of the uploads published after ``since`` (newest first)."""
         ids: list[str] = []
         token = None
@@ -451,9 +467,11 @@ def build_payload(
         "listen": lists,
         "themen": list(THEMES),
         "listen_themen": theme_lists,
+        "alle_videos": all_videos(videos, now),
         "kanaele": [
             {
                 "name": c.name,
+                "code": c.code,
                 "url": c.url,
                 "handle": c.handle,
                 "sprache": c.sprache,
@@ -470,6 +488,26 @@ def build_payload(
             for c in sorted(channels, key=lambda c: c.name.casefold())
         ],
     }
+
+
+def all_videos(videos: list[tuple[Video, Channel]], now: datetime) -> list[dict]:
+    """Every upload of the last WINDOW_DAYS, newest first and without any filter or
+    ranking (also short videos, livestreams and news): for the personal selection."""
+    since = now - timedelta(days=WINDOW_DAYS)
+    recent = [(v, c) for v, c in videos if v.veroeffentlicht >= since]
+    recent.sort(key=lambda item: item[0].veroeffentlicht, reverse=True)
+    return [
+        {
+            "code": channel.code,
+            "video_id": video.video_id,
+            "titel": video.titel,
+            "veroeffentlicht": video.veroeffentlicht.isoformat(timespec="minutes"),
+            "dauer_s": video.dauer_s,
+            "aufrufe": video.aufrufe,
+            "live": video.live,
+        }
+        for video, channel in recent
+    ]
 
 
 def fetch(channels: list[Channel], api: YouTubeApi, now: datetime):

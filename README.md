@@ -85,6 +85,14 @@ interpoliert linear. Einträge fallen nach 11 Tagen heraus (API-Bedingungen: hö
   private Medienhäuser; unabhängige Kanäle, Organisationen und neue Medien) eine Tabelle
   mit Abonnenten und Zahl der Videos.
 
+**Eigene Auswahl** (`kanaele.html`, „Meine Videos“): Wer Kanäle ankreuzt, bekommt alle ihre
+Uploads der letzten 10 Tage ohne Filter und Rangfolge (`alle_videos` in `youtube.json`,
+höchstens `PAGES_PER_CHANNEL` × 50 je Kanal). Die Auswahl steht in der Adresse der
+einbettenden Seite, z. B. `youtube-kanaele.html#kanaele=4zcMO7ko`: je Kanal die vier Zeichen
+nach „UC“ in der Kanal-ID (`Channel.code`), sortiert. Lesezeichen bleiben so gültig, wenn
+Kanäle dazukommen oder wegfallen; `load_channels` meldet doppelte Kürzel. Es wird nichts
+gespeichert.
+
 Die Sprache kommt aus `youtube.yaml` (`sprache`: de, en, mehrsprachig); nur bei
 mehrsprachigen Kanälen zählt die Sprache des Videos. Gespeichert werden nur der aktuelle
 Stand und die Zwischenstände für den ersten Tag, keine Historie. Ohne Schlüssel: `--beispiel` (erfundene Videos). Der Workflow „Abruf“

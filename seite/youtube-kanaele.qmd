@@ -12,6 +12,11 @@ auf komplexere Themen** zugänglich zu machen – von Medienhäusern über unabh
 Kanäle bis zu neuen Medien, auf Deutsch und auf Englisch. Die Aufnahme eines Kanals ist
 keine Empfehlung seiner Inhalte.
 
+**Eigene Übersicht ohne Empfehlungen:** Kanäle ankreuzen, „Meine Videos“ öffnen und die
+Adresse als Lesezeichen speichern. Dann erscheinen alle Videos dieser Kanäle aus den letzten
+10 Tagen, die neuesten zuerst. Was in der Liste steht, bestimmt die eigene Auswahl und nicht
+der Algorithmus von YouTube.
+
 **Fehlt ein Kanal?** Vorschläge nehmen wir gerne auf – über die Kontaktadresse im
 [Impressum](impressum.qmd).
 
@@ -40,6 +45,12 @@ keine Empfehlung seiner Inhalte.
   sich ausdrücklich gegen etablierte Medien.
 * **Spektrum:** eine eigene, grobe Einschätzung; „–“ heißt, der Kanal lässt sich nicht
   sinnvoll einordnen.
+* **Eigene Auswahl:** Jeder Kanal hat ein festes Kürzel aus vier Zeichen seiner
+  YouTube-Kennung. Die Kürzel der gewählten Kanäle stehen am Ende der Adresse, hinter dem
+  Zeichen „#“. Dieselben Kanäle ergeben immer dieselbe Adresse. Diesen Teil sendet der Browser
+  nicht an den Server; die Auswahl wird nirgends gespeichert. „Meine Videos“ zeigt auch kurze
+  Videos, Livestreams und Nachrichten, höchstens die 250 neuesten je Kanal, und wird etwa
+  alle 3 Stunden erneuert.
 * **Abonnenten** und **Videos** kommen von YouTube (Data API). Gezählt werden Videos der
   letzten 10 Tage, die länger als 8 Minuten sind – ohne Livestreams und regelmäßige
   Nachrichtensendungen.
