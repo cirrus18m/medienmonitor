@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1400,
+ "naechste_nr": 1405,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-26T16:53:28+00:00",
-   "anzahl": 235,
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 236,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-26T03:07:49+00:00",
-   "anzahl": 155,
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 156,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -9070,8 +9070,8 @@
    "name": "US-Kurs gegenüber Kuba",
    "beschreibung": "Einschätzungen zu möglicher US-Militäraktion und Regimewechsel in Kuba.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2026-12-26T16:53:28+00:00",
-   "anzahl": 10,
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10546,8 +10546,8 @@
    "name": "Kabinett Siegmund in Sachsen-Anhalt",
    "beschreibung": "Zusammensetzung und Ausrichtung der neuen Landesregierung unter Ulrich Siegmund.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-26T03:07:49+00:00",
-   "anzahl": 8,
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -11257,8 +11257,8 @@
    "name": "Streit um Deutungen von Weihnachten",
    "beschreibung": "Debatten über politische Deutungen und Symbole des Weihnachtsfests.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-26T16:53:28+00:00",
-   "anzahl": 11,
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -12593,6 +12593,51 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T1400": {
+   "name": "Künstliche Intelligenz und Menschenbild",
+   "beschreibung": "Debatte darüber, wie die Entwicklung der Künstlichen Intelligenz die Rolle des Menschen verändert.",
+   "erstellt": "2026-12-26T20:58:23+00:00",
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1401": {
+   "name": "Nachfolge im Bundespräsidentenamt",
+   "beschreibung": "Debatte über mögliche Nachfolger von Bundespräsident Steinmeier und deren Auftritte.",
+   "erstellt": "2026-12-26T20:58:23+00:00",
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1402": {
+   "name": "Schüsse und Gewalttaten in Sachsen",
+   "beschreibung": "Schüsse vor einem Dönerimbiss in Dresden und weitere Gewalttaten in Sachsen.",
+   "erstellt": "2026-12-26T20:58:23+00:00",
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1403": {
+   "name": "Drei Jahre Regierung Milei",
+   "beschreibung": "Bilanz der ersten drei Amtsjahre von Argentiniens Präsident Javier Milei.",
+   "erstellt": "2026-12-26T20:58:23+00:00",
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1404": {
+   "name": "Neujahrsfeiern in Russland",
+   "beschreibung": "Bericht darüber, wie die Menschen in Russland den Jahreswechsel feiern.",
+   "erstellt": "2026-12-26T20:58:23+00:00",
+   "zuletzt": "2026-12-26T20:58:23+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
   }
  }
 }
