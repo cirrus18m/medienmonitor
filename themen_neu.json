@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1363,
+ "naechste_nr": 1379,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-26T03:07:49+00:00",
-   "anzahl": 232,
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 233,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -11176,8 +11176,8 @@
    "name": "Debatte über Richterwahlausschüsse",
    "beschreibung": "Der Richterbund greift aus Sorge vor AfD-Einfluss die Forderung nach Richterwahlausschüssen auf.",
    "erstellt": "2026-12-24T10:39:55+00:00",
-   "zuletzt": "2026-12-24T10:39:55+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -11257,8 +11257,8 @@
    "name": "Streit um Deutungen von Weihnachten",
    "beschreibung": "Debatten über politische Deutungen und Symbole des Weihnachtsfests.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-26T03:07:49+00:00",
-   "anzahl": 7,
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -11644,8 +11644,8 @@
    "name": "Kinofilm „Dune 3“",
    "beschreibung": "Besprechung des Films „Dune 3“.",
    "erstellt": "2026-12-25T17:51:11+00:00",
-   "zuletzt": "2026-12-25T17:51:11+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -12260,6 +12260,150 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
+  },
+  "T1363": {
+   "name": "Die Linke und die Arbeiterschaft",
+   "beschreibung": "Beitrag zum Verhältnis der Linkspartei zu Arbeitern.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1364": {
+   "name": "Gewalt durch jüdische Extremisten",
+   "beschreibung": "Beitrag über Terror, der von jüdischen Extremisten ausgeht.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1365": {
+   "name": "Krafttraining und Sterberisiko",
+   "beschreibung": "Forschungsergebnisse zur Wirkung von Krafttraining auf das Sterberisiko.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1366": {
+   "name": "Aufstieg des Dschingis Khan",
+   "beschreibung": "Historischer Beitrag darüber, wie Temüdschin zu Dschingis Khan wurde.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1367": {
+   "name": "Lebensqualität in unionsgeführten Ländern",
+   "beschreibung": "Debatte darüber, ob es sich in unionsregierten Bundesländern besser lebt.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1368": {
+   "name": "Sinkende Akzeptanz der Entwicklungshilfe",
+   "beschreibung": "Die Zustimmung zur Entwicklungshilfe geht stark zurück.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1369": {
+   "name": "Kritik am Vorgehen der Finanzämter",
+   "beschreibung": "Beitrag zum Umgang der Finanzverwaltung mit Bürgern.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1370": {
+   "name": "Schüsse in Brandenburger Therme",
+   "beschreibung": "In einer Therme in Brandenburg fallen Schüsse.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1371": {
+   "name": "Krise der europäischen Sozialdemokratie",
+   "beschreibung": "Bilanz des Jahres 2026 für die sozialdemokratischen Parteien Europas.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1372": {
+   "name": "Giffeys Warnung vor Rot-Grün-Rot",
+   "beschreibung": "Giffey warnt wegen fehlender Abgrenzung zum Linksextremismus vor einem rot-grün-roten Bündnis.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1373": {
+   "name": "Verhinderte Abschiebung einer Syrerin",
+   "beschreibung": "Eine Syrerin, deren Abschiebung mehrfach verhindert wurde, soll bei der Einreise Pässe entsorgt haben.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1374": {
+   "name": "Bayerns Förderprogramm für neue Bäume",
+   "beschreibung": "Ein millionenschweres Baumpflanzprogramm in Bayern scheitert an der Bürokratie.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1375": {
+   "name": "Ende von Dorf-Weihnachtsmärkten",
+   "beschreibung": "Beitrag über die schwindende Zukunft dörflicher Weihnachtsmärkte.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1376": {
+   "name": "Steigende Gas- und Strompreise",
+   "beschreibung": "Im Südwesten steigen die Gaspreise deutlich, auch Strom wird teurer.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1377": {
+   "name": "Pflichtbeitrag zur Finanzierung der BBC",
+   "beschreibung": "Die BBC soll nach deutschem Vorbild durch einen Pflichtbeitrag finanziert werden.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1378": {
+   "name": "Linksextreme Mobilisierung zu Silvester",
+   "beschreibung": "In Berlin mobilisieren Linksextreme zu Krawallen an Silvester.",
+   "erstellt": "2026-12-26T10:17:33+00:00",
+   "zuletzt": "2026-12-26T10:17:33+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
