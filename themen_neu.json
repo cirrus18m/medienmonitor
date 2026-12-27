@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1454,
+ "naechste_nr": 1462,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-27T00:56:34+00:00",
-   "anzahl": 153,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 154,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-27T15:27:28+00:00",
-   "anzahl": 162,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 163,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-27T00:56:34+00:00",
-   "anzahl": 47,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 48,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -12742,8 +12742,8 @@
    "name": "Vergesellschaftung von Wohnungen in Berlin",
    "beschreibung": "Debatte über Berliner Pläne zur Vergesellschaftung von Wohnungen.",
    "erstellt": "2026-12-27T00:56:34+00:00",
-   "zuletzt": "2026-12-27T00:56:34+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -12913,8 +12913,8 @@
    "name": "Böllerverbot und Silvestergewalt",
    "beschreibung": "Debatte über ein Böllerverbot und Warnungen vor Gewalt an Silvester.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2026-12-27T15:27:28+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -12922,8 +12922,8 @@
    "name": "Debatte über Zustand der Demokratie",
    "beschreibung": "Beiträge zum Zustand und Verständnis der Demokratie in Deutschland und Europa.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2026-12-27T15:27:28+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -12940,8 +12940,8 @@
    "name": "Deutung der Corona-Pandemie",
    "beschreibung": "Beiträge zur Bewertung und Aufarbeitung der Corona-Pandemie.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2026-12-27T15:27:28+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -12976,8 +12976,8 @@
    "name": "Sarrazins Forderungen zur Berliner Politik",
    "beschreibung": "Sarrazin fordert eine Haushaltssperre und ein landesweites Abschiebezentrum für Berlin.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2026-12-27T15:27:28+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -13079,6 +13079,78 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T1454": {
+   "name": "Russischer Marschflugkörper über Finnland",
+   "beschreibung": "Ein russischer Marschflugkörper flog nach Finnland, und es wird nach Absicht oder Fehler gefragt.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1455": {
+   "name": "Debatte über Staatenlosigkeit",
+   "beschreibung": "Beitrag zu rechtlicher und mentaler Staatenlosigkeit.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1456": {
+   "name": "EU-Förderung für Geschlechterforschung",
+   "beschreibung": "Beitrag zu EU-Mitteln für das Forschungsprojekt GenderTech zur Urzeit.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1457": {
+   "name": "Rubio und die Trump-Nachfolge",
+   "beschreibung": "US-Außenminister Rubio rückt der Nachfolge Trumps näher.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1458": {
+   "name": "KI und globale Machtordnung",
+   "beschreibung": "Beitrag zu den Folgen Künstlicher Intelligenz für Macht, Konflikte und die Weltordnung.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1459": {
+   "name": "Festnahme eines islamistischen Gefährders",
+   "beschreibung": "Behörden nehmen einen als islamistischen Gefährder eingestuften Deutsch-Afghanen am Flughafen fest.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1460": {
+   "name": "Versuchte Abschiebung einer irakischen Familie",
+   "beschreibung": "Die Kirche kritisiert das Vorgehen der Behörden bei der versuchten Abschiebung einer irakischen Familie.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1461": {
+   "name": "Debatte über Rechtsextremismus in der DDR",
+   "beschreibung": "Beitrag zur Frage, wie rechts die DDR war.",
+   "erstellt": "2026-12-27T20:45:50+00:00",
+   "zuletzt": "2026-12-27T20:45:50+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
