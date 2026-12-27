@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1432,
+ "naechste_nr": 1435,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -961,8 +961,8 @@
    "name": "Umgang mit der AfD",
    "beschreibung": "Debatte über Ausgrenzung, Brandmauer und Positionen der AfD.",
    "erstellt": "2026-11-29T19:24:56+00:00",
-   "zuletzt": "2026-12-27T00:56:34+00:00",
-   "anzahl": 158,
+   "zuletzt": "2026-12-27T07:23:54+00:00",
+   "anzahl": 159,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -10546,8 +10546,8 @@
    "name": "Kabinett Siegmund in Sachsen-Anhalt",
    "beschreibung": "Zusammensetzung und Ausrichtung der neuen Landesregierung unter Ulrich Siegmund.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-26T20:58:23+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-27T07:23:54+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -12616,8 +12616,8 @@
    "name": "Schüsse und Gewalttaten in Sachsen",
    "beschreibung": "Schüsse vor einem Dönerimbiss in Dresden und weitere Gewalttaten in Sachsen.",
    "erstellt": "2026-12-26T20:58:23+00:00",
-   "zuletzt": "2026-12-26T20:58:23+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-27T07:23:54+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -12841,8 +12841,8 @@
    "name": "Russische Drohne über Polen",
    "beschreibung": "Eine russische Drohne dringt in den polnischen Luftraum ein und das Militär sucht Trümmer.",
    "erstellt": "2026-12-27T00:56:34+00:00",
-   "zuletzt": "2026-12-27T00:56:34+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-27T07:23:54+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -12881,6 +12881,33 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T1432": {
+   "name": "Übernahmen deutscher Firmen durch Ausländer",
+   "beschreibung": "Ausländische Investoren kaufen in wachsendem Umfang deutsche Unternehmen.",
+   "erstellt": "2026-12-27T07:23:54+00:00",
+   "zuletzt": "2026-12-27T07:23:54+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1433": {
+   "name": "Münchner Debatte über Gewalt gegen Frauen",
+   "beschreibung": "Debatte über die Aussage der Stadt München zum Zusammenhang zwischen Migration und Gewalt gegen Frauen.",
+   "erstellt": "2026-12-27T07:23:54+00:00",
+   "zuletzt": "2026-12-27T07:23:54+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1434": {
+   "name": "Kritik an Subventionen der Bundesregierung",
+   "beschreibung": "Beitrag, der die Subventionspolitik der Bundesregierung kritisiert.",
+   "erstellt": "2026-12-27T07:23:54+00:00",
+   "zuletzt": "2026-12-27T07:23:54+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
   }
  }
 }
