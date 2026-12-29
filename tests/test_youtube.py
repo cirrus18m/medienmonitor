@@ -262,6 +262,10 @@ def test_render_escapes_titles_and_groups(tmp_path):
     assert data["metrics"] == list(youtube.METRICS)
     for metric, label, _, _ in youtube_render.METRICS:
         figure = data["views"]["de"]["alle"][metric]["figure"]
+        if metric == "aufrufe_erster_tag":  # bars, linear from 0
+            assert figure["layout"]["xaxis"]["title"]["text"] == label
+            assert figure["layout"]["xaxis"]["range"][0] == 0
+            continue
         assert figure["layout"]["yaxis"]["type"] == "log"
         assert figure["layout"]["yaxis"]["title"]["text"] == f"{label} (logarithmisch)"
     assert data["views"]["de"]["alle"]["aufrufe_erster_tag"]["rows"] == []
@@ -272,6 +276,25 @@ def test_render_escapes_titles_and_groups(tmp_path):
     assert "öffentlich-rechtlich" in channels
     youtube_render.write_html(payload, tmp_path)
     assert {p.name for p in tmp_path.iterdir()} == {"youtube.html", "kanaele.html"}
+
+
+def test_first_day_is_a_bar_chart_with_rank_one_on_top():
+    base = {"dauer_s": 900, "aufrufe": 9000, "aufrufe_je_tag": 3000, "abonnenten": None}
+    videos = [
+        {**base, "rang": 1, "titel": "A", "kanal": "Ein sehr langer Kanalname (mit Zusatz)",
+         "art": "privat", "lager": "mitte", "aufrufe_erster_tag": 5000},
+        {**base, "rang": 2, "titel": "B", "kanal": "<b>B</b>",
+         "art": "unabhaengig", "lager": "mitte", "aufrufe_erster_tag": 4000},
+    ]  # fmt: skip
+    figure = youtube_render.figure(videos, 10, "aufrufe_erster_tag", "Aufrufe am ersten Tag")
+    assert [(t.type, t.orientation, list(t.x), list(t.y)) for t in figure.data] == [
+        ("bar", "h", [5000], [1]),
+        ("bar", "h", [4000], [2]),
+    ]
+    assert figure.layout.yaxis.range == (2.5, 0.5)
+    assert figure.layout.xaxis.type != "log" and figure.layout.xaxis.range[0] == 0
+    first, second = figure.layout.yaxis.ticktext
+    assert first.endswith("…  1") and second == "&lt;b&gt;B&lt;/b&gt;  2"
 
 
 @pytest.mark.parametrize(

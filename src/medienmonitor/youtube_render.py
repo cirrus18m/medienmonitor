@@ -1,4 +1,5 @@
-"""Build youtube.html (scatter "Aufrufe über Tage online" and top list, per language) and
+"""Build youtube.html (scatter "Aufrufe über Tage online", bars for the first day, and top
+list, per language) and
 kanaele.html (overview of the channels) from youtube.json.
 
 Like grafik.html (render.py) both are embedded by deutschlandmonitor.info (iframe, same
@@ -51,6 +52,9 @@ METRICS = (
         "und fehlt bei Videos, die bei der ersten Abfrage schon älter als einen Tag waren.",
     ),
 )
+BAR_METRICS = ("aufrufe_erster_tag",)  # bars instead of the scatter over days online
+BAR_HEIGHT = 22  # px per video
+NAME_LENGTH = 24  # characters of a channel name at the bars
 LANGUAGE_LABELS = {"de": "Deutsch", "en": "Englisch", "mehrsprachig": "mehrsprachig"}
 ART_LABELS = {
     "oeffentlich": "öffentlich-rechtlich",
@@ -103,7 +107,97 @@ def subscribers_text(value: int | None) -> str:
     return number(value)
 
 
+HOVER = (
+    "<b>%{customdata[0]}. %{customdata[1]}</b><br>%{customdata[2]} "
+    "(%{customdata[6]} Abonnenten) · %{customdata[3]}<br>%{customdata[4]} "
+    "Aufrufe, %{customdata[5]} je Tag, %{customdata[7]} am ersten Tag"
+    "<extra></extra>"
+)
+
+
+def _customdata(videos: list[dict]) -> list[list]:
+    return [
+        [
+            v["rang"],
+            v["titel"],
+            v["kanal"],
+            duration_text(v["dauer_s"]),
+            number(v["aufrufe"]),
+            number(v["aufrufe_je_tag"]),
+            subscribers_text(v["abonnenten"]) or "verborgen",
+            first_day_text(v["aufrufe_erster_tag"]),
+        ]
+        for v in videos
+    ]
+
+
+def bar_figure(videos: list[dict], metric: str, title: str):
+    """One horizontal bar per video, rank 1 on top. For the first day the days online say
+    nothing; the axis is linear from 0 so that the lengths can be compared."""
+    fig = go.Figure()
+    for key, label, color, _ in GROUPS:
+        chosen = [v for v in videos if group(v) == key]
+        if not chosen:
+            continue
+        fig.add_trace(
+            go.Bar(
+                name=label,
+                orientation="h",
+                x=[v[metric] for v in chosen],
+                y=[v["rang"] for v in chosen],
+                width=0.75,
+                text=[number(v[metric]) for v in chosen],
+                textposition="outside",
+                textfont={"size": 11},
+                cliponaxis=False,
+                # hatching: groups differ without colors, too
+                marker={
+                    "color": color,
+                    "pattern": {
+                        "shape": "" if key == "medienhaus" else "/",
+                        "fgcolor": "#FFFFFF",
+                        "size": 6,
+                        "solidity": 0.15,
+                    },
+                },
+                customdata=_customdata(chosen),
+                hovertemplate=HOVER,
+            )
+        )
+    count = len(videos)
+    fig.update_layout(
+        **_layout(
+            110 + BAR_HEIGHT * count,
+            barmode="overlay",
+            legend={"orientation": "h", "x": 0, "y": 1, "yanchor": "bottom"},
+            xaxis={
+                "title": {"text": title},
+                "range": [0, 1.2 * max((v[metric] for v in videos), default=1)],
+                "tickformat": ",d",
+                "nticks": 5,
+                "fixedrange": True,
+                "automargin": True,
+            },
+            yaxis={
+                "range": [count + 0.5, 0.5],
+                "tickvals": [v["rang"] for v in videos],
+                "ticktext": [f"{escape(_short(v['kanal']))}  {v['rang']}" for v in videos],
+                "showgrid": False,
+                "fixedrange": True,
+                "automargin": True,
+            },
+        )
+    )
+    return fig
+
+
+def _short(name: str) -> str:
+    return name if len(name) <= NAME_LENGTH else name[: NAME_LENGTH - 1].rstrip(" (") + "…"
+
+
 def figure(videos: list[dict], days: int, metric: str = "aufrufe", title: str = "Aufrufe"):
+    if metric in BAR_METRICS:
+        return bar_figure(videos, metric, title)
     fig = go.Figure()
     for key, label, color, symbol in GROUPS:
         chosen = [v for v in videos if group(v) == key]
@@ -124,25 +218,8 @@ def figure(videos: list[dict], days: int, metric: str = "aufrufe", title: str = 
                     "size": 11,
                     "line": {"color": "#FFFFFF", "width": 1},
                 },
-                customdata=[
-                    [
-                        v["rang"],
-                        v["titel"],
-                        v["kanal"],
-                        duration_text(v["dauer_s"]),
-                        number(v["aufrufe"]),
-                        number(v["aufrufe_je_tag"]),
-                        subscribers_text(v["abonnenten"]) or "verborgen",
-                        first_day_text(v["aufrufe_erster_tag"]),
-                    ]
-                    for v in chosen
-                ],
-                hovertemplate=(
-                    "<b>%{customdata[0]}. %{customdata[1]}</b><br>%{customdata[2]} "
-                    "(%{customdata[6]} Abonnenten) · %{customdata[3]}<br>%{customdata[4]} "
-                    "Aufrufe, %{customdata[5]} je Tag, %{customdata[7]} am ersten Tag"
-                    "<extra></extra>"
-                ),
+                customdata=_customdata(chosen),
+                hovertemplate=HOVER,
             )
         )
     fig.update_layout(

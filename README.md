@@ -73,8 +73,8 @@ Abonnenten ab und schreibt:
   `aufrufe_je_tag`, `aufrufe_erster_tag`) die 50 ersten Videos der letzten 10 Tage, die länger als 8 Minuten sind, höchstens 3 je Kanal; ohne Livestreams
   und Nachrichtensendungen (Titelmuster in `youtube.py` und je Kanal im Feld
   `ausschliessen`), dazu die Kanalliste.
-* `youtube.html` – Aufrufe, Aufrufe je Tag oder Aufrufe am ersten Tag (logarithmisch) über
-  „Tage online“ und die Top-Liste, mit Umschaltern für Sprache und Sortierung.
+* `youtube.html` – Aufrufe oder Aufrufe je Tag (logarithmisch) über „Tage online“, Aufrufe am
+  ersten Tag als Balkendiagramm, dazu die Top-Liste, mit Umschaltern für Sprache und Sortierung.
 
 „Aufrufe am ersten Tag“ gibt YouTube nicht an: Jeder Lauf merkt sich in
 `youtube-zwischenstand.json` (Workflow: Actions-Cache, nicht im Branch `daten`) die
