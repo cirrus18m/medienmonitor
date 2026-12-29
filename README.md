@@ -96,10 +96,43 @@ gespeichert.
 Die Sprache kommt aus `youtube.yaml` (`sprache`: de, en, mehrsprachig); nur bei
 mehrsprachigen Kanälen zählt die Sprache des Videos. Gespeichert werden nur der aktuelle
 Stand und die Zwischenstände für den ersten Tag, keine Historie. Ohne Schlüssel: `--beispiel` (erfundene Videos). Der Workflow „Abruf“
-führt das alle 3 Stunden aus (Secret `YOUTUBE_API_KEY`) und lädt `youtube.html` und
+führt das aus, wenn der letzte erfolgreiche Abruf rund 3 Stunden her ist
+(`youtube-abruf.json` im Branch `daten`, enthält nur den Zeitpunkt; sofort mit der Option
+`youtube_sofort`; Secret `YOUTUBE_API_KEY`) und lädt `youtube.html` und
 `kanaele.html` mit hoch. Vorlagen für die deutschlandmonitor-Seiten (Menü „Medienmonitor“:
 Text-Medien, Video-Medien, YouTube-Kanäle): `seite/medienmonitor.qmd`,
 `seite/medienmonitor-video.qmd` und `seite/youtube-kanaele.qmd`.
+
+## Pünktlicher Start
+
+GitHub startet geplante Läufe oft verspätet oder gar nicht (25.–30.11.2026: 16 statt rund
+130). Pünktlicher wird es, wenn ein externer Zeitplandienst den Workflow „Abruf“ startet.
+Der GitHub-Zeitplan bleibt als Reserve aktiv. Mehrere Läufe gleichzeitig verhindert
+`concurrency`.
+
+1. Unter GitHub → Settings → Developer settings → Fine-grained personal access tokens ein
+   Token anlegen: nur Repository `cirrus18m/medienmonitor`, Berechtigung „Actions: Read and
+   write“, sonst keine zusätzliche, mit Ablaufdatum. Es kann auch Läufe abbrechen und Workflows
+   abschalten. Deshalb nur beim Zeitplandienst als geheimen Wert speichern, nie im Repo.
+2. Beim Zeitplandienst jede Stunde (z. B. Minute 47) diese Anfrage einrichten:
+
+   ```
+   POST https://api.github.com/repos/cirrus18m/medienmonitor/actions/workflows/abruf.yml/dispatches
+   Accept: application/vnd.github+json
+   Authorization: Bearer <TOKEN>
+   Content-Type: application/json
+   User-Agent: abruf-zeitplan
+
+   {"ref": "main"}
+   ```
+
+3. Einmal testen: Bei einem Antwortcode 2xx hat GitHub den Start angenommen. Danach unter
+   Actions prüfen, ob der Lauf mit dem Auslöser `workflow_dispatch` erscheint. Beim
+   Zeitplandienst Benachrichtigungen bei Fehlern einschalten und das Ablaufdatum des Tokens
+   vormerken.
+
+`youtube_sofort` dabei nicht setzen. Ein YouTube-Abruf kostet rund 200 der 10.000
+kostenlosen Einheiten pro Tag; fehlgeschlagene Abrufe werden beim nächsten Lauf wiederholt.
 
 ## Stand
 
