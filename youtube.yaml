@@ -13,13 +13,17 @@
 #             und neue Medien“
 #   lager     wie in feeds.yaml: links | mitte | rechts | alternativ
 #   spektrum  links | mitte-links | mitte | mitte-rechts | rechts | unklar
-#   themen    Liste aus Technik, Innenpolitik, Geopolitik, Gesellschaft, Finanzen, Natur
+#   themen    Liste aus Technik, Innenpolitik, Geopolitik, Gesellschaft, Finanzen
 #             (mehrere möglich); Filter der YouTube-Seiten. Am 28.11.2026 nach
 #             Kanalbeschreibung und den letzten Videotiteln eingeordnet (Vorschlag, bitte
 #             bei Bedarf anpassen). Innenpolitik = Parteien, Wahlen, Regierung, Haushalt
 #             eines Landes (gleich welches); Geopolitik = Kriege, Bündnisse,
 #             Großmächte. Beide Labels, wenn unter den letzten 15 Videos jeweils etwa drei
 #             oder mehr dazu passen (Stand 28.11.2026)
+#             Finanzen nur, wenn Geld, Börse, Schulden oder Geldpolitik der
+#             Schwerpunkt des Kanals ist (mindestens etwa die Hälfte der letzten 15 langen
+#             Videos); übergreifende Kanäle bekommen Gesellschaft (Stand 29.12.2026).
+#             Von Hand zusätzlich Finanzen: Wohlstand für Alle, INDUSTRIEMAGAZIN
 #   aktiv     false = wird nicht abgerufen (Grund als Kommentar)
 #
 #   ausschliessen  reguläre Ausdrücke auf den Titel (Groß-/Kleinschreibung egal) für
@@ -104,6 +108,16 @@ kanaele:
     spektrum: mitte-rechts
     themen: [Innenpolitik, Geopolitik]
 
+  - name: Simplicissimus
+    kanal_id: UCKGMHVipEvuZudhHD05FOYA
+    handle: "@Simplicissimus"
+    sprache: de
+    land: DE
+    art: privat   # gehört seit 01.01.2025 zu Electrify; 06.10.2019 bis 15.05.2022 bei funk
+    lager: mitte
+    spektrum: mitte
+    themen: [Gesellschaft]
+
   - name: Markus Lanz
     kanal_id: ""
     handle: ""
@@ -145,16 +159,6 @@ kanaele:
     spektrum: mitte-links
     themen: [Innenpolitik]
 
-  - name: Simplicissimus
-    kanal_id: UCKGMHVipEvuZudhHD05FOYA
-    handle: "@Simplicissimus"
-    sprache: de
-    land: DE
-    art: unabhaengig
-    lager: mitte
-    spektrum: mitte
-    themen: [Gesellschaft]
-
   - name: Rezo
     kanal_id: UCvU1c8D5n1Rue3NFRu0pJSw
     handle: ""   # Kanal "Rezo ja lol ey" (1,6 Mio.); der Kanal "rezo" (@rezomusik) ist seit 2019 still
@@ -184,7 +188,7 @@ kanaele:
     art: unabhaengig
     lager: links
     spektrum: links
-    themen: [Finanzen, Innenpolitik]
+    themen: [Finanzen, Innenpolitik, Gesellschaft]
 
   - name: '{ungeskriptet} by Ben'
     kanal_id: UCjkSqbf8E4MybdYmfhlW10A
@@ -236,7 +240,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Innenpolitik, Finanzen]
+    themen: [Innenpolitik, Gesellschaft]
     ausschliessen:
       - 'TE Wecker'
 
@@ -310,7 +314,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: rechts
-    themen: [Finanzen, Innenpolitik, Geopolitik]
+    themen: [Innenpolitik, Geopolitik, Gesellschaft]
 
   - name: AUF1
     kanal_id: UChkELlk5GBaUCVx8-94IK_Q
@@ -351,7 +355,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Gesellschaft, Finanzen]
+    themen: [Gesellschaft]
     aktiv: false   # 24.11.2026: neuestes Video vom 05.12.2025
 
   - name: Daniele Ganser
@@ -424,7 +428,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Innenpolitik, Geopolitik, Finanzen]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: 'Salim Samatou'
     kanal_id: UCs05VH8MBAaX_cNXlrYIZkA
@@ -484,7 +488,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Gesellschaft, Finanzen]
+    themen: [Gesellschaft]
 
   - name: 'INDUSTRIEMAGAZIN'
     kanal_id: UCO7kohVnA8VzILzsnagXDHw
@@ -604,7 +608,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Finanzen, Gesellschaft]
+    themen: [Gesellschaft]
 
   - name: 'Cashkurs.com (Dirk Müller)'
     kanal_id: UCeKWO9gvmAyoPiEuaIwnGHQ
@@ -694,7 +698,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Finanzen]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'Flavio von Witzleben'
     kanal_id: UCOnyot4cXF5C7OmNXL_kbeA
@@ -744,7 +748,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Finanzen, Innenpolitik]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'Patrik Baab'
     kanal_id: UCHy1O_b9DSGDrlTSg5ZnSaw
@@ -784,7 +788,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: unklar
-    themen: [Geopolitik, Finanzen]
+    themen: [Geopolitik]
 
   - name: 'GZT'
     kanal_id: UClWewRX7n_IY3mBbxmttR5Q
@@ -836,7 +840,7 @@ kanaele:
     art: organisation
     lager: mitte
     spektrum: unklar
-    themen: [Gesellschaft, Technik, Natur]
+    themen: [Gesellschaft, Technik]
 
   - name: 'Hotel Matze'
     kanal_id: UCjRo7YkneL44wPDUW-aQoww
@@ -886,7 +890,7 @@ kanaele:
     art: unabhaengig
     lager: links
     spektrum: links
-    themen: [Finanzen, Innenpolitik]
+    themen: [Innenpolitik, Gesellschaft]
 
   - name: 'The Grayzone Deutsch'
     kanal_id: UCO5rJweBuv70ZFmnGDb8_OA
@@ -916,7 +920,7 @@ kanaele:
     art: unabhaengig
     lager: alternativ
     spektrum: links
-    themen: [Innenpolitik, Geopolitik, Finanzen]
+    themen: [Innenpolitik, Geopolitik]
 
   - name: 'Ärzte ohne Grenzen'
     kanal_id: UCATiQARrE7ft2iI0wMafVjw
@@ -966,7 +970,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Technik, Finanzen]
+    themen: [Technik]
 
   - name: 'Johnny Harris'
     kanal_id: UCmGSJVG3mCRXVOP4yZrU1Dw
@@ -976,7 +980,7 @@ kanaele:
     art: unabhaengig
     lager: mitte
     spektrum: unklar
-    themen: [Gesellschaft, Natur]
+    themen: [Gesellschaft]
 
   - name: 'Sachlich richtig (Medien-Podcast)'
     kanal_id: UC1kcTyykNZVYE9LajEA8eLw
@@ -1027,3 +1031,25 @@ kanaele:
     lager: mitte
     spektrum: unklar
     themen: [Technik, Gesellschaft]
+
+  # ---------- ergänzt am 29.12.2026 ----------
+
+  - name: 'Practical Engineering'
+    kanal_id: UCMOqf8ab-42UUQIdVoKwjlQ
+    handle: "@PracticalEngineeringChannel"
+    sprache: en
+    land: US
+    art: unabhaengig   # Bauingenieur Grady Hillhouse
+    lager: mitte
+    spektrum: unklar
+    themen: [Technik]
+
+  - name: 'Mysteriös & Komplex (Henning Laakmann)'
+    kanal_id: UCr9AOwuKnve_RIOFS--fZSQ
+    handle: "@mysteriosundkomplex"
+    sprache: de
+    land: DE
+    art: unabhaengig
+    lager: mitte
+    spektrum: unklar
+    themen: [Technik]

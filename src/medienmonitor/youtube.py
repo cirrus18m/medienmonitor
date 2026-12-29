@@ -34,7 +34,7 @@ PAGES_PER_CHANNEL = 5  # of 50 uploads each: at most the 250 newest per channel
 MIN_DURATION_S = 8 * 60  # interviews, talks and documentaries, no news clips or Shorts
 SCHEMA = 5
 # Topic labels of the channels (field "themen" in youtube.yaml, several possible).
-THEMES = ("Technik", "Innenpolitik", "Geopolitik", "Gesellschaft", "Finanzen", "Natur")
+THEMES = ("Technik", "Innenpolitik", "Geopolitik", "Gesellschaft", "Finanzen")
 ALL_THEMES = "alle"
 CODE_LENGTH = 4  # characters per channel in the address of a selection
 LANGUAGES = ("de", "en")  # choices of the chart; "alle" = both

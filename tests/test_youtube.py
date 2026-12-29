@@ -399,7 +399,7 @@ def test_theme_lists_are_own_top_lists():
     assert payload["listen"]["de"]["aufrufe"][-1]["video_id"] == "f1"
     finance = payload["listen_themen"]["Finanzen"]["de"]["aufrufe"]
     assert [(v["rang"], v["video_id"]) for v in finance] == [(1, "f1")]
-    assert payload["listen_themen"]["Natur"]["de"]["aufrufe"] == []
+    assert payload["listen_themen"]["Technik"]["de"]["aufrufe"] == []
     domestic = payload["listen_themen"]["Innenpolitik"]["de"]["aufrufe"]
     assert domestic[0]["themen"] == ["Innenpolitik"]
     html = youtube_render.render_html(payload)
@@ -410,7 +410,7 @@ def test_theme_lists_are_own_top_lists():
     channels_html = youtube_render.render_channels_html(payload)
     assert 'data-themen="Finanzen|Gesellschaft"' in channels_html
     assert "<td>Finanzen, Gesellschaft</td>" in channels_html
-    assert 'data-thema="Natur"' in channels_html
+    assert 'data-thema="Technik"' in channels_html
 
 
 def test_all_videos_are_unfiltered_and_newest_first():
