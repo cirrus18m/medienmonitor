@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1708,
+ "naechste_nr": 1716,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -14254,8 +14254,8 @@
    "name": "Kritik an staatlicher Einflussnahme",
    "beschreibung": "Meinungsbeitrag zu den Folgen wachsender Verstaatlichung für Wirtschaft und Freiheit.",
    "erstellt": "2026-12-29T12:47:03+00:00",
-   "zuletzt": "2026-12-29T20:51:25+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -15325,8 +15325,8 @@
    "name": "SPD-Austritt eines Landrats",
    "beschreibung": "Ein Landrat verlässt nach Kritik an der Brandmauer die SPD.",
    "erstellt": "2026-12-30T17:46:28+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 2,
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15365,6 +15365,78 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "politik"
+  },
+  "T1708": {
+   "name": "Debatte über Schrumpfen der Wirtschaft",
+   "beschreibung": "Beitrag zur Forderung, die Wirtschaft solle schrumpfen.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1709": {
+   "name": "Arbeitszeitkürzung in niedersächsischem SPD-Ministerium",
+   "beschreibung": "Ein SPD-geführtes Ministerium in Niedersachsen halbierte die Sollarbeitszeit einer Parteifreundin bei vollem Gehalt.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1710": {
+   "name": "Koçaks Verwendung des Begriffs „Zio“",
+   "beschreibung": "Der Linken-Politiker Koçak nutzt einen als Neonazi-Schimpfwort bezeichneten Begriff.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1711": {
+   "name": "Neujahrsansprache von Kanzler Merz",
+   "beschreibung": "Kanzler Merz äußert sich in seiner Neujahrsansprache zur Lage des Landes und zu Sachsen-Anhalt.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1712": {
+   "name": "Gerichtsurteil zu neu vermieteter Wohnung",
+   "beschreibung": "Ein Gericht erklärt das Vorgehen gegen Bewohner für rechtswidrig, obwohl die Wohnung bereits neu vermietet ist.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1713": {
+   "name": "Haushaltssperre und Jugendmedienverband",
+   "beschreibung": "Nach einer Haushaltssperre finanziert ein Jugendmedienverband Angestellte durch private Spenden.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1714": {
+   "name": "Neujahrsansprache von Ministerpräsident Siegmund",
+   "beschreibung": "Ulrich Siegmund erinnert an die Friedliche Revolution und spricht vom Einreißen einer Mauer.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1715": {
+   "name": "Geplante Gen-Z-Proteste an Silvester",
+   "beschreibung": "Die Polizei warnt vor zahlreichen für Silvester geplanten Protesten der Generation Z.",
+   "erstellt": "2026-12-30T23:45:34+00:00",
+   "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
