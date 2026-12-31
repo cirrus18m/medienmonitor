@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1716,
+ "naechste_nr": 1743,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 257,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 260,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -150,8 +150,8 @@
    "name": "Kündigung der Rundfunkstaatsverträge",
    "beschreibung": "Debatte über ZDF, Deutschlandfunk und ARD.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-30T01:55:54+00:00",
-   "anzahl": 161,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 163,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 53,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 54,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-30T01:55:54+00:00",
-   "anzahl": 102,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 105,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-29T12:47:03+00:00",
-   "anzahl": 102,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 103,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 37,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 39,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7891,8 +7891,8 @@
    "name": "Hypergamie im Punjab",
    "beschreibung": "Heiratsregel im Punjab und ihre tödlichen Folgen für Mädchen.",
    "erstellt": "2026-12-19T01:25:04+00:00",
-   "zuletzt": "2026-12-30T01:55:54+00:00",
-   "anzahl": 12,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -9072,7 +9072,7 @@
    "erstellt": "2026-12-21T15:45:41+00:00",
    "zuletzt": "2026-12-30T01:55:54+00:00",
    "anzahl": 51,
-   "zusammengelegt_in": null,
+   "zusammengelegt_in": "T1674",
    "ressort": "politik"
   },
   "T1009": {
@@ -10546,8 +10546,8 @@
    "name": "Kabinett Siegmund in Sachsen-Anhalt",
    "beschreibung": "Zusammensetzung und Ausrichtung der neuen Landesregierung unter Ulrich Siegmund.",
    "erstellt": "2026-12-23T15:51:54+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 16,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -11257,8 +11257,8 @@
    "name": "Streit um Deutungen von Weihnachten",
    "beschreibung": "Debatten über politische Deutungen und Symbole des Weihnachtsfests.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2026-12-30T09:31:31+00:00",
-   "anzahl": 22,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -12913,8 +12913,8 @@
    "name": "Böllerverbot und Silvestergewalt",
    "beschreibung": "Debatte über ein Böllerverbot und Warnungen vor Gewalt an Silvester.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2026-12-30T09:31:31+00:00",
-   "anzahl": 13,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -12922,8 +12922,8 @@
    "name": "Debatte über Zustand der Demokratie",
    "beschreibung": "Beiträge zum Zustand und Verständnis der Demokratie in Deutschland und Europa.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2026-12-30T01:55:54+00:00",
-   "anzahl": 6,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -13327,8 +13327,8 @@
    "name": "Cyberangriffe und digitale Sicherheit",
    "beschreibung": "Debatte über Angriffe auf den digitalen Staat, Chatkontrolle und mögliche Folgen.",
    "erstellt": "2026-12-28T01:20:58+00:00",
-   "zuletzt": "2026-12-30T01:55:54+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -13597,8 +13597,8 @@
    "name": "Folgen der neuen Weltordnung",
    "beschreibung": "Meinungsbeitrag zu den Kosten einer sich verändernden Weltordnung.",
    "erstellt": "2026-12-28T20:54:22+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 4,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -13624,8 +13624,8 @@
    "name": "Ende des Tankrabatts",
    "beschreibung": "Mit dem Auslaufen des Tankrabatts werden steigende Spritpreise erwartet.",
    "erstellt": "2026-12-28T20:54:22+00:00",
-   "zuletzt": "2026-12-30T09:31:31+00:00",
-   "anzahl": 5,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -14830,8 +14830,8 @@
    "name": "Militärische Nutzung des Weltraums",
    "beschreibung": "Beitrag zur militärischen Nutzung des Weltraums.",
    "erstellt": "2026-12-30T01:55:54+00:00",
-   "zuletzt": "2026-12-30T01:55:54+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15064,8 +15064,8 @@
    "name": "US-Angriff auf Kuba",
    "beschreibung": "Die USA greifen Kuba an, was international Reaktionen und Debatten über das Völkerrecht auslöst.",
    "erstellt": "2026-12-30T17:46:28+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 9,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 71,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15244,8 +15244,8 @@
    "name": "Mordhaftbefehl nach Hauseinsturz",
    "beschreibung": "Nach einem Hauseinsturz ergeht ein Haftbefehl wegen achtfachen Mordes.",
    "erstellt": "2026-12-30T17:46:28+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -15379,8 +15379,8 @@
    "name": "Arbeitszeitkürzung in niedersächsischem SPD-Ministerium",
    "beschreibung": "Ein SPD-geführtes Ministerium in Niedersachsen halbierte die Sollarbeitszeit einer Parteifreundin bei vollem Gehalt.",
    "erstellt": "2026-12-30T23:45:34+00:00",
-   "zuletzt": "2026-12-30T23:45:34+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15397,8 +15397,8 @@
    "name": "Neujahrsansprache von Kanzler Merz",
    "beschreibung": "Kanzler Merz äußert sich in seiner Neujahrsansprache zur Lage des Landes und zu Sachsen-Anhalt.",
    "erstellt": "2026-12-30T23:45:34+00:00",
-   "zuletzt": "2026-12-30T23:45:34+00:00",
-   "anzahl": 1,
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15434,6 +15434,249 @@
    "beschreibung": "Die Polizei warnt vor zahlreichen für Silvester geplanten Protesten der Generation Z.",
    "erstellt": "2026-12-30T23:45:34+00:00",
    "zuletzt": "2026-12-30T23:45:34+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1716": {
+   "name": "Entschädigung koreanischer Atombombenopfer",
+   "beschreibung": "Die Aufarbeitung des Schicksals koreanischer Atombombenopfer kommt nur langsam voran.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1717": {
+   "name": "Aktivistenprotest gegen Ex-Mossad-Chef",
+   "beschreibung": "Ein jüdischer Aktivist konfrontierte im Bundestag den früheren Mossad-Chef.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1718": {
+   "name": "Klimapolitik als politisches Großprojekt",
+   "beschreibung": "Beitrag dazu, wie das Klima zu einem großen politischen Vorhaben wird.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1719": {
+   "name": "Umsetzung der Krankenhausreform",
+   "beschreibung": "Bericht zu Prüfungen und Zulassungen im Rahmen der Krankenhausreform.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1720": {
+   "name": "Raumfahrtbilanz und ESA-Pläne",
+   "beschreibung": "Rückblick auf die Raumfahrt 2026 und Pläne der ESA für eigene Astronautenflüge.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1721": {
+   "name": "AfD-Haltung zum Bauhaus Dessau",
+   "beschreibung": "Debatte über die Folgen der AfD-Kritik am Bauhaus für die Welterbestätte in Dessau.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1722": {
+   "name": "Obdachlosigkeit im Winter",
+   "beschreibung": "Bericht über die Lage obdachloser Menschen in der kalten Jahreszeit.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1723": {
+   "name": "Umweltbelastung durch Schmerzgele",
+   "beschreibung": "Wirkstoffe aus Schmerzgelen gelangen größtenteils ins Abwasser.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1724": {
+   "name": "Kinofilm „Dune 3“",
+   "beschreibung": "Besprechung des dritten Teils der Filmreihe „Dune“.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1725": {
+   "name": "Mindestlohn und verfügbares Einkommen",
+   "beschreibung": "Bericht darüber, wie wenig Alleinerziehenden von der Mindestlohnerhöhung bleibt.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1726": {
+   "name": "Krieg im Sudan",
+   "beschreibung": "Der Krieg im Sudan um Macht, Ressourcen und geopolitischen Einfluss.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1727": {
+   "name": "25 Jahre Euro-Bargeld",
+   "beschreibung": "Bilanz und Kritik zum Jubiläum der Gemeinschaftswährung.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1728": {
+   "name": "Steuer- und Beitragsänderungen 2027",
+   "beschreibung": "Wie sich Steuern und Sozialbeiträge 2027 auf die Einkommen auswirken.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1729": {
+   "name": "Exportkontrollen für KI-Chips",
+   "beschreibung": "Debatte darüber, wer über den Zugang zu KI-Technologie entscheidet.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1730": {
+   "name": "Deutschlands militärischer Führungsanspruch",
+   "beschreibung": "Beitrag zum deutschen Streben nach einer militärischen Führungsrolle.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1731": {
+   "name": "Kinofilm „Avengers: Doomsday“",
+   "beschreibung": "Besprechung des neuen Superheldenfilms.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1732": {
+   "name": "Der historische Herodes",
+   "beschreibung": "Historischer Beitrag über Herodes und die Erzählung des Matthäus.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1733": {
+   "name": "Nullrunde beim Wohngeld",
+   "beschreibung": "Folgen einer ausbleibenden Wohngelderhöhung für Mieter und Staat.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1734": {
+   "name": "Ausländische Truppen für Gaza",
+   "beschreibung": "Debatte über die geplante Entsendung ausländischer Truppen in den Gazastreifen.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1735": {
+   "name": "Social-Media-Verbot in Australien",
+   "beschreibung": "Erste Befunde zu den Wirkungen des australischen Social-Media-Verbots für Jugendliche.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1736": {
+   "name": "Kritik am Finanzkapital",
+   "beschreibung": "Meinungsbeitrag zur Rolle und Zukunft des Finanzkapitals.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1737": {
+   "name": "Putins Antwort auf Merz-Vorwürfe",
+   "beschreibung": "Russland reagiert auf Vorwürfe von Kanzler Merz.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1738": {
+   "name": "Österreichs Kanzler zur Kriegsvorbereitung",
+   "beschreibung": "Der österreichische Kanzler ruft zur Vorbereitung auf einen Krieg mit Russland auf.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1739": {
+   "name": "Porträt Marlene Dietrichs",
+   "beschreibung": "Beitrag über die Schauspielerin Marlene Dietrich.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1740": {
+   "name": "Ausreisepflichtige in Berlin",
+   "beschreibung": "Die Zahl der Ausreisepflichtigen in Berlin ist auf einem Vierjahreshoch.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1741": {
+   "name": "Hagel zu Ursachen des AfD-Erfolgs",
+   "beschreibung": "CDU-Minister Hagel gibt anderen Parteien eine Mitschuld am Erfolg der AfD.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1742": {
+   "name": "Debatte über Migrationspolitik und Identität",
+   "beschreibung": "Beitrag zu neuen Werten für die Migrationspolitik und zur Frage der Identität.",
+   "erstellt": "2026-12-31T06:48:14+00:00",
+   "zuletzt": "2026-12-31T06:48:14+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
