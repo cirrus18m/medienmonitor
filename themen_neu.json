@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1816,
+ "naechste_nr": 1833,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -78,8 +78,8 @@
    "name": "Ukraine-Krieg aktuell",
    "beschreibung": "Entwicklungen und Debatten rund um den Krieg in der Ukraine.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 263,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 264,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -258,8 +258,8 @@
    "name": "Kritik an Kanzler Merz",
    "beschreibung": "Kommentare zur Regierung Merz.",
    "erstellt": "2026-11-28T01:20:54+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 102,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 103,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -4993,8 +4993,8 @@
    "name": "Kommentare zum Zustand Deutschlands",
    "beschreibung": "Meinungsbeiträge zur Lage der deutschen Politik und der Regierung Merz.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 57,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 58,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7297,8 +7297,8 @@
    "name": "AfD-Verbotsverfahren im Bundesrat",
    "beschreibung": "Der Bundesrat befasst sich mit einem AfD-Verbot.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 104,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 105,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -7459,8 +7459,8 @@
    "name": "Kriegsrhetorik und Frieden Kommentare",
    "beschreibung": "Meinungsbeiträge zu Krieg und Friedensrhetorik.",
    "erstellt": "2026-12-18T05:36:55+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 41,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 42,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -12913,8 +12913,8 @@
    "name": "Böllerverbot und Silvestergewalt",
    "beschreibung": "Debatte über ein Böllerverbot und Warnungen vor Gewalt an Silvester.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 18,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -13624,8 +13624,8 @@
    "name": "Ende des Tankrabatts",
    "beschreibung": "Mit dem Auslaufen des Tankrabatts werden steigende Spritpreise erwartet.",
    "erstellt": "2026-12-28T20:54:22+00:00",
-   "zuletzt": "2026-12-31T15:27:15+00:00",
-   "anzahl": 8,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -13669,8 +13669,8 @@
    "name": "Streit um Rentenreform",
    "beschreibung": "Der Chef der Rentenkommission kritisiert die Regierung.",
    "erstellt": "2026-12-28T20:54:22+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 4,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15199,8 +15199,8 @@
    "name": "Besetzung von Eralps Wahlkreisbüro",
    "beschreibung": "Linksextreme besetzen das Büro der Linken-Politikerin Elif Eralp.",
    "erstellt": "2026-12-30T17:46:28+00:00",
-   "zuletzt": "2026-12-30T17:46:28+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -15334,8 +15334,8 @@
    "name": "Start der digitalen Ausweis-App",
    "beschreibung": "Die Ausweis-App der Bundesregierung startet mit Einschränkungen und Sicherheitsbedenken.",
    "erstellt": "2026-12-30T17:46:28+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -16337,6 +16337,159 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
+  },
+  "T1816": {
+   "name": "Gesellschaftliche Selbstüberwachung",
+   "beschreibung": "Beitrag dazu, wie ein besetztes Land lernte, sich selbst zu überwachen.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1817": {
+   "name": "Künftige Überflüssigkeit des Menschen",
+   "beschreibung": "Beitrag zur Frage, ob Menschen 2027 überflüssig werden.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1818": {
+   "name": "Technologiemacht jenseits des Silicon Valley",
+   "beschreibung": "Beitrag zur Weltsicht jenseits des Silicon Valley.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1819": {
+   "name": "Gerichtlicher Verkaufsstopp für Meta-Brillen",
+   "beschreibung": "Ein Gericht stoppt den Verkauf von Meta-Brillen, was Sehbehinderte im Alltag trifft.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1820": {
+   "name": "Science-Fiction in der DDR",
+   "beschreibung": "Beitrag über Zukunftsliteratur im Sozialismus.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1821": {
+   "name": "Interessen hinter der Wissenschaft",
+   "beschreibung": "Interview zur Frage, wem die Wissenschaft dient.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1822": {
+   "name": "Erinnerung an vergessenen Aufstand",
+   "beschreibung": "Beitrag über einen in Vergessenheit geratenen Aufstand.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1823": {
+   "name": "Arbeitspflicht im Kriegsfall",
+   "beschreibung": "Der Staat kann im Kriegsfall künftig auch Mütter und Schwerbehinderte zur Arbeit heranziehen.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1824": {
+   "name": "Historisches Porträt Alfred von Tirpitz",
+   "beschreibung": "Historischer Beitrag über den Admiral Alfred von Tirpitz.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1825": {
+   "name": "Bilanz der Elbphilharmonie",
+   "beschreibung": "Kritische Bilanz zum Hamburger Konzerthaus.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1826": {
+   "name": "Superwahljahr 2027",
+   "beschreibung": "Ausblick auf die Wahlen 2027 und mögliche Folgen für die Regierungen.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1827": {
+   "name": "Angriff an einer Bushaltestelle",
+   "beschreibung": "Ein 19-Jähriger wird an einer Bushaltestelle schwer verletzt, der Täter ist flüchtig.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1828": {
+   "name": "Großspenden an SPD und Grüne",
+   "beschreibung": "Mehr als die Hälfte der Großspenden an SPD und Grüne stammt von Campact.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1829": {
+   "name": "Reparationen für deutsche Kolonialverbrechen",
+   "beschreibung": "SPD-Landesverbände fordern Milliarden-Reparationen für Kolonialverbrechen.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1830": {
+   "name": "Überwachung durch 6G-Mobilfunk",
+   "beschreibung": "Der neue Mobilfunkstandard ermöglicht eine Rundumüberwachung auch ohne Handy.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1831": {
+   "name": "Wiedereinreise abgeschobenen türkischen Serientäters",
+   "beschreibung": "Ein abgeschobener Serientäter kehrte zurück und beging weitere Taten.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1832": {
+   "name": "Vergewaltigungen nach Verlegung ins Frauengefängnis",
+   "beschreibung": "Eine in ein Frauengefängnis verlegte Person soll dort mehrere Insassinnen vergewaltigt haben.",
+   "erstellt": "2027-01-01T11:25:22+00:00",
+   "zuletzt": "2027-01-01T11:25:22+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
   }
  }
 }
