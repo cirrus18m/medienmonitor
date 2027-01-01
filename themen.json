@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 11001,
+ "naechste_nr": 11091,
  "themen": {
   "T1": {
    "name": "Angriff auf Grünen-Sitzung Schwerte",
@@ -195,8 +195,8 @@
    "name": "Krieg in der Ukraine",
    "beschreibung": "Aktuelle Entwicklungen im russischen Krieg gegen die Ukraine und seine Folgen.",
    "erstellt": "2026-11-24T06:41:49+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 1142,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1146,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-31T06:48:14+00:00"
@@ -1233,8 +1233,8 @@
    "name": "Iran-Krieg und Verhandlungen mit USA",
    "beschreibung": "Iranische Angriffe auf Bahrain und Sorgen der Golfstaaten sowie Lage an der Straße von Hormus.",
    "erstellt": "2026-11-24T08:28:30+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 261,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 269,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-31T15:27:15+00:00"
@@ -7501,11 +7501,11 @@
    "name": "Lage und Zukunft Gazas",
    "beschreibung": "Humanitäre Lage im Gazastreifen und fehlende politische Lösung.",
    "erstellt": "2026-11-26T05:10:12+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 146,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 153,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T828": {
    "name": "Goldboom in Guinea",
@@ -22659,8 +22659,8 @@
    "name": "Energiepreise und Gasverbrauch",
    "beschreibung": "Kälte leert Gasspeicher, Europa kauft mehr US-LNG.",
    "erstellt": "2026-12-02T17:34:33+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 158,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 160,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-29T20:51:25+00:00"
@@ -29252,8 +29252,8 @@
    "name": "Bundesliga Transfer und Personal",
    "beschreibung": "Berichte zu Verletzten, Transfers und Kritik bei Bundesligaklubs.",
    "erstellt": "2026-12-05T12:14:42+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 263,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 275,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -38788,8 +38788,8 @@
    "name": "Regierung Siegmund Sachsen-Anhalt",
    "beschreibung": "Reaktionen und Folgen der Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt.",
    "erstellt": "2026-12-10T05:48:55+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 566,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 567,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-16T18:05:44+00:00"
@@ -39747,8 +39747,8 @@
    "name": "Kampf gegen Rechtsextremismus",
    "beschreibung": "Debatten über Strategien gegen die extreme Rechte.",
    "erstellt": "2026-12-10T23:05:28+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 55,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 58,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-21T15:45:41+00:00"
@@ -41543,8 +41543,8 @@
    "name": "Historische Funde Mumie Särge",
    "beschreibung": "Älteste Mumie Limas und Särge in Österreich entdeckt.",
    "erstellt": "2026-12-11T12:07:30+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 50,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 51,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -42525,8 +42525,8 @@
    "name": "Darts-WM",
    "beschreibung": "Die Darts-WM beginnt mit Max Hopp und Littler.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 303,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 313,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -43508,7 +43508,7 @@
    "anzahl": 66,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T4798": {
    "name": "Modi-Besuch in Kanada",
@@ -43878,8 +43878,8 @@
    "name": "Anstieg von Cyberangriffen",
    "beschreibung": "Analysen zum massiven Anstieg von Cyberangriffen.",
    "erstellt": "2026-12-13T10:04:06+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 85,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 87,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -46299,10 +46299,11 @@
    "name": "Autoindustrie und China-Importquoten",
    "beschreibung": "Zukunft der Autobauer und EU-Quoten für chinesische Hybride.",
    "erstellt": "2026-12-14T17:41:01+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 42,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 43,
    "zusammengelegt_in": null,
-   "ressort": "wirtschaft"
+   "ressort": "wirtschaft",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T5106": {
    "name": "Boeing 777X Rückschlag",
@@ -46637,7 +46638,7 @@
    "anzahl": 139,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2026-12-26T16:53:28+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T5143": {
    "name": "Siegmunds Vertrauter Nothdurft",
@@ -51550,11 +51551,11 @@
    "name": "Wehrdienst und Reservistenpflicht",
    "beschreibung": "Debatte über Wehrpflicht und Ungleichheit bei der Verweigerung.",
    "erstellt": "2026-12-17T00:18:52+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 52,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 55,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2026-12-25T17:51:11+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T5684": {
    "name": "Tod von Jens Berger",
@@ -52164,8 +52165,8 @@
    "name": "Rüstung und Militär international",
    "beschreibung": "Meldungen zu Rüstungsprojekten, Manövern und Streitkräften in Europa, Russland und Asien.",
    "erstellt": "2026-12-17T07:23:58+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 237,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 238,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-26T10:17:33+00:00"
@@ -53682,11 +53683,11 @@
    "name": "Zuzahlungen und Beiträge 2027",
    "beschreibung": "Höhere Zuzahlungen und Beiträge im Gesundheitswesen ab 2027.",
    "erstellt": "2026-12-17T19:47:36+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 37,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 38,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T5918": {
    "name": "Ladendiebstähle im Handel",
@@ -56558,8 +56559,8 @@
    "name": "Kultur und Promi-Meldungen",
    "beschreibung": "Verschiedene Kultur- und Promimeldungen.",
    "erstellt": "2026-12-18T12:59:31+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 203,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 212,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -57175,8 +57176,8 @@
    "name": "Astronomische Entdeckungen",
    "beschreibung": "Neue Beobachtungen zu Funksignalen, Strahlung und dem Schutzschild des Sonnensystems.",
    "erstellt": "2026-12-18T12:59:31+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 45,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 46,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -60215,8 +60216,8 @@
    "name": "Meinungsbeiträge Gesellschaft und Medien",
    "beschreibung": "Kommentare und Meinungstexte zu Politik, Medien und Gesellschaft.",
    "erstellt": "2026-12-19T08:04:44+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 934,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 945,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-19T08:04:44+00:00"
@@ -60516,8 +60517,8 @@
    "name": "Unfälle und Polizeimeldungen",
    "beschreibung": "Lokale Unfälle und Polizeieinsätze.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 383,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 395,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -61284,8 +61285,8 @@
    "name": "Rentenreform und Altersvorsorgedepot",
    "beschreibung": "Kapitalrente und Altersvorsorgedepot im Rahmen der Rentenreform.",
    "erstellt": "2026-12-19T14:19:11+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 61,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 65,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-29T20:51:25+00:00"
@@ -61780,11 +61781,11 @@
    "name": "Insolvenz und Ende traditioneller Unternehmen",
    "beschreibung": "Traditionsunternehmen wie ein Baustoff-Hersteller und Tegut verschwinden vom Markt.",
    "erstellt": "2026-12-19T19:10:19+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 44,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 46,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T6813": {
    "name": "Korruption in Ungarn",
@@ -63588,8 +63589,8 @@
    "name": "KI und Alltag",
    "beschreibung": "KI im Smart Home und in der Kunst.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 51,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 52,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -63934,8 +63935,8 @@
    "name": "Wohnungsmarkt und Mieten",
    "beschreibung": "Analysen zu Wohnungsmarkt, Indexmieten und Wohnraum.",
    "erstellt": "2026-12-20T15:18:39+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 102,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 103,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-29T20:51:25+00:00"
@@ -64666,8 +64667,8 @@
    "name": "Mythen und historische Funde",
    "beschreibung": "Beiträge zu Mythenforschung und archäologischen Funden rund um historische Figuren.",
    "erstellt": "2026-12-20T23:41:08+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 67,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 70,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -65345,8 +65346,8 @@
    "name": "Arzttermine für Kassenpatienten",
    "beschreibung": "Wartezeiten und Verbindlichkeit bei Arztterminen.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 40,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 41,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-30T17:46:28+00:00"
@@ -65463,8 +65464,8 @@
    "name": "Crans-Montana Katastrophe Jahrestag",
    "beschreibung": "Ein Jahr nach der Katastrophe dauert die Suche nach Verantwortlichen an.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 68,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 80,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -65517,8 +65518,8 @@
    "name": "Raumfahrt und Mondmissionen",
    "beschreibung": "Meldungen zu Raumfahrtprogrammen und Weltraumtechnik.",
    "erstellt": "2026-12-21T05:53:06+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 116,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 117,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -65831,8 +65832,8 @@
    "name": "Pflegereform und Pflegekosten",
    "beschreibung": "Pflegeneuordnungsgesetz und steigende Heimkosten.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 52,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 53,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2027-01-01T11:25:22+00:00"
@@ -66078,8 +66079,8 @@
    "name": "ORF und Medienpolitik Österreich",
    "beschreibung": "Medienpolitische Debatten und Personalien rund um ORF und Wiener Zeitung.",
    "erstellt": "2026-12-21T15:45:41+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 39,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 40,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -66848,7 +66849,7 @@
    "anzahl": 442,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T7370": {
    "name": "Forschung zum Löschen von Erinnerungen",
@@ -71921,11 +71922,11 @@
    "name": "Krieg im Jemen",
    "beschreibung": "Kämpfe im Jemen, darunter ein Angriff bei Sanaa und die Belagerung von Taiz.",
    "erstellt": "2026-12-23T00:33:55+00:00",
-   "zuletzt": "2026-12-31T15:27:15+00:00",
-   "anzahl": 23,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 24,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T7932": {
    "name": "Cyberangriff auf den DAAD",
@@ -72797,8 +72798,8 @@
    "name": "Debatte um Böllerverbot",
    "beschreibung": "Forderungen nach Böllerverboten und Regelungen für Silvester.",
    "erstellt": "2026-12-23T00:33:55+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 140,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 143,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-27T07:23:54+00:00"
@@ -73117,8 +73118,8 @@
    "name": "Einstellung von tagesschau24",
    "beschreibung": "Der Sender tagesschau24 wird eingestellt.",
    "erstellt": "2026-12-23T07:22:20+00:00",
-   "zuletzt": "2026-12-31T06:48:14+00:00",
-   "anzahl": 18,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -76154,7 +76155,7 @@
    "anzahl": 104,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T8399": {
    "name": "Gedenken an Magdeburger Anschlag",
@@ -76340,8 +76341,8 @@
    "name": "Kultureller Jahresrückblick 2026",
    "beschreibung": "Rückblicke auf die Höhepunkte in Jazz, Literatur und Popmusik 2026.",
    "erstellt": "2026-12-24T02:44:44+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 68,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 69,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -77870,8 +77871,8 @@
    "name": "Debatte um Risiken Künstlicher Intelligenz",
    "beschreibung": "Debatte über Schäden durch KI und die Gewinne der Anbieter.",
    "erstellt": "2026-12-24T17:49:36+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 50,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 52,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -78606,7 +78607,7 @@
    "anzahl": 15,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T8670": {
    "name": "Weihnachtsfeiern für Wohnungslose",
@@ -80365,8 +80366,8 @@
    "name": "Rot-Grün-Rote Koalitionsverhandlungen in Berlin",
    "beschreibung": "In Berlin laufen Koalitionsgespräche, unter anderem über die Haushaltslage.",
    "erstellt": "2026-12-25T17:51:11+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 49,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 51,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -81611,8 +81612,8 @@
    "name": "KI-Wandel am Arbeitsmarkt",
    "beschreibung": "Minister Wildberger rät wegen der KI zu Handwerksberufen.",
    "erstellt": "2026-12-26T03:07:49+00:00",
-   "zuletzt": "2026-12-31T15:27:15+00:00",
-   "anzahl": 16,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-29T03:46:38+00:00"
@@ -83052,8 +83053,8 @@
    "name": "Kritik an russischem Neujahrskonzert-Dirigenten",
    "beschreibung": "Ein russischer Dirigent beim Neujahrskonzert sorgt für Kritik und Boykottaufrufe.",
    "erstellt": "2026-12-26T16:53:28+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 31,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 32,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -84537,7 +84538,7 @@
    "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T9326": {
    "name": "Schutz kritischer Infrastruktur in Berlin",
@@ -84562,8 +84563,8 @@
    "name": "Neuer US-Kongress und Trump",
    "beschreibung": "Ausblick auf den Widerstand, den Präsident Trump im neuen Kongress erwarten dürfte.",
    "erstellt": "2026-12-27T07:23:54+00:00",
-   "zuletzt": "2026-12-31T06:48:14+00:00",
-   "anzahl": 11,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-30T17:46:28+00:00"
@@ -86893,8 +86894,8 @@
    "name": "Debatte um Bürgergeld und Sozialkürzungen",
    "beschreibung": "Berichte über Bezug von Sozialleistungen und befürchtete Kürzungen.",
    "erstellt": "2026-12-28T01:20:58+00:00",
-   "zuletzt": "2026-12-31T15:27:15+00:00",
-   "anzahl": 10,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
    "gegengeprueft": "2026-12-31T15:27:15+00:00"
@@ -87308,8 +87309,8 @@
    "name": "US-Konflikt und Militärschlag gegen Kuba",
    "beschreibung": "Die USA greifen Militäranlagen in Kuba an, Washington und Havanna reagieren.",
    "erstellt": "2026-12-28T09:57:37+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 716,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 730,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -87336,8 +87337,8 @@
    "name": "Skispringen und Vierschanzentournee 2026/2027",
    "beschreibung": "Ausblick auf die Vierschanzentournee, auch auf die erste Austragung für Frauen.",
    "erstellt": "2026-12-28T09:57:37+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 159,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 179,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -88313,8 +88314,8 @@
    "name": "Politischer Ausblick auf 2027",
    "beschreibung": "Ausblick auf die politische Entwicklung in Berlin und Brüssel im Jahr 2027.",
    "erstellt": "2026-12-28T09:57:37+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 30,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 33,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -88331,8 +88332,8 @@
    "name": "Debatte um die Energiewende",
    "beschreibung": "Streit über Kurs und Sinn der Energiewende.",
    "erstellt": "2026-12-28T09:57:37+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 21,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 22,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -88566,8 +88567,8 @@
    "name": "Politischer Jahresrückblick 2026",
    "beschreibung": "Rückblicke auf politische Ereignisse und Angriffe im Jahr 2026.",
    "erstellt": "2026-12-28T20:54:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 41,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 42,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-29T20:51:25+00:00"
@@ -88630,11 +88631,11 @@
    "name": "Importverbot für russisches LNG",
    "beschreibung": "Ab Januar ist russisches Flüssiggas verboten, was Energiehändler unterschiedlich handhaben.",
    "erstellt": "2026-12-28T20:54:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 20,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 23,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T9779": {
    "name": "Fahndungsplakate zur Rigaer 94",
@@ -90167,8 +90168,8 @@
    "name": "Ende des Tankrabatts",
    "beschreibung": "Mit dem Auslaufen des Tankrabatts drohen höhere Spritpreise.",
    "erstellt": "2026-12-29T03:46:38+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 92,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 103,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -90422,8 +90423,8 @@
    "name": "Anhebung des Mindestlohns",
    "beschreibung": "Zur Erhöhung des Mindestlohns raten Gewerkschaften zur Kontrolle der Abrechnung.",
    "erstellt": "2026-12-29T12:47:03+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 5,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2027-01-01T11:25:22+00:00"
@@ -90716,7 +90717,7 @@
    "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10009": {
    "name": "Neuer Android-Trojaner",
@@ -90968,8 +90969,8 @@
    "name": "Gesetzliche Änderungen ab 2027",
    "beschreibung": "Zum Jahreswechsel treten zahlreiche neue Regelungen in Kraft.",
    "erstellt": "2026-12-29T12:47:03+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 36,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 40,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -91148,8 +91149,8 @@
    "name": "Großer Andrang in Skigebieten",
    "beschreibung": "In den Ferienorten und auf Skipisten herrscht sehr großer Andrang.",
    "erstellt": "2026-12-29T12:47:03+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 20,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 22,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -91348,8 +91349,8 @@
    "name": "Diebstahl von Google-KI-Code",
    "beschreibung": "Hacker haben den Softwarecode zweier KI-Modelle von Google erbeutet.",
    "erstellt": "2026-12-29T20:51:25+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 15,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -91546,8 +91547,8 @@
    "name": "Silvesterprotest der Gen Z",
    "beschreibung": "Vor einem Protest zu Silvester ist die junge Protestbewegung zerstritten.",
    "erstellt": "2026-12-29T20:51:25+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 17,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-30T17:46:28+00:00"
@@ -92199,8 +92200,8 @@
    "name": "Geleaktes Video des Gucci-Konzernchefs",
    "beschreibung": "Abfällige Äußerungen des Gucci-Konzernchefs über Kunden werden durch ein Video bekannt.",
    "erstellt": "2026-12-29T20:51:25+00:00",
-   "zuletzt": "2026-12-30T23:45:34+00:00",
-   "anzahl": 16,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 17,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-30T17:46:28+00:00"
@@ -92429,14 +92430,14 @@
    "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10198": {
    "name": "Verfassungsgericht zu Flughafen-Asylverfahren",
    "beschreibung": "Das Bundesverfassungsgericht entscheidet über abgelehnte Asylanträge in Flughafen-Grenzverfahren.",
    "erstellt": "2026-12-30T01:55:54+00:00",
-   "zuletzt": "2026-12-31T06:48:14+00:00",
-   "anzahl": 15,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -92588,8 +92589,8 @@
    "name": "Weltordnung unter Druck",
    "beschreibung": "Experten sehen die internationale Ordnung in der Krise.",
    "erstellt": "2026-12-30T01:55:54+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 8,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -93159,7 +93160,7 @@
    "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10279": {
    "name": "Tod von Otto Schneitberger",
@@ -93319,8 +93320,8 @@
    "name": "Debatte um Deindustrialisierung",
    "beschreibung": "Debatte über die Folgen des Verschwindens von Industrie.",
    "erstellt": "2026-12-30T09:31:31+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -93341,7 +93342,7 @@
    "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10299": {
    "name": "Porträt zu Wolfgang Sobotka",
@@ -93549,7 +93550,7 @@
    "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10322": {
    "name": "Abtreibungspolitik in Russland",
@@ -93798,8 +93799,8 @@
    "name": "Tödliches Bootsunglück eines Santos-Torwarts",
    "beschreibung": "Nach einem Bootsunglück wird ein Torwart von Neymars Klub vermisst, Angehörige sind tot.",
    "erstellt": "2026-12-30T09:31:31+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 16,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -94127,7 +94128,7 @@
    "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10386": {
    "name": "Wassermangel in deutschen Talsperren",
@@ -94425,7 +94426,7 @@
    "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10419": {
    "name": "Anklage wegen Massenhinrichtung in Bosnien",
@@ -94498,7 +94499,7 @@
    "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10427": {
    "name": "Meta-Bußgeld in Italien",
@@ -94657,8 +94658,8 @@
    "name": "Bilanz des Euro",
    "beschreibung": "Debatte darüber, ob der Euro 25 Jahre nach dem Abschied von der D-Mark ein Erfolg ist.",
    "erstellt": "2026-12-30T17:46:28+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 12,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-30T23:45:34+00:00"
@@ -94928,8 +94929,8 @@
    "name": "Fußball-Wintertransfers unterhalb der Spitzenklubs",
    "beschreibung": "Transfers, Leihen und Trainerwechsel bei Fußballklubs zum Jahreswechsel.",
    "erstellt": "2026-12-30T17:46:28+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 19,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 21,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -95099,8 +95100,8 @@
    "name": "Neujahrsansprachen zum Jahr 2027",
    "beschreibung": "Kanzler und Ministerpräsidenten wenden sich zum Jahreswechsel an die Bevölkerung.",
    "erstellt": "2026-12-30T23:45:34+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 34,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 40,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -95117,11 +95118,11 @@
    "name": "UN-Bilanz zu Bootsfluchten",
    "beschreibung": "Laut UNO gibt es mehr als 4400 Tote und Vermisste bei Fluchten über das Meer.",
    "erstellt": "2026-12-30T23:45:34+00:00",
-   "zuletzt": "2026-12-31T15:27:15+00:00",
-   "anzahl": 4,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10496": {
    "name": "Verwahrloste Hunde in England",
@@ -95181,8 +95182,8 @@
    "name": "Sicherheitslage zur Silvesternacht",
    "beschreibung": "Polizeigewerkschaft und Medien warnen vor Aufrufen zu Krawallen an Silvester.",
    "erstellt": "2026-12-30T23:45:34+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 85,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 86,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -95217,8 +95218,8 @@
    "name": "Erschossenes Mädchen in Ungarn",
    "beschreibung": "In Ungarn wird ein neunjähriges Mädchen erschossen, der Verdächtige war schon zuvor gesucht worden.",
    "erstellt": "2026-12-30T23:45:34+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 13,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 19,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -95257,7 +95258,7 @@
    "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10511": {
    "name": "Nationaldenkmal zum Tulsa-Massaker",
@@ -95281,8 +95282,8 @@
    "name": "Wetter und Sturm zum Jahreswechsel",
    "beschreibung": "Für Silvester werden viel Regen und im Bergland Schnee erwartet.",
    "erstellt": "2026-12-30T23:45:34+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 44,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 47,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -96286,7 +96287,7 @@
    "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10625": {
    "name": "Nordkoreas Unterstützung für Russland",
@@ -96764,14 +96765,14 @@
    "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10678": {
    "name": "Silvesterfeiern weltweit zum Jahreswechsel",
    "beschreibung": "Die Welt begrüßt das Jahr 2027 mit Feiern.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 37,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 39,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -96806,8 +96807,8 @@
    "name": "Lawinenunglück in Kaschmir",
    "beschreibung": "Eine Lawine verschüttet ein Dorf im indischen Teil Kaschmirs mit vielen Toten.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 17,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -96824,8 +96825,8 @@
    "name": "US-Verbot chinesischer Autos",
    "beschreibung": "Präsident Trump unterzeichnet ein Gesetz zum Verbot chinesischer Autos in den USA.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 15,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 16,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
    "gegengeprueft": "2026-12-31T15:27:15+00:00"
@@ -96834,8 +96835,8 @@
    "name": "Parteispenden und Parteifinanzen 2026",
    "beschreibung": "Bilanzen zu Großspenden und Einnahmen der Parteien im Jahr 2026.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 10,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik",
    "gegengeprueft": "2026-12-31T21:56:43+00:00"
@@ -96862,11 +96863,11 @@
    "name": "Ende der Unifil-Mission im Libanon",
    "beschreibung": "Die UN-Mission Unifil im Libanon geht zu Ende.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 8,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 13,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10689": {
    "name": "Explosionen im Libanon",
@@ -97016,8 +97017,8 @@
    "name": "KI in der wissenschaftlichen Forschung",
    "beschreibung": "Chancen und Fehler von KI in der Forschung.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 4,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -97079,8 +97080,8 @@
    "name": "Alpiner Ski-Weltcup 2026/2027",
    "beschreibung": "Berichte über Athleten im alpinen Ski-Weltcup.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -97106,8 +97107,8 @@
    "name": "Angriff auf Mann in Oberglatt",
    "beschreibung": "Unbekannte verprügeln in Oberglatt einen Mann und werfen ihn auf die Gleise.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 7,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -97155,7 +97156,7 @@
    "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10721": {
    "name": "Argentinien nach drei Jahren Milei",
@@ -97197,8 +97198,8 @@
    "name": "Vertreibung der Mahamid aus Niger",
    "beschreibung": "Für die arabische Minderheit der Mahamid in Niger läuft ein Ultimatum zum Verlassen des Landes ab.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -97233,17 +97234,18 @@
    "name": "Ende der Amtszeit von Guterres",
    "beschreibung": "UN-Generalsekretär Guterres scheidet nach langer Amtszeit aus.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
-   "ressort": "politik"
+   "ressort": "politik",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10730": {
    "name": "Hisbollah-Proteste gegen Entwaffnung",
    "beschreibung": "Hisbollah-Anhänger blockieren in Beirut Straßen aus Protest gegen die Entwaffnung.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -97458,8 +97460,8 @@
    "name": "Sturm Eric in der Schweiz",
    "beschreibung": "Sturm Eric trifft die Schweiz und führt unter anderem zu Liftschließungen.",
    "erstellt": "2026-12-31T15:27:15+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 6,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 11,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -97741,17 +97743,17 @@
    "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10786": {
    "name": "Neujahrswaffenruhe in der Ukraine",
    "beschreibung": "Russland und die Ukraine melden zum Jahreswechsel zahlreiche Verstöße gegen die Waffenruhe.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 14,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 18,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10787": {
    "name": "Hagelunfälle auf der A31",
@@ -97766,8 +97768,8 @@
    "name": "Evakuierung des Straßburger Münsters",
    "beschreibung": "Das Straßburger Münster wird nach einem Ausruf geräumt.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 7,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 9,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -97806,7 +97808,7 @@
    "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "politik",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10793": {
    "name": "Russische Opposition",
@@ -97902,26 +97904,28 @@
    "name": "Neuer US-Botschafter bei den UN",
    "beschreibung": "Präsident Trump ernennt Lee Zeldin zum Botschafter bei den Vereinten Nationen.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 4,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
-   "ressort": "politik"
+   "ressort": "politik",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10804": {
    "name": "Papstbotschaft zum Jahreswechsel",
    "beschreibung": "Papst Leo XIV. wendet sich zum Jahreswechsel mit einer Botschaft an die Öffentlichkeit.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 4,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 10,
    "zusammengelegt_in": null,
-   "ressort": "gesellschaft"
+   "ressort": "gesellschaft",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10805": {
    "name": "Krieg im Sudan",
    "beschreibung": "Nach einem Drohnenangriff warnt die UNO vor einer neuen Fluchtwelle im Sudan.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -97929,8 +97933,8 @@
    "name": "Biathlon-Saison 2026/2027",
    "beschreibung": "Berichte über Athleten und Wettkämpfe im Biathlon-Weltcup.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -97956,11 +97960,11 @@
    "name": "US-Zölle auf Autos aus Kanada",
    "beschreibung": "Präsident Trump erhöht die Zölle auf kanadische Autos auf 35 Prozent.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 12,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 14,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10810": {
    "name": "Uhren-Meisterwerke der Kunstkammer",
@@ -97993,8 +97997,8 @@
    "name": "Neuer Trainer für Sabalenka",
    "beschreibung": "Der Schweizer Lüthi soll Sabalenka zurück an die Tennisspitze führen.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 4,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -98002,8 +98006,8 @@
    "name": "Streit um teures Cordon bleu",
    "beschreibung": "Ein Preis von 185 Franken für ein Cordon bleu sorgt für Aufsehen.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -98020,8 +98024,8 @@
    "name": "Jahresauftaktklausuren von CDU und CSU",
    "beschreibung": "Die Unionsparteien gehen in ihre Klausuren zum Jahresbeginn.",
    "erstellt": "2026-12-31T21:56:43+00:00",
-   "zuletzt": "2026-12-31T21:56:43+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -98290,8 +98294,8 @@
    "name": "Silvestershows bei ARD und ZDF",
    "beschreibung": "Das ZDF streicht seine Silvesterparty, während Florian Silbereisen in der ARD weitermacht.",
    "erstellt": "2027-01-01T02:51:56+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 6,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -98389,10 +98393,11 @@
    "name": "Litauens EU-Ratspräsidentschaft",
    "beschreibung": "Litauen übernimmt den Vorsitz im Rat der EU.",
    "erstellt": "2027-01-01T02:51:56+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 4,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
-   "ressort": "politik"
+   "ressort": "politik",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10858": {
    "name": "Cyberangriff auf französisches Ausweisportal",
@@ -98461,8 +98466,8 @@
    "name": "Schach-Weltmeisterschaft mit Titelwechsel",
    "beschreibung": "Javokhir Sindarov löst Gukesh Dommaraju als Schachweltmeister ab.",
    "erstellt": "2027-01-01T02:51:56+00:00",
-   "zuletzt": "2027-01-01T02:51:56+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "sport"
   },
@@ -98947,20 +98952,21 @@
    "name": "Kalifornisches Urteil zu Todesstrafen",
    "beschreibung": "Kaliforniens höchstes Gericht stoppt die Umwandlung Hunderter Todesurteile.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 5,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 8,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft",
-   "gegengeprueft": "2027-01-01T11:25:22+00:00"
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10920": {
    "name": "Britisches Tabakverbot für junge Generationen",
    "beschreibung": "In Großbritannien gilt ein dauerhaftes Tabakverkaufsverbot für heute Minderjährige.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
-   "ressort": "politik"
+   "ressort": "politik",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10921": {
    "name": "Debatte um deutsche Grenzkontrollen",
@@ -98975,10 +98981,11 @@
    "name": "Social-Media-Verbot in Griechenland",
    "beschreibung": "In Griechenland tritt ein Social-Media-Verbot für unter 15-Jährige in Kraft.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
-   "ressort": "gesellschaft"
+   "ressort": "gesellschaft",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10923": {
    "name": "Zukunft des Fußballs 2027",
@@ -99101,10 +99108,11 @@
    "name": "Rückruf von BMW und Mercedes in China",
    "beschreibung": "BMW und Mercedes rufen in China rund 772.000 Fahrzeuge zurück.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
    "zusammengelegt_in": null,
-   "ressort": "wirtschaft"
+   "ressort": "wirtschaft",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
   },
   "T10937": {
    "name": "Herausforderungen für Chipkonzern Nvidia",
@@ -99128,8 +99136,8 @@
    "name": "Schließung eines Zeitungsdruckzentrums",
    "beschreibung": "Reportage über die letzte Nacht in einem Druckzentrum.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -99227,8 +99235,8 @@
    "name": "Bilanz der Silvesternacht 2026/2027",
    "beschreibung": "Tote, Verletzte, Brände und Ausschreitungen in der Silvesternacht.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 26,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 58,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -99308,8 +99316,8 @@
    "name": "Übergabe eines McDonald's-Franchise-Imperiums",
    "beschreibung": "Ein McDonald's-Pionier aus Bayern übergibt den Großteil seines Unternehmens.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -99362,8 +99370,8 @@
    "name": "Lieferroboter auf deutschen Gehwegen",
    "beschreibung": "Lieferroboter sollen künftig auch in Deutschland auf Gehwegen fahren.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -99380,8 +99388,8 @@
    "name": "Wiederherstellung von Küstenregenwald",
    "beschreibung": "Ein pensionierter Anwalt renaturiert seit Langem gefährdeten Küstenregenwald.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -99452,8 +99460,8 @@
    "name": "Auslandseinsätze des österreichischen Bundesheers",
    "beschreibung": "Mehr als 600 Soldaten des Bundesheers sind im Auslandseinsatz.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -99632,8 +99640,8 @@
    "name": "Science-Fiction in der DDR",
    "beschreibung": "Beitrag über Science-Fiction im Sozialismus.",
    "erstellt": "2027-01-01T11:25:22+00:00",
-   "zuletzt": "2027-01-01T11:25:22+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -99681,6 +99689,817 @@
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
+  },
+  "T11001": {
+   "name": "Hackerangriffe auf CDU und Landtage",
+   "beschreibung": "Nach mutmaßlichen Cyberangriffen werden Systeme der CDU und von Landtagen abgeschaltet.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 16,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11002": {
+   "name": "Tod eines Mamelodi-Sundowns-Profis",
+   "beschreibung": "Der Fußballer Arthur Sales stirbt nach einem Trainingsunfall.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 8,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T11003": {
+   "name": "Neujahrsschwimmen zum Jahresstart 2027",
+   "beschreibung": "Vielerorts steigen Menschen traditionell an Neujahr ins kalte Wasser.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 6,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11004": {
+   "name": "Deutsche Trump-Politik unter Merkel und Scholz",
+   "beschreibung": "Analyse zum Umgang früherer Kanzler mit Donald Trump.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11005": {
+   "name": "Anstieg der Gewebespenden",
+   "beschreibung": "Die Zahl der Gewebespenden für Transplantationen ist erneut gestiegen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11006": {
+   "name": "Aufgetauchte Liebesbriefe Konrad Adenauers",
+   "beschreibung": "Neu aufgetauchte Liebesbriefe werfen ein Licht auf Adenauers Privatleben.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 4,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11007": {
+   "name": "Sturm und Stromausfälle in Frankreich",
+   "beschreibung": "Ein Sturm lässt in Frankreich Hunderttausende Haushalte ohne Strom.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 9,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11008": {
+   "name": "Studie zu Gewohnheiten und Lebensdauer",
+   "beschreibung": "Forschung zeigt, dass Gewohnheitstiere länger leben.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11009": {
+   "name": "Würdigung von Astrid Lindgren",
+   "beschreibung": "Porträt der Autorin als Kämpferin gegen Gewalt und Spießertum.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11010": {
+   "name": "Lage in Afghanistan",
+   "beschreibung": "Berichte über die Verhältnisse in Afghanistan.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11011": {
+   "name": "Victoria Carl und Doping-Schatten",
+   "beschreibung": "Die Langläuferin Victoria Carl versucht bei der Tour de Ski, die Doping-Affäre hinter sich zu lassen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T11012": {
+   "name": "Baustellen in München 2027",
+   "beschreibung": "Ausblick auf die großen Verkehrsbaustellen in München.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11013": {
+   "name": "AfD und Identitäre Bewegung",
+   "beschreibung": "Bericht über Verbindungen zwischen der AfD und den rechtsextremen Identitären.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11014": {
+   "name": "U-Haft für angebliche Ukraine-Notärztin",
+   "beschreibung": "Im Zusammenhang mit hybrider russischer Kriegsführung bleibt eine angebliche Notärztin in Untersuchungshaft.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11015": {
+   "name": "Aufarbeitung des 7. Oktober 2023",
+   "beschreibung": "Eine Expertin ordnet die Verbrechen des Hamas-Angriffs ein.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11016": {
+   "name": "Guatemalas Präsident Arévalo unter Druck",
+   "beschreibung": "In Guatemala wächst der Frust über den Präsidenten.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11017": {
+   "name": "Anti-Antifa-Workshop im Innenministerium",
+   "beschreibung": "Bericht über einen geheimen deutsch-amerikanischen Workshop zur Antifa im Innenministerium.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11018": {
+   "name": "Aufforstung in Uganda",
+   "beschreibung": "Eine Ökoaktivistin berichtet über Aufforstung in Uganda.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11019": {
+   "name": "Stationäre Eltern-Kind-Therapie",
+   "beschreibung": "Bericht über Therapieangebote für belastete Familien.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11020": {
+   "name": "Jahrestag der kubanischen Revolution",
+   "beschreibung": "Kuba begeht den Jahrestag der Revolution.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
+   "zusammengelegt_in": null,
+   "ressort": "politik",
+   "gegengeprueft": "2027-01-01T20:01:35+00:00"
+  },
+  "T11021": {
+   "name": "Deutsch-israelische Forschungskooperation",
+   "beschreibung": "Bericht über die gemeinsame Forschung Deutschlands und Israels.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11022": {
+   "name": "Schrumpfender Einzelhandel",
+   "beschreibung": "Der Einzelhandel verliert zunehmend Geschäfte.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11023": {
+   "name": "Israels Besatzungspolitik",
+   "beschreibung": "Bericht aus Jerusalem über das Vorgehen Israels in den besetzten Gebieten.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11024": {
+   "name": "Geschichte westlicher Nahostpolitik",
+   "beschreibung": "Historischer Rückblick auf Bemühungen, die Sowjetunion aus dem Mittleren Osten fernzuhalten.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11025": {
+   "name": "Schweinepest im Brandenburger Grenzgebiet",
+   "beschreibung": "Im Grenzgebiet Brandenburgs gibt es Alarm wegen der Schweinepest.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11026": {
+   "name": "Debatte um Migration und Integration",
+   "beschreibung": "Hessens Ministerpräsident Rhein warnt vor Migration ohne Integration.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11027": {
+   "name": "Wiener Neujahrskonzert 2027",
+   "beschreibung": "Berichte über das Neujahrskonzert zum Jahresbeginn 2027 und seinen Dirigenten.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 6,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11028": {
+   "name": "Prozess um möglichen Sozialbetrug",
+   "beschreibung": "Ein Ehepaar steht vor Gericht, weil unklar ist, ob es hilfsbedürftig ist oder Sozialbetrug betreibt.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11029": {
+   "name": "Kulturwandel in den Kasernen",
+   "beschreibung": "Debatte über den nötigen Kulturwandel in einem modernen Heer.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11030": {
+   "name": "Profiteure des Abnehm-Booms",
+   "beschreibung": "Bericht darüber, wer von Sporttrend, gesünderem Leben und Abnehmmitteln wirtschaftlich profitiert.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11031": {
+   "name": "Psychologische Verarbeitung von Katastrophen",
+   "beschreibung": "Ein Militärpsychologe erläutert, wie große Katastrophen verarbeitet werden.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11032": {
+   "name": "Bilanz der Verkehrstoten 2026",
+   "beschreibung": "Die Zahl der Verkehrstoten ist 2026 um fast zehn Prozent gesunken.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11033": {
+   "name": "Eingeschränkte Bankdienste wegen Hackergefahr",
+   "beschreibung": "Banken in Italien und den Niederlanden schränken aus Sorge vor Hackerangriffen Dienste ein.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11034": {
+   "name": "Musiala-Eklat beim FC Bayern",
+   "beschreibung": "Verantwortliche des FC Bayern und ehemalige Spieler äußern sich zum Eklat um Jamal Musiala.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T11035": {
+   "name": "Tour de Ski 2027",
+   "beschreibung": "Wettkämpfe der Langlauf-Tour de Ski.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T11036": {
+   "name": "Literarisches Gedenken an Rilke und Kundera",
+   "beschreibung": "Beitrag zur Würdigung von Rainer Maria Rilke und Milan Kundera.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11037": {
+   "name": "Beschlagnahmtes angebliches Klimt-Gemälde",
+   "beschreibung": "In der Türkei wird ein vermeintliches Gemälde von Klimt beschlagnahmt.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11038": {
+   "name": "Fähre in der Ostsee aufgelaufen",
+   "beschreibung": "Eine Fähre von Dänemark nach Rostock läuft mit 290 Menschen an Bord auf Grund.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 5,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11039": {
+   "name": "Chor für Menschen mit Demenz",
+   "beschreibung": "In einem Chor singen Menschen mit und ohne Demenz gemeinsam.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11040": {
+   "name": "Tötungsdelikt mit zwei Toten im Tessin",
+   "beschreibung": "Im Tessin werden zwei Personen tot aufgefunden und ein Tatverdächtiger in Italien verhaftet.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11041": {
+   "name": "Nachtflüge am Flughafen Zürich",
+   "beschreibung": "Bilanz zu Flügen nach 23 Uhr am Flughafen Zürich im Jahr 2026.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11042": {
+   "name": "Eröffnung des Beethoven-Jahres 2027",
+   "beschreibung": "Zum Gedenken an den Komponisten Beethoven wird ein Jubiläumsjahr eröffnet.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11043": {
+   "name": "AfD-Strategie in Westdeutschland",
+   "beschreibung": "Die AfD im Westen will von den Landesverbänden im Osten lernen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11044": {
+   "name": "Hinrichtungen in Saudi-Arabien 2026",
+   "beschreibung": "Bilanz zur Zahl der Hinrichtungen in Saudi-Arabien im Jahr 2026.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11045": {
+   "name": "Ausgleich der kalten Progression",
+   "beschreibung": "Die CSU fordert einen vollständigen und automatischen Ausgleich der kalten Progression.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11046": {
+   "name": "70 Jahre Saarland in Bundesrepublik",
+   "beschreibung": "Das Saarland begeht den 70. Jahrestag seines Beitritts zur Bundesrepublik.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11047": {
+   "name": "Frauenfußball-WM in Brasilien",
+   "beschreibung": "Ausblick auf die Weltmeisterschaft der Fußballerinnen in Brasilien und die Chancen der DFB-Frauen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T11048": {
+   "name": "Scholz' Wissen über Bidens Zustand",
+   "beschreibung": "Berichten zufolge wusste Olaf Scholz genau über Joe Bidens geistigen Zustand Bescheid.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11049": {
+   "name": "Ferrari-Teamchefposten in der Formel 1",
+   "beschreibung": "Spekulationen über Kandidaten für den Posten des Ferrari-Teamchefs.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T11050": {
+   "name": "Verschwundener Premier-League-Stürmer",
+   "beschreibung": "Ein Premier-League-Klub sucht seinen verschwundenen 19-jährigen Stürmer.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "sport"
+  },
+  "T11051": {
+   "name": "Jahrelange unbestellte Möbellieferungen",
+   "beschreibung": "Eine Frau erhält über Jahre rund 200 Möbellieferungen, die sie nie bestellt hat.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11052": {
+   "name": "Tod des Musikers Louie Pérez",
+   "beschreibung": "Der durch „La Bamba“ bekannte Musiker Louie Pérez ist gestorben.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 3,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11053": {
+   "name": "Saatgutsammlung für künftige Wälder",
+   "beschreibung": "Forstbetriebe sammeln hitzetolerante Eicheln als Saatgut.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11054": {
+   "name": "No-Show-Gebühr auf Kreuzfahrten",
+   "beschreibung": "Eine Kreuzfahrtlinie verlangt Gebühren für nicht abgesagte Restaurantreservierungen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11055": {
+   "name": "Erosion an Englands Küstenweg",
+   "beschreibung": "Der neu eröffnete Küstenweg in England ist bereits vom Meer bedroht.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11056": {
+   "name": "Überraschender Fund in Wüstensteinen",
+   "beschreibung": "Forscher machen im Inneren zweier Steine aus heißen Wüsten eine unerwartete Entdeckung.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11057": {
+   "name": "Versteigerung einer wertvollen Vase",
+   "beschreibung": "Eine als Blumentopf genutzte Vase erzielt bei einer Auktion einen hohen Preis.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11058": {
+   "name": "Rettung alter Affenbrotbäume",
+   "beschreibung": "Südafrika versucht, uralte Affenbrotbäume zu retten.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11059": {
+   "name": "Entschädigung für freiwilligen Flugverzicht",
+   "beschreibung": "Eine Fluglinie bietet Passagieren hohe Summen, wenn sie nicht mitfliegen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11060": {
+   "name": "Beschlagnahme von falsch deklariertem Olivenöl",
+   "beschreibung": "Behörden beschlagnahmen minderwertiges Öl, das als natives Olivenöl gelten sollte.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11061": {
+   "name": "Arbeitsbelastung junger Ärzte in Norwegen",
+   "beschreibung": "Eine Serie über überlastete junge Ärzte beschäftigt die norwegische Politik.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11062": {
+   "name": "Neues Album von The Who",
+   "beschreibung": "Die Band The Who will ein neues Album veröffentlichen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11063": {
+   "name": "Reformpläne in Ungarn",
+   "beschreibung": "Magyar kündigt zahlreiche Reformen in Ungarn an.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11064": {
+   "name": "Südkoreas Exportboom durch KI",
+   "beschreibung": "Südkoreas Exporte haben sich dank der KI-Nachfrage mehr als verdoppelt.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11065": {
+   "name": "Entwicklung selbstheilender Materialien",
+   "beschreibung": "Forscher entwickeln ein Material, das sich selbst reparieren kann.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11066": {
+   "name": "Mordbilanz in Niederösterreich",
+   "beschreibung": "Einordnung der Zahl der Morde in Niederösterreich im Vergleich der Jahre.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11067": {
+   "name": "Kokainschmuggel nach Europa",
+   "beschreibung": "Immer mehr Kokain gelangt nach Europa.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11068": {
+   "name": "Gesundheitszustand von Christoph Blocher",
+   "beschreibung": "Christoph Blocher meldet sich nach schwerer Lungenentzündung aus der Rehaklinik.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11069": {
+   "name": "Freigegebene Akten zur Schweizer Außenpolitik",
+   "beschreibung": "Neu freigegebene Archivdokumente beleuchten die Schweizer Außenpolitik vor 30 Jahren.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11070": {
+   "name": "Waffenposen in Berliner U-Bahn",
+   "beschreibung": "Männer posieren mit Waffen in der Berliner U-Bahn, die Polizei ermittelt.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 4,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11071": {
+   "name": "Ramadan-Kalender von Ferrero",
+   "beschreibung": "Ein erstmals in Deutschland angebotener Ramadan-Kalender sorgt im Internet für Ärger.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11072": {
+   "name": "Deutsche Hilfsgelder für Palästinenser",
+   "beschreibung": "Bericht über die Zahlungen an die Palästinenser und die Kritik daran.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11073": {
+   "name": "Neuer Tatort aus Hannover",
+   "beschreibung": "Der Tatort aus Hannover bringt Verstärkung für Kommissarin Lindholm.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11074": {
+   "name": "Fußfessel für Weihnachtsmarkt-Islamisten",
+   "beschreibung": "Ein im Zusammenhang mit einem Weihnachtsmarkt erfasster Islamist trägt nun eine Fußfessel.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11075": {
+   "name": "Hyperloop-Teststrecke in Deutschland",
+   "beschreibung": "Für die Hyperloop-Technik soll eine Teststrecke entstehen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11076": {
+   "name": "Debatte über teure Therapien",
+   "beschreibung": "Diskussion über ausufernde Kosten für teure medizinische Behandlungen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T11077": {
+   "name": "Rekord bei erneuerbarem Strom in EU",
+   "beschreibung": "Die EU verzeichnet einen Rekord bei erneuerbarem Strom, während die Preise dennoch steigen.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11078": {
+   "name": "Ausblick auf die Weltwirtschaft 2027",
+   "beschreibung": "Analyse der Trends, die die Weltwirtschaft 2027 prägen dürften.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11079": {
+   "name": "Tod des Schriftstellers Bora Ćosić",
+   "beschreibung": "Nachruf auf den Schriftsteller Bora Ćosić.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T11080": {
+   "name": "Vertrauen in die britische Justiz",
+   "beschreibung": "Debatte über den Vorwurf einer Zweiklassenjustiz in Großbritannien.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11081": {
+   "name": "Debatte um Sozialabgaben auf Arbeit",
+   "beschreibung": "Die Wirtschaft fordert Entlastungen bei den Sozialabgaben.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T11082": {
+   "name": "Christenfeindliche Vorfälle in Frankreich",
+   "beschreibung": "Bericht über Brandstiftungen, Kirchenschändungen und Gewalt gegen Christen in Frankreich.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11083": {
+   "name": "Gehalt einer SPD-Politikerin bei Teilzeit",
+   "beschreibung": "Eine SPD-Politikerin soll bei halber Arbeitszeit das volle Gehalt bezogen haben.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11084": {
+   "name": "Haltung junger Venezolaner zum Sozialismus",
+   "beschreibung": "Ein Politologe äußert sich zur Ablehnung des Sozialismus bei jungen Venezolanern.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11085": {
+   "name": "SPD-Politiker fordert Ausreise eines Deutschtürken",
+   "beschreibung": "Die Aufforderung eines SPD-Politikers an einen konservativen Deutschtürken zur Ausreise sorgt für Diskussion.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11086": {
+   "name": "Duldung straffälliger Clan-Mitglieder",
+   "beschreibung": "Debatte darüber, dass ausreisepflichtige Tatverdächtige aus Großfamilien geduldet bleiben.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11087": {
+   "name": "Vorwürfe gegen US-Moschee wegen Kinderdrills",
+   "beschreibung": "Bericht über militärischen Drill für Kinder in einer steuergeldfinanzierten US-Moschee.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T11088": {
+   "name": "Aufgedeckter illegaler Leihmutterschaftshandel",
+   "beschreibung": "Einrichtungen für kommerzielle Leihmutterschaft mit Säuglingshandel wurden aufgedeckt.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T11089": {
+   "name": "Binnenmigration in den USA",
+   "beschreibung": "Analyse, ob Zuzug in republikanisch regierte Staaten den Republikanern politisch schaden kann.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T11090": {
+   "name": "Debatte um den Ursprung der Menschheit",
+   "beschreibung": "Neue Überlegungen stellen die Out-of-Africa-Theorie infrage.",
+   "erstellt": "2027-01-01T20:01:35+00:00",
+   "zuletzt": "2027-01-01T20:01:35+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
   }
  }
 }
