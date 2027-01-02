@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1892,
+ "naechste_nr": 1917,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -5011,8 +5011,8 @@
    "name": "Energieversorgung und Kraftwerke",
    "beschreibung": "Atomkraft, Gasspeicher und Gaskraftwerke in Europa.",
    "erstellt": "2026-12-12T05:57:44+00:00",
-   "zuletzt": "2027-01-02T01:17:13+00:00",
-   "anzahl": 112,
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 113,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
   },
@@ -12913,8 +12913,8 @@
    "name": "Böllerverbot und Silvestergewalt",
    "beschreibung": "Debatte über ein Böllerverbot und Warnungen vor Gewalt an Silvester.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2027-01-02T07:54:57+00:00",
-   "anzahl": 33,
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 34,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -13327,8 +13327,8 @@
    "name": "Cyberangriffe und digitale Sicherheit",
    "beschreibung": "Debatte über Angriffe auf den digitalen Staat, Chatkontrolle und mögliche Folgen.",
    "erstellt": "2026-12-28T01:20:58+00:00",
-   "zuletzt": "2027-01-02T01:17:13+00:00",
-   "anzahl": 11,
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 12,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -16504,8 +16504,8 @@
    "name": "Kinder in der Vorgeschichte",
    "beschreibung": "Beitrag zur Kreativität von Kindern in Vor- und Frühgeschichte.",
    "erstellt": "2027-01-01T20:01:35+00:00",
-   "zuletzt": "2027-01-01T20:01:35+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "wissenschaft"
   },
@@ -16594,8 +16594,8 @@
    "name": "Berliner Koalitionsvertrag von Rot-Grün-Rot",
    "beschreibung": "Rot-Grün-Rot stellt in Berlin den Koalitionsvertrag vor, über den die Basis entscheidet.",
    "erstellt": "2027-01-01T20:01:35+00:00",
-   "zuletzt": "2027-01-01T20:01:35+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -16801,8 +16801,8 @@
    "name": "Krieg mit dem Iran",
    "beschreibung": "Angriffe der USA und Israels auf den Iran und die Lage an der Straße von Hormus.",
    "erstellt": "2027-01-02T01:17:13+00:00",
-   "zuletzt": "2027-01-02T07:54:57+00:00",
-   "anzahl": 7,
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 27,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -16981,8 +16981,8 @@
    "name": "MDR-Berichterstattung über Siegmund",
    "beschreibung": "Kritik an der Darstellung Siegmunds durch den MDR.",
    "erstellt": "2027-01-02T01:17:13+00:00",
-   "zuletzt": "2027-01-02T07:54:57+00:00",
-   "anzahl": 2,
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 3,
    "zusammengelegt_in": null,
    "ressort": "kultur"
   },
@@ -17018,6 +17018,231 @@
    "beschreibung": "Der gesetzliche Mindestlohn steigt auf 14,60 Euro.",
    "erstellt": "2027-01-02T07:54:57+00:00",
    "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1892": {
+   "name": "Umgang mit älteren Menschen",
+   "beschreibung": "Beitrag zur Verachtung und Unterdrückung älterer Menschen.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1893": {
+   "name": "Historische Bedeutung von Amorbach",
+   "beschreibung": "Beitrag über weltgeschichtliche Ereignisse in Amorbach im Odenwald.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1894": {
+   "name": "Vertrauenskrise der Wissenschaft",
+   "beschreibung": "Beitrag zum schwindenden Vertrauen in die Wissenschaft.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1895": {
+   "name": "Stromausfall in Potsdam",
+   "beschreibung": "Ein Stromausfall in Potsdam und Umland trifft Zehntausende Menschen.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1896": {
+   "name": "Tödlicher Silvesterangriff in Nürnberg",
+   "beschreibung": "Nach einem tödlichen Angriff an Silvester werden vier Jugendliche festgenommen.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1897": {
+   "name": "TARGET-Forderungen der Bundesbank",
+   "beschreibung": "Entwicklung der TARGET-Forderungen der Bundesbank 25 Jahre nach Einführung des Euro.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1898": {
+   "name": "Handelspolitik gegenüber China",
+   "beschreibung": "Debatte über den Kurs von Kanzler Merz gegenüber China zwischen Protektionismus und Wettbewerb.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1899": {
+   "name": "Historisches Porträt Neville Chamberlains",
+   "beschreibung": "Historischer Beitrag zur Neubewertung Neville Chamberlains.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1900": {
+   "name": "Bombenfund und Anschlagsverdacht",
+   "beschreibung": "Nach dem Fund einer großen Bombe steht die Frage eines geplanten Anschlags im Raum.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1901": {
+   "name": "Mythos um Vlad Tepes",
+   "beschreibung": "Historischer Beitrag über den Herrscher Vlad Tepes.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1902": {
+   "name": "Europas Abhängigkeit bei KI",
+   "beschreibung": "Debatte über Europas drohende Abhängigkeit bei Künstlicher Intelligenz.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1903": {
+   "name": "Hape Kerkelings Position zur AfD",
+   "beschreibung": "Hape Kerkeling wendet sich zum Jahresbeginn gegen die AfD.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1904": {
+   "name": "Neues KI-Modell Grok 5",
+   "beschreibung": "Musks Unternehmen stellt mit Grok 5 ein neues KI-Modell vor.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1905": {
+   "name": "Ausblick auf Finanzmärkte 2027",
+   "beschreibung": "Prognosen zur Entwicklung von Aktien, Gold und Bitcoin im Jahr 2027.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1906": {
+   "name": "CSU-Forderung nach Kopftuchverbot",
+   "beschreibung": "Die CSU fordert ein Kopftuchverbot für Mädchen und Maßnahmen gegen Islamismus.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1907": {
+   "name": "Farbattacke auf Van-Gogh-Gemälde",
+   "beschreibung": "Ein Aktivist bewirft van Goghs „Sternennacht“ mit roter Farbe.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1908": {
+   "name": "Stellenabbau in der Metallindustrie",
+   "beschreibung": "Viele Elektro- und Metallbetriebe in Nordrhein-Westfalen wollen Stellen streichen.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1909": {
+   "name": "Debatte über den Spritpreisdeckel",
+   "beschreibung": "Der Spritpreisdeckel steht in der Kritik, auch die Koalition erwartet nur begrenzte Wirkung.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1910": {
+   "name": "Betrachtung zur Gottesliebe",
+   "beschreibung": "Religiöser Beitrag über die Liebe zu Gott.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "gesellschaft"
+  },
+  "T1911": {
+   "name": "Insolvenzen bei Fleischersatz-Herstellern",
+   "beschreibung": "Ein weiterer mit EU-Geld geförderter Hersteller von Fleischersatz ist pleite.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
+  },
+  "T1912": {
+   "name": "Australisches Verbot von KI-Politikersatire",
+   "beschreibung": "In Australien drohen für KI-Satire über Politiker Haftstrafen.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1913": {
+   "name": "Entwicklung des arktischen Meereises",
+   "beschreibung": "Beitrag zur Dicke des Wintereises in der Arktis und zu Klimaprognosen.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1914": {
+   "name": "Klage gegen OpenAI nach Suizidversuch",
+   "beschreibung": "Ein Mann verklagt OpenAI nach einem Suizidversuch wegen des Verhaltens von ChatGPT.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wissenschaft"
+  },
+  "T1915": {
+   "name": "Vergewaltigung einer Frau in Italien",
+   "beschreibung": "Ein Mann vergewaltigte eine Italienerin, obwohl Passanten eingriffen.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "panorama"
+  },
+  "T1916": {
+   "name": "Volvo-Werke und EU-Zölle",
+   "beschreibung": "Volvo gibt Werke ab, wodurch der Mutterkonzern Geely EU-Zollregeln umgehen kann.",
+   "erstellt": "2027-01-02T15:29:04+00:00",
+   "zuletzt": "2027-01-02T15:29:04+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "wirtschaft"
