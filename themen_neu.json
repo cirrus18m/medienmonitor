@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "naechste_nr": 1888,
+ "naechste_nr": 1892,
  "themen": {
   "T1": {
    "name": "Bundeshaushalt 2027",
@@ -12913,8 +12913,8 @@
    "name": "Böllerverbot und Silvestergewalt",
    "beschreibung": "Debatte über ein Böllerverbot und Warnungen vor Gewalt an Silvester.",
    "erstellt": "2026-12-27T15:27:28+00:00",
-   "zuletzt": "2027-01-02T01:17:13+00:00",
-   "anzahl": 32,
+   "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 33,
    "zusammengelegt_in": null,
    "ressort": "gesellschaft"
   },
@@ -16603,8 +16603,8 @@
    "name": "Maschinenpistole in Berliner U-Bahn",
    "beschreibung": "Männer hantieren in der Berliner U-Bahn mit einer Maschinenpistole.",
    "erstellt": "2027-01-01T20:01:35+00:00",
-   "zuletzt": "2027-01-01T20:01:35+00:00",
-   "anzahl": 1,
+   "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 2,
    "zusammengelegt_in": null,
    "ressort": "panorama"
   },
@@ -16801,8 +16801,8 @@
    "name": "Krieg mit dem Iran",
    "beschreibung": "Angriffe der USA und Israels auf den Iran und die Lage an der Straße von Hormus.",
    "erstellt": "2027-01-02T01:17:13+00:00",
-   "zuletzt": "2027-01-02T01:17:13+00:00",
-   "anzahl": 3,
+   "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 7,
    "zusammengelegt_in": null,
    "ressort": "politik"
   },
@@ -16981,10 +16981,46 @@
    "name": "MDR-Berichterstattung über Siegmund",
    "beschreibung": "Kritik an der Darstellung Siegmunds durch den MDR.",
    "erstellt": "2027-01-02T01:17:13+00:00",
-   "zuletzt": "2027-01-02T01:17:13+00:00",
+   "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 2,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1888": {
+   "name": "Essay über Aufklärung und Barbarei",
+   "beschreibung": "Beitrag zum Verhältnis von Aufklärung, Vernunft und Barbarei.",
+   "erstellt": "2027-01-02T07:54:57+00:00",
+   "zuletzt": "2027-01-02T07:54:57+00:00",
    "anzahl": 1,
    "zusammengelegt_in": null,
    "ressort": "kultur"
+  },
+  "T1889": {
+   "name": "Staatsdenken des Johannes von Salisbury",
+   "beschreibung": "Historischer Beitrag darüber, wie Johannes von Salisbury Herrschaft und Staat neu dachte.",
+   "erstellt": "2027-01-02T07:54:57+00:00",
+   "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "kultur"
+  },
+  "T1890": {
+   "name": "Betrachtung zur Ohnmacht der Mächtigen",
+   "beschreibung": "Beitrag über die begrenzte Handlungsfähigkeit der Mächtigen.",
+   "erstellt": "2027-01-02T07:54:57+00:00",
+   "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "politik"
+  },
+  "T1891": {
+   "name": "Erhöhung des Mindestlohns",
+   "beschreibung": "Der gesetzliche Mindestlohn steigt auf 14,60 Euro.",
+   "erstellt": "2027-01-02T07:54:57+00:00",
+   "zuletzt": "2027-01-02T07:54:57+00:00",
+   "anzahl": 1,
+   "zusammengelegt_in": null,
+   "ressort": "wirtschaft"
   }
  }
 }
